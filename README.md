@@ -1,8 +1,8 @@
 # ★ granolacowboy's research library
 
-A curated snapshot of **4171 list memberships** across **28 public GitHub Lists**, representing **2631 unique repositories**.
+A curated snapshot of **4170 list memberships** across **28 public GitHub Lists**, representing **2630 unique repositories**.
 
-**Snapshot:** `2026-11-08` UTC · Generated from manually curated GitHub Lists by [`scripts/generate.py`](scripts/generate.py).
+**Snapshot:** `2026-11-15` UTC · Generated from manually curated GitHub Lists by [`scripts/generate.py`](scripts/generate.py).
 
 ## How to read this
 
@@ -49,7 +49,7 @@ The mover view is intentionally based on this repository's own saved snapshots; 
 | [Networking & VPN](lists/networking-vpn.md) | 96 | VPN, proxy, network monitoring, and connectivity tools |
 | [Browser Extensions](lists/browser-extensions.md) | 66 | Chrome, Firefox, and Safari browser extensions |
 | [MCP Servers & Integrations](lists/mcp-servers-integrations.md) | 64 | Model Context Protocol servers, tools, and integrations |
-| [Home Automation & IoT](lists/home-automation-iot.md) | 64 | Smart home, home automation, and IoT projects |
+| [Home Automation & IoT](lists/home-automation-iot.md) | 63 | Smart home, home automation, and IoT projects |
 | [Finance & Trading](lists/finance-trading.md) | 53 | Trading bots, fintech, cryptocurrency, and financial analysis |
 | [Bots & Messaging](lists/bots-messaging.md) | 52 | Chat bots, Telegram bots, Discord bots, and messaging platforms |
 | [OSINT & Forensics](lists/osint-forensics.md) | 45 | Open source intelligence, digital forensics, and investigation tools |
@@ -67,4 +67,4 @@ The generator is read-only against the GitHub API. With the GitHub CLI authentic
 python scripts/generate.py
 ```
 
-<sub>Snapshot 2026-11-08 UTC · 4171 list memberships · 2631 unique repositories · 28 lists.</sub>
+<sub>Snapshot 2026-11-15 UTC · 4170 list memberships · 2630 unique repositories · 28 lists.</sub>
