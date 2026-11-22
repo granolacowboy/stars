@@ -1,8 +1,8 @@
 # ★ granolacowboy's research library
 
-A curated snapshot of **4170 list memberships** across **28 public GitHub Lists**, representing **2630 unique repositories**.
+A curated snapshot of **4168 list memberships** across **28 public GitHub Lists**, representing **2628 unique repositories**.
 
-**Snapshot:** `2026-11-15` UTC · Generated from manually curated GitHub Lists by [`scripts/generate.py`](scripts/generate.py).
+**Snapshot:** `2026-11-22` UTC · Generated from manually curated GitHub Lists by [`scripts/generate.py`](scripts/generate.py).
 
 ## How to read this
 
@@ -31,7 +31,7 @@ The mover view is intentionally based on this repository's own saved snapshots; 
 | List | Count | About |
 |---|--:|---|
 | [LLM Apps & RAG](lists/llm-apps-rag.md) | 466 | LLM applications, RAG pipelines, chatbots, and prompt engineering |
-| [Security](lists/security.md) | 322 | Security tooling, secrets management, pentest/red-team, and vulnerability research |
+| [Security](lists/security.md) | 321 | Security tooling, secrets management, pentest/red-team, and vulnerability research |
 | [Coding Tools & AI IDEs](lists/coding-tools-ai-ides.md) | 286 | Claude Code extensions, AI coding assistants, vibe coding platforms, and developer tools |
 | [Backend & APIs](lists/backend-apis.md) | 279 | Backend frameworks, REST/GraphQL APIs, and server development |
 | [Awesome Lists & Resources](lists/awesome-lists-resources.md) | 278 | Curated lists, learning resources, and collections |
@@ -41,7 +41,7 @@ The mover view is intentionally based on this repository's own saved snapshots; 
 | [Productivity & Project Mgmt](lists/productivity-project-mgmt.md) | 192 | Productivity tools, project management, and workflow apps |
 | [Mobile & Desktop Apps](lists/mobile-desktop-apps.md) | 183 | iOS, Android, cross-platform mobile and desktop applications |
 | [Self-Hosted & Privacy](lists/self-hosted-privacy.md) | 182 | Self-hosted alternatives, privacy tools, and decentralized apps |
-| [AI/ML Frameworks](lists/ai-ml-frameworks.md) | 150 | ML/DL training & inference frameworks, model libraries, model routing, and knowledge graphs |
+| [AI/ML Frameworks](lists/ai-ml-frameworks.md) | 149 | ML/DL training & inference frameworks, model libraries, model routing, and knowledge graphs |
 | [Terminal & CLI Tools](lists/terminal-cli-tools.md) | 142 | Terminal utilities, file managers, shell tools, and CLI applications |
 | [Web Scraping & Automation](lists/web-scraping-automation.md) | 137 | Web scraping, crawlers, and browser automation |
 | [Knowledge Mgmt & Notes](lists/knowledge-mgmt-notes.md) | 135 | Note-taking, wikis, knowledge bases, and personal knowledge management |
@@ -67,4 +67,4 @@ The generator is read-only against the GitHub API. With the GitHub CLI authentic
 python scripts/generate.py
 ```
 
-<sub>Snapshot 2026-11-15 UTC · 4170 list memberships · 2630 unique repositories · 28 lists.</sub>
+<sub>Snapshot 2026-11-22 UTC · 4168 list memberships · 2628 unique repositories · 28 lists.</sub>
