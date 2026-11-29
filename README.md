@@ -1,8 +1,8 @@
 # ★ granolacowboy's research library
 
-A curated snapshot of **4168 list memberships** across **28 public GitHub Lists**, representing **2628 unique repositories**.
+A curated snapshot of **4166 list memberships** across **28 public GitHub Lists**, representing **2627 unique repositories**.
 
-**Snapshot:** `2026-11-22` UTC · Generated from manually curated GitHub Lists by [`scripts/generate.py`](scripts/generate.py).
+**Snapshot:** `2026-11-29` UTC · Generated from manually curated GitHub Lists by [`scripts/generate.py`](scripts/generate.py).
 
 ## How to read this
 
@@ -40,7 +40,7 @@ The mover view is intentionally based on this repository's own saved snapshots; 
 | [AI Agents & Orchestration](lists/ai-agents-orchestration.md) | 229 | Multi-agent systems, swarm frameworks, agent coordination, and orchestration tools |
 | [Productivity & Project Mgmt](lists/productivity-project-mgmt.md) | 192 | Productivity tools, project management, and workflow apps |
 | [Mobile & Desktop Apps](lists/mobile-desktop-apps.md) | 183 | iOS, Android, cross-platform mobile and desktop applications |
-| [Self-Hosted & Privacy](lists/self-hosted-privacy.md) | 182 | Self-hosted alternatives, privacy tools, and decentralized apps |
+| [Self-Hosted & Privacy](lists/self-hosted-privacy.md) | 181 | Self-hosted alternatives, privacy tools, and decentralized apps |
 | [AI/ML Frameworks](lists/ai-ml-frameworks.md) | 149 | ML/DL training & inference frameworks, model libraries, model routing, and knowledge graphs |
 | [Terminal & CLI Tools](lists/terminal-cli-tools.md) | 142 | Terminal utilities, file managers, shell tools, and CLI applications |
 | [Web Scraping & Automation](lists/web-scraping-automation.md) | 137 | Web scraping, crawlers, and browser automation |
@@ -50,7 +50,7 @@ The mover view is intentionally based on this repository's own saved snapshots; 
 | [Browser Extensions](lists/browser-extensions.md) | 66 | Chrome, Firefox, and Safari browser extensions |
 | [MCP Servers & Integrations](lists/mcp-servers-integrations.md) | 64 | Model Context Protocol servers, tools, and integrations |
 | [Home Automation & IoT](lists/home-automation-iot.md) | 63 | Smart home, home automation, and IoT projects |
-| [Finance & Trading](lists/finance-trading.md) | 53 | Trading bots, fintech, cryptocurrency, and financial analysis |
+| [Finance & Trading](lists/finance-trading.md) | 52 | Trading bots, fintech, cryptocurrency, and financial analysis |
 | [Bots & Messaging](lists/bots-messaging.md) | 52 | Chat bots, Telegram bots, Discord bots, and messaging platforms |
 | [OSINT & Forensics](lists/osint-forensics.md) | 45 | Open source intelligence, digital forensics, and investigation tools |
 | [Git & Version Control](lists/git-version-control.md) | 42 | Git tools, GitHub utilities, and version control enhancements |
@@ -67,4 +67,4 @@ The generator is read-only against the GitHub API. With the GitHub CLI authentic
 python scripts/generate.py
 ```
 
-<sub>Snapshot 2026-11-22 UTC · 4168 list memberships · 2628 unique repositories · 28 lists.</sub>
+<sub>Snapshot 2026-11-29 UTC · 4166 list memberships · 2627 unique repositories · 28 lists.</sub>

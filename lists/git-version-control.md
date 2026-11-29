@@ -2,47 +2,47 @@
 
 Git tools, GitHub utilities, and version control enhancements
 
-[← back to index](../README.md) · 42 list memberships · snapshot 2026-11-22 UTC
+[← back to index](../README.md) · 42 list memberships · snapshot 2026-11-29 UTC
 
 > Inclusion means the repository is in this research list; it is not an endorsement or quality ranking. Entries are sorted by GitHub star count for scanability.
 
 | Repo | ★ | Lang | Notes |
 |---|--:|---|---|
-| [github/gitignore](https://github.com/github/gitignore) | 176429 |  | A collection of useful .gitignore templates |
-| [bregman-arie/devops-exercises](https://github.com/bregman-arie/devops-exercises) | 86912 | Python | Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP, DNS, Elastic,  |
-| [jesseduffield/lazygit](https://github.com/jesseduffield/lazygit) | 84010 | Go | simple terminal UI for git commands |
-| [sharkdp/bat](https://github.com/sharkdp/bat) | 61368 | Rust | A cat(1) clone with wings. |
-| [twentyhq/twenty](https://github.com/twentyhq/twenty) | 61327 | TypeScript | The open alternative to Salesforce, designed for AI. |
-| [tiimgreen/github-cheat-sheet](https://github.com/tiimgreen/github-cheat-sheet) | 60553 |  | A list of cool features of Git and GitHub. |
-| [go-gitea/gitea](https://github.com/go-gitea/gitea) | 59210 | Go | Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, |
-| [usebruno/bruno](https://github.com/usebruno/bruno) | 48501 | JavaScript | Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia) |
-| [gogs/gogs](https://github.com/gogs/gogs) | 47985 | Go | The painless way to host your own Git service |
-| [cli/cli](https://github.com/cli/cli) | 47143 | Go | GitHub’s official command line tool |
-| [files-community/Files](https://github.com/files-community/Files) | 46759 | C# | A modern file manager that helps users organize their files and folders. |
-| [logseq/logseq](https://github.com/logseq/logseq) | 45690 | Clojure | A privacy-first, open-source platform for knowledge management and collaboration. Download link:  http://github.com/logseq/logseq/releases.  |
-| [harness/harness](https://github.com/harness/harness) | 38954 | Go | Harness Open Source is an end-to-end developer platform with Source Control Management, CI/CD Pipelines, Hosted Developer Environments, and  |
-| [github/github-mcp-server](https://github.com/github/github-mcp-server) | 34669 | Go | GitHub's official MCP Server |
-| [refined-github/refined-github](https://github.com/refined-github/refined-github) | 32533 | TypeScript | :octocat: Browser extension that simplifies the GitHub interface and adds useful features |
-| [abhisheknaiidu/awesome-github-profile-readme](https://github.com/abhisheknaiidu/awesome-github-profile-readme) | 31658 |  | 😎 A curated list of awesome GitHub Profile which updates in real time  |
-| [nrwl/nx](https://github.com/nrwl/nx) | 29489 | TypeScript | The Monorepo Platform that amplifies both developers and AI agents. Nx optimizes your builds, scales your CI, and fixes failed PRs automatic |
-| [sdras/awesome-actions](https://github.com/sdras/awesome-actions) | 28460 |  | A curated list of awesome actions to use on GitHub |
-| [dyad-sh/dyad](https://github.com/dyad-sh/dyad) | 22362 | TypeScript | Local, open-source AI app builder for power users ✨ v0 / Lovable / Replit / Bolt alternative 🌟 Star if you like it! |
+| [github/gitignore](https://github.com/github/gitignore) | 176490 |  | A collection of useful .gitignore templates |
+| [bregman-arie/devops-exercises](https://github.com/bregman-arie/devops-exercises) | 87006 | Python | Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP, DNS, Elastic,  |
+| [jesseduffield/lazygit](https://github.com/jesseduffield/lazygit) | 84171 | Go | simple terminal UI for git commands |
+| [twentyhq/twenty](https://github.com/twentyhq/twenty) | 61649 | TypeScript | The open alternative to Salesforce, designed for AI. |
+| [sharkdp/bat](https://github.com/sharkdp/bat) | 61611 | Rust | A cat(1) clone with wings. |
+| [tiimgreen/github-cheat-sheet](https://github.com/tiimgreen/github-cheat-sheet) | 60676 |  | A list of cool features of Git and GitHub. |
+| [go-gitea/gitea](https://github.com/go-gitea/gitea) | 59356 | Go | Git with a cup of tea! Painless self-hosted all-in-one software development service, including Git hosting, code review, team collaboration, |
+| [usebruno/bruno](https://github.com/usebruno/bruno) | 48640 | JavaScript | Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia) |
+| [gogs/gogs](https://github.com/gogs/gogs) | 48015 | Go | The painless way to host your own Git service |
+| [cli/cli](https://github.com/cli/cli) | 47335 | Go | GitHub’s official command line tool |
+| [files-community/Files](https://github.com/files-community/Files) | 46882 | C# | A modern file manager that helps users organize their files and folders. |
+| [logseq/logseq](https://github.com/logseq/logseq) | 45749 | Clojure | A privacy-first, open-source platform for knowledge management and collaboration. Download link:  http://github.com/logseq/logseq/releases.  |
+| [harness/harness](https://github.com/harness/harness) | 38992 | Go | Harness Open Source is an end-to-end developer platform with Source Control Management, CI/CD Pipelines, Hosted Developer Environments, and  |
+| [github/github-mcp-server](https://github.com/github/github-mcp-server) | 34837 | Go | GitHub's official MCP Server |
+| [refined-github/refined-github](https://github.com/refined-github/refined-github) | 32558 | TypeScript | :octocat: Browser extension that simplifies the GitHub interface and adds useful features |
+| [abhisheknaiidu/awesome-github-profile-readme](https://github.com/abhisheknaiidu/awesome-github-profile-readme) | 31702 |  | 😎 A curated list of awesome GitHub Profile which updates in real time  |
+| [nrwl/nx](https://github.com/nrwl/nx) | 29498 | TypeScript | The Monorepo Platform that amplifies both developers and AI agents. Nx optimizes your builds, scales your CI, and fixes failed PRs automatic |
+| [sdras/awesome-actions](https://github.com/sdras/awesome-actions) | 28475 |  | A curated list of awesome actions to use on GitHub |
+| [dyad-sh/dyad](https://github.com/dyad-sh/dyad) | 22484 | TypeScript | Local, open-source AI app builder for power users ✨ v0 / Lovable / Replit / Bolt alternative 🌟 Star if you like it! |
 | [tpope/vim-fugitive](https://github.com/tpope/vim-fugitive) | 21830 | Vim Script | fugitive.vim: A Git wrapper so awesome, it should be illegal |
-| [git-tips/tips](https://github.com/git-tips/tips) | 21726 | JavaScript | Most commonly used git tips and tricks. |
-| [tj/git-extras](https://github.com/tj/git-extras) | 18129 | Shell | GIT utilities -- repo summary, repl, changelog population, author commit percentages and more |
-| [plandex-ai/plandex](https://github.com/plandex-ai/plandex) | 15931 | Go | Open source AI coding agent. Designed for large projects and real world tasks. |
-| [yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) | 15357 | Python | Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection |
+| [git-tips/tips](https://github.com/git-tips/tips) | 21724 | JavaScript | Most commonly used git tips and tricks. |
+| [tj/git-extras](https://github.com/tj/git-extras) | 18135 | Shell | GIT utilities -- repo summary, repl, changelog population, author commit percentages and more |
+| [plandex-ai/plandex](https://github.com/plandex-ai/plandex) | 15935 | Go | Open source AI coding agent. Designed for large projects and real world tasks. |
+| [yusufkaraaslan/Skill_Seekers](https://github.com/yusufkaraaslan/Skill_Seekers) | 15387 | Python | Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection |
 | [lint-staged/lint-staged](https://github.com/lint-staged/lint-staged) | 14766 | JavaScript | 🚫💩 — Run tasks like formatters and linters against files staged in Git |
-| [sirmalloc/ccstatusline](https://github.com/sirmalloc/ccstatusline) | 13659 | TypeScript | 🚀 Beautiful highly customizable statusline for Claude Code CLI with powerline support, themes, and more. |
-| [alexandresanlim/Badges4-README.md-Profile](https://github.com/alexandresanlim/Badges4-README.md-Profile) | 13610 | Markdown | :octocat: Improve your README.md profile with these amazing badges. |
-| [mrgloom/awesome-semantic-segmentation](https://github.com/mrgloom/awesome-semantic-segmentation) | 10851 |  | :metal: awesome-semantic-segmentation |
-| [libgit2/libgit2](https://github.com/libgit2/libgit2) | 10655 | C | A cross-platform, linkable library implementation of Git that you can use in your application. |
-| [github/semantic](https://github.com/github/semantic) | 9040 | Haskell | Parsing, analyzing, and comparing source code across many languages `archived` |
-| [xwmx/nb](https://github.com/xwmx/nb) | 8479 | Shell | CLI and local web plain text note‑taking, bookmarking, and archiving with linking, tagging, filtering, search, Git versioning & syncing, Pan |
-| [sameersbn/docker-gitlab](https://github.com/sameersbn/docker-gitlab) | 8113 | Shell | Dockerized GitLab |
-| [hunvreus/devpush](https://github.com/hunvreus/devpush) | 4832 | TypeScript | Like Vercel, but for Docker Compose |
-| [leonhartX/gas-github](https://github.com/leonhartX/gas-github) | 4674 | JavaScript | sync gas code to github |
-| [github/hotkey](https://github.com/github/hotkey) | 3301 | JavaScript | Trigger an action on an element with a keyboard shortcut. |
+| [sirmalloc/ccstatusline](https://github.com/sirmalloc/ccstatusline) | 13713 | TypeScript | 🚀 Beautiful highly customizable statusline for Claude Code CLI with powerline support, themes, and more. |
+| [alexandresanlim/Badges4-README.md-Profile](https://github.com/alexandresanlim/Badges4-README.md-Profile) | 13618 | Markdown | :octocat: Improve your README.md profile with these amazing badges. |
+| [mrgloom/awesome-semantic-segmentation](https://github.com/mrgloom/awesome-semantic-segmentation) | 10852 |  | :metal: awesome-semantic-segmentation |
+| [libgit2/libgit2](https://github.com/libgit2/libgit2) | 10660 | C | A cross-platform, linkable library implementation of Git that you can use in your application. |
+| [github/semantic](https://github.com/github/semantic) | 9041 | Haskell | Parsing, analyzing, and comparing source code across many languages `archived` |
+| [xwmx/nb](https://github.com/xwmx/nb) | 8490 | Shell | CLI and local web plain text note‑taking, bookmarking, and archiving with linking, tagging, filtering, search, Git versioning & syncing, Pan |
+| [sameersbn/docker-gitlab](https://github.com/sameersbn/docker-gitlab) | 8112 | Shell | Dockerized GitLab |
+| [hunvreus/devpush](https://github.com/hunvreus/devpush) | 4834 | TypeScript | Like Vercel, but for Docker Compose |
+| [leonhartX/gas-github](https://github.com/leonhartX/gas-github) | 4681 | JavaScript | sync gas code to github |
+| [github/hotkey](https://github.com/github/hotkey) | 3302 | JavaScript | Trigger an action on an element with a keyboard shortcut. |
 | [cider-security-research/cicd-goat](https://github.com/cider-security-research/cicd-goat) | 2339 | Python | A deliberately vulnerable CI/CD environment. Learn CI/CD security through multiple challenges. |
 | [gwen001/github-search](https://github.com/gwen001/github-search) | 1518 | Python | A collection of tools to perform searches on GitHub. |
 | [jamesmurdza/gitwit-agent](https://github.com/jamesmurdza/gitwit-agent) | 300 | TypeScript | Create repos and commits with AI. |
