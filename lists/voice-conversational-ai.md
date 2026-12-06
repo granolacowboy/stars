@@ -2,35 +2,35 @@
 
 Voice agents, speech AI, and multimodal conversational frameworks
 
-[← back to index](../README.md) · 26 list memberships · snapshot 2026-11-29 UTC
+[← back to index](../README.md) · 26 list memberships · snapshot 2026-12-06 UTC
 
 > Inclusion means the repository is in this research list; it is not an endorsement or quality ranking. Entries are sorted by GitHub star count for scanability.
 
 | Repo | ★ | Lang | Notes |
 |---|--:|---|---|
-| [openai/whisper](https://github.com/openai/whisper) | 113732 | Python | Robust Speech Recognition via Large-Scale Weak Supervision |
-| [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) | 68396 | C | Mirror of https://git.ffmpeg.org/ffmpeg.git |
-| [CorentinJ/Real-Time-Voice-Cloning](https://github.com/CorentinJ/Real-Time-Voice-Cloning) | 60256 | Python | Clone a voice in 5 seconds to generate arbitrary speech in real-time |
-| [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp) | 55659 | C++ | Port of OpenAI's Whisper model in C/C++ |
-| [coqui-ai/TTS](https://github.com/coqui-ai/TTS) | 46288 | Python | 🐸💬 - a deep learning toolkit for Text-to-Speech, battle-tested in research and production |
-| [fishaudio/fish-speech](https://github.com/fishaudio/fish-speech) | 33921 | Python | SOTA Open Source TTS |
-| [Zackriya-Solutions/meetily](https://github.com/Zackriya-Solutions/meetily) | 33129 | Rust | Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open source (MIT). On-device Whisper/Parakeet transcription and spea |
-| [readest/readest](https://github.com/readest/readest) | 26798 | TypeScript | Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless cross-platform access, powerful tools, and an int |
-| [mozilla/DeepSpeech](https://github.com/mozilla/DeepSpeech) | 26772 | C++ | DeepSpeech is an open source embedded (offline, on-device) speech-to-text engine which can run in real time on devices ranging from a Raspbe `archived` |
-| [livekit/livekit](https://github.com/livekit/livekit) | 22439 | Go | End-to-end realtime stack for connecting humans and AI |
-| [mahmoud/awesome-python-applications](https://github.com/mahmoud/awesome-python-applications) | 18197 | Jupyter Notebook | 💿 Free software that works great, and also happens to be open-source Python.  |
-| [leon-ai/leon](https://github.com/leon-ai/leon) | 17733 | TypeScript | 🧠 Leon is your open-source personal assistant. |
-| [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) | 17511 | Python | Open Source framework for voice agents, multimodal apps, and realtime AI. Maintained by Daily and the community. |
-| [pion/webrtc](https://github.com/pion/webrtc) | 16935 | Go | Pure Go implementation of the WebRTC API |
-| [huggingface/speech-to-speech](https://github.com/huggingface/speech-to-speech) | 13815 | Python | Build voice agents with open-source models |
-| [rhasspy/piper](https://github.com/rhasspy/piper) | 11338 | C++ | A fast, local neural text to speech system `archived` |
+| [openai/whisper](https://github.com/openai/whisper) | 114339 | Python | Robust Speech Recognition via Large-Scale Weak Supervision |
+| [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) | 69019 | C | Mirror of https://git.ffmpeg.org/ffmpeg.git |
+| [CorentinJ/Real-Time-Voice-Cloning](https://github.com/CorentinJ/Real-Time-Voice-Cloning) | 60261 | Python | Clone a voice in 5 seconds to generate arbitrary speech in real-time |
+| [ggml-org/whisper.cpp](https://github.com/ggml-org/whisper.cpp) | 55955 | C++ | Port of OpenAI's Whisper model in C/C++ |
+| [coqui-ai/TTS](https://github.com/coqui-ai/TTS) | 46321 | Python | 🐸💬 - a deep learning toolkit for Text-to-Speech, battle-tested in research and production |
+| [fishaudio/fish-speech](https://github.com/fishaudio/fish-speech) | 34052 | Python | SOTA Open Source TTS |
+| [Zackriya-Solutions/meetily](https://github.com/Zackriya-Solutions/meetily) | 33315 | Rust | Privacy-first AI meeting note taker for Windows, macOS and Linux. Free, open source (MIT). On-device Whisper/Parakeet transcription and spea |
+| [readest/readest](https://github.com/readest/readest) | 27056 | TypeScript | Readest is a modern, feature-rich ebook reader designed for avid readers offering seamless cross-platform access, powerful tools, and an int |
+| [mozilla/DeepSpeech](https://github.com/mozilla/DeepSpeech) | 26763 | C++ | DeepSpeech is an open source embedded (offline, on-device) speech-to-text engine which can run in real time on devices ranging from a Raspbe `archived` |
+| [livekit/livekit](https://github.com/livekit/livekit) | 22544 | Go | End-to-end realtime stack for connecting humans and AI |
+| [mahmoud/awesome-python-applications](https://github.com/mahmoud/awesome-python-applications) | 18213 | Jupyter Notebook | 💿 Free software that works great, and also happens to be open-source Python.  |
+| [leon-ai/leon](https://github.com/leon-ai/leon) | 17763 | TypeScript | 🧠 Leon is your open-source personal assistant. |
+| [pipecat-ai/pipecat](https://github.com/pipecat-ai/pipecat) | 17634 | Python | Open Source framework for voice agents, multimodal apps, and realtime AI. Maintained by Daily and the community. |
+| [pion/webrtc](https://github.com/pion/webrtc) | 16944 | Go | Pure Go implementation of the WebRTC API |
+| [huggingface/speech-to-speech](https://github.com/huggingface/speech-to-speech) | 13970 | Python | Build voice agents with open-source models |
+| [rhasspy/piper](https://github.com/rhasspy/piper) | 11346 | C++ | A fast, local neural text to speech system `archived` |
 | [mumble-voip/mumble](https://github.com/mumble-voip/mumble) | 8453 | C++ | Mumble is an open-source, low-latency, high quality voice chat software. |
-| [fonoster/fonoster](https://github.com/fonoster/fonoster) | 8178 | TypeScript | The AI that answers the phone. |
-| [janhq/ichigo](https://github.com/janhq/ichigo) | 2493 | Python | Local realtime voice AI |
-| [Mentra-Community/MentraOS](https://github.com/Mentra-Community/MentraOS) | 2468 | TypeScript | MentraOS is the leading smart glasses OS. See live captions, stream your view, talk to AI, and capture photos hands-free on compatible glass |
-| [hkjarral/AVA-AI-Voice-Agent-for-Asterisk](https://github.com/hkjarral/AVA-AI-Voice-Agent-for-Asterisk) | 1284 | Python | An open-source AI Voice Agent that integrates with Asterisk/FreePBX using Audiosocket/RTP/Websocket technology         https://demo.agent678 |
-| [i365dev/free4chat](https://github.com/i365dev/free4chat) | 1234 | TypeScript | Temporary rooms for Humans and AI Agents — run, supervise and steer Agent Tasks without a permanent workspace. |
+| [fonoster/fonoster](https://github.com/fonoster/fonoster) | 8187 | TypeScript | The AI that answers the phone. |
+| [janhq/ichigo](https://github.com/janhq/ichigo) | 2494 | Python | Local realtime voice AI |
+| [Mentra-Community/MentraOS](https://github.com/Mentra-Community/MentraOS) | 2481 | TypeScript | MentraOS is the leading smart glasses OS. See live captions, stream your view, talk to AI, and capture photos hands-free on compatible glass |
+| [hkjarral/AVA-AI-Voice-Agent-for-Asterisk](https://github.com/hkjarral/AVA-AI-Voice-Agent-for-Asterisk) | 1287 | Python | An open-source AI Voice Agent that integrates with Asterisk/FreePBX using Audiosocket/RTP/Websocket technology         https://demo.agent678 |
+| [i365dev/free4chat](https://github.com/i365dev/free4chat) | 1236 | TypeScript | Temporary rooms for Humans and AI Agents — run, supervise and steer Agent Tasks without a permanent workspace. |
 | [modal-labs/quillman](https://github.com/modal-labs/quillman) | 1216 | Python | A voice chat app  |
 | [PromtEngineer/Verbi](https://github.com/PromtEngineer/Verbi) | 1125 | Python | A modular voice assistant application for experimenting with state-of-the-art transcription, response generation, and text-to-speech models. |
-| [pheonix-delta/axiom-voice-agent](https://github.com/pheonix-delta/axiom-voice-agent) | 150 | Python | Run a <400ms latency Voice Agent on just 4GB VRAM. Fully offline, no API keys required. Optimized for GTX 1650 and edge robotics with zero-c |
-| [PulseBeamDev/pulsebeam](https://github.com/PulseBeamDev/pulsebeam) | 70 | Rust | The open-source realtime stack for audio, video, and data. Built to stay out of your way. |
+| [pheonix-delta/axiom-voice-agent](https://github.com/pheonix-delta/axiom-voice-agent) | 152 | Python | Run a <400ms latency Voice Agent on just 4GB VRAM. Fully offline, no API keys required. Optimized for GTX 1650 and edge robotics with zero-c |
+| [PulseBeamDev/pulsebeam](https://github.com/PulseBeamDev/pulsebeam) | 71 | Rust | The open-source realtime stack for audio, video, and data. Built to stay out of your way. |

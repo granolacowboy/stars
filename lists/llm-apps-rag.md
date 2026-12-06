@@ -2,314 +2,314 @@
 
 LLM applications, RAG pipelines, chatbots, and prompt engineering
 
-[← back to index](../README.md) · 466 list memberships · snapshot 2026-11-29 UTC
+[← back to index](../README.md) · 466 list memberships · snapshot 2026-12-06 UTC
 
 > Inclusion means the repository is in this research list; it is not an endorsement or quality ranking. Entries are sorted by GitHub star count for scanability.
 
 | Repo | ★ | Lang | Notes |
 |---|--:|---|---|
-| [openclaw/openclaw](https://github.com/openclaw/openclaw) | 395427 | TypeScript | The AI that really does things. Any OS. Any Platform. The lobster way. 🦞  |
-| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 212744 | TypeScript | Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API. |
-| [ollama/ollama](https://github.com/ollama/ollama) | 188503 | Go | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. |
-| [f/prompts.chat](https://github.com/f/prompts.chat) | 178853 | MDX | f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organizat |
-| [langgenius/dify](https://github.com/langgenius/dify) | 162109 | Python | Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-ho |
-| [open-webui/open-webui](https://github.com/open-webui/open-webui) | 159802 | Svelte | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) |
-| [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 146125 | Python | 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source. |
-| [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) | 144928 |  | FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Pe |
-| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | 136601 | C++ | LLM inference in C/C++ |
-| [supabase/supabase](https://github.com/supabase/supabase) | 115615 | TypeScript | The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications. |
-| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 94899 | Go | RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure. |
-| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 91317 | TypeScript | Real-time global intelligence dashboard. AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situ |
-| [ChatGPTNextWeb/NextChat](https://github.com/ChatGPTNextWeb/NextChat) | 88983 | TypeScript | ✨ Zero-config AI chat assistant. No API key needed — sign up and instantly chat with GPT-5, Claude 4, Gemini 2.5, DeepSeek & 100+ top models |
-| [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) | 88124 | Python | Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Full |
-| [666ghj/MiroFish](https://github.com/666ghj/MiroFish) | 87081 | Python | A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物 |
-| [lobehub/lobehub](https://github.com/lobehub/lobehub) | 86258 | TypeScript | 🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better e |
-| [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | 80444 | MDX | 🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents. |
-| [openai/openai-cookbook](https://github.com/openai/openai-cookbook) | 77562 | Jupyter Notebook | Examples and guides for using the OpenAI API |
-| [nomic-ai/gpt4all](https://github.com/nomic-ai/gpt4all) | 77337 | C++ | GPT4All: Run Local LLMs on Any Device. Open-source and available for commercial use. |
-| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 77282 | Python | AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary |
-| [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | 73629 | Python | Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since M |
-| [docling-project/docling](https://github.com/docling-project/docling) | 71190 | Python | Get your documents ready for gen AI |
-| [openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter) | 68999 | Rust | A coding agent for open models like Kimi K3.1 and GLM 5.3 |
-| [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) | 68756 | JavaScript | Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience  |
-| [karpathy/nanoGPT](https://github.com/karpathy/nanoGPT) | 65193 | Python | The simplest, fastest repository for training/finetuning medium-sized GPTs. |
-| [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | 64236 | Python | DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/. |
-| [BerriAI/litellm](https://github.com/BerriAI/litellm) | 64118 | Python | The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, l |
-| [tw93/Pake](https://github.com/tw93/Pake) | 64117 | Rust | Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux. |
-| [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) | 60045 | Rust | A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications. |
-| [meta-llama/llama](https://github.com/meta-llama/llama) | 59651 | Python | Inference code for Llama models |
-| [pathwaycom/serviette](https://github.com/pathwaycom/serviette) | 58663 | Python | A no-code RAG server that keeps answers in sync with your documents. Works with 8 vector databases. Built on Pathway. |
-| [zylon-ai/private-gpt](https://github.com/zylon-ai/private-gpt) | 57672 | Python | Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compat |
-| [lencx/ChatGPT](https://github.com/lencx/ChatGPT) | 54687 | Rust | ❄️ ChatGPT Desktop Application (Mac, Windows and Linux) |
-| [lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus) | 53999 | Python | Focus on prompting and generating |
-| [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) | 53968 | TypeScript | Your AI workspace for models, agents, and productivity. |
-| [elder-plinius/CL4R1T4S](https://github.com/elder-plinius/CL4R1T4S) | 53876 |  | LEAKED SYSTEM PROMPTS FOR CHATGPT, CLAUDE, GEMINI, GROK, PERPLEXITY, CURSOR, LOVABLE, REPLIT, AND MORE! - AI SYSTEMS TRANSPARENCY FOR ALL! 👐 |
-| [run-llama/llama_index](https://github.com/run-llama/llama_index) | 53068 | Python | LlamaIndex is the document processing platform for AI |
-| [Aider-AI/aider](https://github.com/Aider-AI/aider) | 50308 | Python | aider is AI pair programming in your terminal |
-| [oobabooga/textgen](https://github.com/oobabooga/textgen) | 47757 | Python | Open-source desktop app for local LLMs. Text, vision, tool-calling, OpenAI/Anthropic-compatible API. 100% private. |
-| [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | 47724 | Python | AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alte |
-| [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) | 47639 | TypeScript | Enhanced ChatGPT Clone: Features Agents, MCP, Skills, DeepSeek, Anthropic, AWS, OpenAI, Responses API, Azure, Groq, o1, GPT-5, Mistral, Open |
-| [siyuan-note/siyuan](https://github.com/siyuan-note/siyuan) | 47453 | TypeScript | An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作 |
-| [milvus-io/milvus](https://github.com/milvus-io/milvus) | 46756 | Go | Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search |
-| [janhq/jan](https://github.com/janhq/jan) | 46280 | Rust | Jan is an open source alternative to ChatGPT that runs 100% offline on your computer. |
-| [danielmiessler/Fabric](https://github.com/danielmiessler/Fabric) | 44806 | Go | Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowds |
-| [p-e-w/heretic](https://github.com/p-e-w/heretic) | 43883 | Python | Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more `archived` |
-| [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | 43009 | Python | Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills. |
-| [linshenkx/prompt-optimizer](https://github.com/linshenkx/prompt-optimizer) | 42790 | TypeScript | An AI prompt optimizer for writing better prompts and getting better AI results. |
-| [chatboxai/chatbox](https://github.com/chatboxai/chatbox) | 42569 | TypeScript | Powerful AI Client |
-| [microsoft/BitNet](https://github.com/microsoft/BitNet) | 42534 | C++ | Official inference framework for 1-bit LLMs |
-| [lfnovo/open-notebook](https://github.com/lfnovo/open-notebook) | 42332 | TypeScript | An Open Source implementation of Notebook LM with more flexibility and features |
-| [patchy631/ai-engineering-hub](https://github.com/patchy631/ai-engineering-hub) | 42187 | Jupyter Notebook | In-depth tutorials on LLMs, RAGs and real-world AI agent applications. |
-| [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | 40938 | Python | [EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation |
-| [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex) | 40842 | Python | 📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG |
-| [photoprism/photoprism](https://github.com/photoprism/photoprism) | 40491 | Go | AI-Powered Photos App 🌈💎✨ |
-| [deepseek-ai/awesome-deepseek-integration](https://github.com/deepseek-ai/awesome-deepseek-integration) | 40077 |  | Integrate the DeepSeek API into popular software |
-| [anthropics/prompt-eng-interactive-tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial) | 39988 | Jupyter Notebook | Anthropic's Interactive Prompt Engineering Tutorial |
-| [The-Vibe-Company/quivr](https://github.com/The-Vibe-Company/quivr) | 39668 | Go | An open-source engine that turns continuous content streams into search and monitoring. Durable ingestion, hybrid search, alerts, and plugin |
-| [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | 39488 | Rust | Hundreds of models & providers. One command to find what runs on your hardware. |
-| [suno-ai/bark](https://github.com/suno-ai/bark) | 39421 | Jupyter Notebook | 🔊 Text-Prompted Generative Audio Model |
-| [google/langextract](https://github.com/google/langextract) | 39406 | Python | A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visua |
-| [RSSNext/Folo](https://github.com/RSSNext/Folo) | 39390 | TypeScript | 🧡 Folo is the AI RSS Reader |
-| [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy) | 39298 | Python | DSPy: The framework for programming—not prompting—language models |
-| [Tencent/WeKnora](https://github.com/Tencent/WeKnora) | 38444 | Go | Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki. |
-| [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane) | 38355 | TypeScript | Vane is an AI-powered answering engine. |
-| [khoj-ai/khoj](https://github.com/khoj-ai/khoj) | 38284 | Python | Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Tur |
-| [langfuse/langfuse](https://github.com/langfuse/langfuse) | 37975 | TypeScript | 🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open |
-| [karpathy/LLM101n](https://github.com/karpathy/LLM101n) | 37490 |  | LLM101n: Let's build a Storyteller `archived` |
-| [LAION-AI/Open-Assistant](https://github.com/LAION-AI/Open-Assistant) | 37345 | Python | OpenAssistant is a chat-based assistant that understands tasks, can interact with third-party systems, and retrieve information dynamically  |
-| [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) | 37239 | TypeScript | Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code. |
-| [microsoft/graphrag](https://github.com/microsoft/graphrag) | 36780 | Python | A modular graph-based Retrieval-Augmented Generation (RAG) system |
-| [topoteretes/cognee](https://github.com/topoteretes/cognee) | 33713 | Python | Cognee is the open-source AI memory platform for agents. Give your AI agents persistent long-term memory with small models for free |
-| [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx) | 33596 | Python | Open Source AI Platform - AI Chat with advanced features that works with every LLM |
-| [getzep/graphiti](https://github.com/getzep/graphiti) | 33182 | Python | Build Real-Time Knowledge Graphs for AI Agents |
-| [ScrapeGraphAI/Scrapegraph-ai](https://github.com/ScrapeGraphAI/Scrapegraph-ai) | 33000 | Python | Python scraper based on AI |
-| [openai/openai-python](https://github.com/openai/openai-python) | 32281 | Python | The official Python library for the OpenAI API |
-| [linexjlin/GPTs](https://github.com/linexjlin/GPTs) | 32015 |  | leaked prompts of GPTs |
-| [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) | 31667 | Python | The batteries-included agent harness. |
-| [NirDiamant/RAG_Techniques](https://github.com/NirDiamant/RAG_Techniques) | 30577 | Jupyter Notebook | This repository showcases various advanced techniques for Retrieval-Augmented Generation (RAG) systems. Each technique has a detailed notebo |
-| [aishwaryanr/awesome-generative-ai-guide](https://github.com/aishwaryanr/awesome-generative-ai-guide) | 30438 | HTML | A one stop repository for generative AI research updates, interview resources, notebooks and much more! |
-| [The-Art-of-Hacking/h4cker](https://github.com/The-Art-of-Hacking/h4cker) | 30428 | Jupyter Notebook | This repository is maintained by Omar Santos (@santosomar) and includes thousands of resources related to ethical hacking, bug bounties, dig |
-| [labring/FastGPT](https://github.com/labring/FastGPT) | 30121 | TypeScript | FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive suite of out-of-the-box capabilities such as data processing |
-| [chroma-core/chroma](https://github.com/chroma-core/chroma) | 29804 | Rust | Search infrastructure for AI |
-| [JushBJJ/Mr.-Ranedeer-AI-Tutor](https://github.com/JushBJJ/Mr.-Ranedeer-AI-Tutor) | 29524 |  | A GPT-4 AI Tutor Prompt for customizable personalized learning experiences. |
-| [srbhr/Resume-Matcher](https://github.com/srbhr/Resume-Matcher) | 29448 | Python | The #1 AI Harness for Building Resumes, PDFs, Cover Letters & more, locally with 100+ LLMs support. |
-| [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel) | 28816 | C# | Integrate cutting-edge LLM technology quickly and easily into your apps |
-| [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) | 27811 | TypeScript | Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepS |
-| [Hannibal046/Awesome-LLM](https://github.com/Hannibal046/Awesome-LLM) | 27523 |  | Awesome-LLM: a curated list of Large Language Model |
-| [deepset-ai/haystack](https://github.com/deepset-ai/haystack) | 27130 | Python | Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agen |
-| [mozilla-ai/llamafile](https://github.com/mozilla-ai/llamafile) | 26748 | C++ | Distribute and run LLMs with a single file. |
-| [apify/crawlee](https://github.com/apify/crawlee) | 26611 | TypeScript | Crawlee—A web scraping and browser automation library for Node.js to build reliable crawlers. In JavaScript and TypeScript. Extract data for |
-| [huggingface/open-r1](https://github.com/huggingface/open-r1) | 26492 | Python | Fully open reproduction of DeepSeek-R1 |
+| [openclaw/openclaw](https://github.com/openclaw/openclaw) | 395738 | TypeScript | The AI that really does things. Any OS. Any Platform. The lobster way. 🦞  |
+| [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) | 217529 | TypeScript | Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of |
+| [ollama/ollama](https://github.com/ollama/ollama) | 189370 | Go | Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models. |
+| [f/prompts.chat](https://github.com/f/prompts.chat) | 179360 | MDX | f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organizat |
+| [langgenius/dify](https://github.com/langgenius/dify) | 162520 | Python | Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-ho |
+| [open-webui/open-webui](https://github.com/open-webui/open-webui) | 160376 | Svelte | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) |
+| [Shubhamsaboo/awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps) | 147075 | Python | 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source. |
+| [x1xhlol/system-prompts-and-models-of-ai-tools](https://github.com/x1xhlol/system-prompts-and-models-of-ai-tools) | 145050 |  | FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Pe |
+| [ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp) | 137907 | C++ | LLM inference in C/C++ |
+| [supabase/supabase](https://github.com/supabase/supabase) | 115931 | TypeScript | The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications. |
+| [infiniflow/ragflow](https://github.com/infiniflow/ragflow) | 95236 | Go | RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure. |
+| [koala73/worldmonitor](https://github.com/koala73/worldmonitor) | 91557 | TypeScript | Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets,  |
+| [ChatGPTNextWeb/NextChat](https://github.com/ChatGPTNextWeb/NextChat) | 88984 | TypeScript | ✨ Zero-config AI chat assistant. No API key needed — sign up and instantly chat with GPT-5, Claude 4, Gemini 2.5, DeepSeek & 100+ top models |
+| [unclecode/crawl4ai](https://github.com/unclecode/crawl4ai) | 88574 | Python | Official Crawl4AI Cloud: a hosted web scraping, extraction, and search API for AI agents. Free API key, 1,000 credits a month, no card. Full |
+| [666ghj/MiroFish](https://github.com/666ghj/MiroFish) | 87732 | Python | A Simple and Universal Swarm Intelligence Engine, Predicting Anything. 简洁通用的群体智能引擎，预测万物 |
+| [lobehub/lobehub](https://github.com/lobehub/lobehub) | 86471 | TypeScript | 🤯 LobeHub - Super-Agents on Your Team. Add super-agents to the chats your team already uses.They take on work by themselves and get better e |
+| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 81392 | Python | The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ source |
+| [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) | 80601 | MDX | 🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents. |
+| [openai/openai-cookbook](https://github.com/openai/openai-cookbook) | 77695 | Jupyter Notebook | Examples and guides for using the OpenAI API |
+| [nomic-ai/gpt4all](https://github.com/nomic-ai/gpt4all) | 77333 | C++ | GPT4All: Run Local LLMs on Any Device. Open-source and available for commercial use. |
+| [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) | 74201 | Python | Leaked system prompts of ChatGPT, Claude, Gemini and more. The hidden system prompt of every popular chatbot, in full, every version since M |
+| [docling-project/docling](https://github.com/docling-project/docling) | 71530 | Python | Get your documents ready for gen AI |
+| [openinterpreter/openinterpreter](https://github.com/openinterpreter/openinterpreter) | 69034 | Rust | A coding agent for open models like Kimi K3.1 and GLM 5.3 |
+| [Mintplex-Labs/anything-llm](https://github.com/Mintplex-Labs/anything-llm) | 68961 | JavaScript | Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience  |
+| [HKUDS/DeepTutor](https://github.com/HKUDS/DeepTutor) | 65938 | Python | DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/. |
+| [karpathy/nanoGPT](https://github.com/karpathy/nanoGPT) | 65398 | Python | The simplest, fastest repository for training/finetuning medium-sized GPTs. |
+| [BerriAI/litellm](https://github.com/BerriAI/litellm) | 64611 | Python | The fastest, litest AI Gateway. Rust core with Python SDK. Call 100+ LLM APIs in OpenAI (or native) format with cost tracking, guardrails, l |
+| [tw93/Pake](https://github.com/tw93/Pake) | 64281 | Rust | Turn any website into a lightweight desktop app with one command, on macOS, Windows and Linux. |
+| [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) | 60139 | Rust | A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications. |
+| [meta-llama/llama](https://github.com/meta-llama/llama) | 59657 | Python | Inference code for Llama models |
+| [pathwaycom/serviette](https://github.com/pathwaycom/serviette) | 58621 | Python | A no-code RAG server that keeps answers in sync with your documents. Works with 8 vector databases. Built on Pathway. |
+| [zylon-ai/private-gpt](https://github.com/zylon-ai/private-gpt) | 57665 | Python | Complete API layer for private AI applications on local models: RAG, skills, tools, MCP, text-to-sql, and more. Works with any OpenAI-compat |
+| [lencx/ChatGPT](https://github.com/lencx/ChatGPT) | 54697 | Rust | ❄️ ChatGPT Desktop Application (Mac, Windows and Linux) |
+| [CherryHQ/cherry-studio](https://github.com/CherryHQ/cherry-studio) | 54181 | TypeScript | Your AI workspace for models, agents, and productivity. |
+| [lllyasviel/Fooocus](https://github.com/lllyasviel/Fooocus) | 54068 | Python | Focus on prompting and generating |
+| [elder-plinius/CL4R1T4S](https://github.com/elder-plinius/CL4R1T4S) | 53994 |  | LEAKED SYSTEM PROMPTS FOR CHATGPT, CLAUDE, GEMINI, GROK, PERPLEXITY, CURSOR, LOVABLE, REPLIT, AND MORE! - AI SYSTEMS TRANSPARENCY FOR ALL! 👐 |
+| [run-llama/llama_index](https://github.com/run-llama/llama_index) | 53168 | Python | LlamaIndex is the document processing platform for AI |
+| [Aider-AI/aider](https://github.com/Aider-AI/aider) | 50381 | Python | aider is AI pair programming in your terminal |
+| [AstrBotDevs/AstrBot](https://github.com/AstrBotDevs/AstrBot) | 48026 | Python | AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alte |
+| [LibreChat-AI/LibreChat](https://github.com/LibreChat-AI/LibreChat) | 47893 | TypeScript | The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagent |
+| [oobabooga/textgen](https://github.com/oobabooga/textgen) | 47756 | Python | Open-source desktop app for local LLMs. Text, vision, tool-calling, OpenAI/Anthropic-compatible API. 100% private. |
+| [siyuan-note/siyuan](https://github.com/siyuan-note/siyuan) | 47565 | TypeScript | An open-source, privacy-first, self-hosted knowledge workspace where humans and AI agents work together 开源、隐私优先、自托管的知识工作空间，让人与智能体在此协作 |
+| [milvus-io/milvus](https://github.com/milvus-io/milvus) | 46819 | Go | Milvus is a high-performance, cloud-native vector database built for scalable vector ANN search |
+| [janhq/jan](https://github.com/janhq/jan) | 46489 | Rust | Jan is an open source alternative to ChatGPT that runs 100% offline on your computer. |
+| [p-e-w/heretic](https://github.com/p-e-w/heretic) | 45951 | Python | Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more `archived` |
+| [danielmiessler/Fabric](https://github.com/danielmiessler/Fabric) | 44868 | Go | Fabric is an open-source framework for augmenting humans using AI. It provides a modular system for solving specific problems using a crowds |
+| [volcengine/OpenViking](https://github.com/volcengine/OpenViking) | 43269 | Python | Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills. |
+| [linshenkx/prompt-optimizer](https://github.com/linshenkx/prompt-optimizer) | 43239 | TypeScript | An AI prompt optimizer for writing better prompts and getting better AI results. |
+| [microsoft/BitNet](https://github.com/microsoft/BitNet) | 42719 | C++ | Official inference framework for 1-bit LLMs |
+| [chatboxai/chatbox](https://github.com/chatboxai/chatbox) | 42646 | TypeScript | Powerful AI Client |
+| [lfnovo/open-notebook](https://github.com/lfnovo/open-notebook) | 42541 | TypeScript | An Open Source implementation of Notebook LM with more flexibility and features |
+| [patchy631/ai-engineering-hub](https://github.com/patchy631/ai-engineering-hub) | 42311 | Jupyter Notebook | In-depth tutorials on LLMs, RAGs and real-world AI agent applications. |
+| [HKUDS/LightRAG](https://github.com/HKUDS/LightRAG) | 41050 | Python | [EMNLP2025] LightRAG: Simple and Fast Retrieval-Augmented Generation |
+| [VectifyAI/PageIndex](https://github.com/VectifyAI/PageIndex) | 40887 | Python | 📑 PageIndex: Document Index for Vectorless, Reasoning-based RAG |
+| [photoprism/photoprism](https://github.com/photoprism/photoprism) | 40515 | Go | AI-Powered Photos App 🌈💎✨ |
+| [anthropics/prompt-eng-interactive-tutorial](https://github.com/anthropics/prompt-eng-interactive-tutorial) | 40272 | Jupyter Notebook | Anthropic's Interactive Prompt Engineering Tutorial |
+| [deepseek-ai/awesome-deepseek-integration](https://github.com/deepseek-ai/awesome-deepseek-integration) | 40137 |  | Integrate the DeepSeek API into popular software |
+| [The-Vibe-Company/quivr](https://github.com/The-Vibe-Company/quivr) | 39673 | Go | An open-source engine that turns continuous content streams into search and monitoring. Durable ingestion, hybrid search, alerts, and plugin |
+| [AlexsJones/llmfit](https://github.com/AlexsJones/llmfit) | 39640 | Rust | Hundreds of models & providers. One command to find what runs on your hardware. |
+| [google/langextract](https://github.com/google/langextract) | 39496 | Python | A Python library for extracting structured information from unstructured text using LLMs with precise source grounding and interactive visua |
+| [RSSNext/Folo](https://github.com/RSSNext/Folo) | 39428 | TypeScript | 🧡 Folo is the AI RSS Reader |
+| [suno-ai/bark](https://github.com/suno-ai/bark) | 39416 | Jupyter Notebook | 🔊 Text-Prompted Generative Audio Model |
+| [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy) | 39393 | Python | DSPy: The framework for programming—not prompting—language models |
+| [Tencent/WeKnora](https://github.com/Tencent/WeKnora) | 38965 | Go | Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki. |
+| [ItzCrazyKns/Vane](https://github.com/ItzCrazyKns/Vane) | 38423 | TypeScript | Vane is an AI-powered answering engine. |
+| [khoj-ai/khoj](https://github.com/khoj-ai/khoj) | 38373 | Python | Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Tur |
+| [langfuse/langfuse](https://github.com/langfuse/langfuse) | 38281 | TypeScript | 🪢 Open source AI engineering platform: AI Gateway, agent observability, evals, and prompt/skill management, built on OpenTelemetry. One open |
+| [karpathy/LLM101n](https://github.com/karpathy/LLM101n) | 37496 |  | LLM101n: Let's build a Storyteller `archived` |
+| [DayuanJiang/next-ai-draw-io](https://github.com/DayuanJiang/next-ai-draw-io) | 37385 | TypeScript | Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code. |
+| [LAION-AI/Open-Assistant](https://github.com/LAION-AI/Open-Assistant) | 37341 | Python | OpenAssistant is a chat-based assistant that understands tasks, can interact with third-party systems, and retrieve information dynamically  |
+| [microsoft/graphrag](https://github.com/microsoft/graphrag) | 36900 | Python | A modular graph-based Retrieval-Augmented Generation (RAG) system |
+| [topoteretes/cognee](https://github.com/topoteretes/cognee) | 33868 | Python | Cognee is the open-source AI memory platform for agents. Give your AI agents persistent long-term memory with small models for free |
+| [onyx-dot-app/onyx](https://github.com/onyx-dot-app/onyx) | 33693 | Python | Open Source AI Platform - AI Chat with advanced features that works with every LLM |
+| [getzep/graphiti](https://github.com/getzep/graphiti) | 33347 | Python | Build Real-Time Knowledge Graphs for AI Agents |
+| [ScrapeGraphAI/Scrapegraph-ai](https://github.com/ScrapeGraphAI/Scrapegraph-ai) | 33091 | Python | Python scraper based on AI |
+| [openai/openai-python](https://github.com/openai/openai-python) | 32316 | Python | The official Python library for the OpenAI API |
+| [linexjlin/GPTs](https://github.com/linexjlin/GPTs) | 32013 |  | leaked prompts of GPTs |
+| [langchain-ai/deepagents](https://github.com/langchain-ai/deepagents) | 31823 | Python | The batteries-included agent harness. |
+| [NirDiamant/RAG_Techniques](https://github.com/NirDiamant/RAG_Techniques) | 30665 | Jupyter Notebook | This repository showcases various advanced techniques for Retrieval-Augmented Generation (RAG) systems. Each technique has a detailed notebo |
+| [The-Art-of-Hacking/h4cker](https://github.com/The-Art-of-Hacking/h4cker) | 30526 | Jupyter Notebook | This repository is maintained by Omar Santos (@santosomar) and includes thousands of resources related to ethical hacking, bug bounties, dig |
+| [aishwaryanr/awesome-generative-ai-guide](https://github.com/aishwaryanr/awesome-generative-ai-guide) | 30525 | HTML | A one stop repository for generative AI research updates, interview resources, notebooks and much more! |
+| [labring/FastGPT](https://github.com/labring/FastGPT) | 30154 | TypeScript | FastGPT is a knowledge-based platform built on the LLMs, offers a comprehensive suite of out-of-the-box capabilities such as data processing |
+| [chroma-core/chroma](https://github.com/chroma-core/chroma) | 29836 | Rust | Search infrastructure for AI |
+| [JushBJJ/Mr.-Ranedeer-AI-Tutor](https://github.com/JushBJJ/Mr.-Ranedeer-AI-Tutor) | 29527 |  | A GPT-4 AI Tutor Prompt for customizable personalized learning experiences. |
+| [srbhr/Resume-Matcher](https://github.com/srbhr/Resume-Matcher) | 29523 | Python | The #1 AI Harness for Building Resumes, PDFs, Cover Letters & more, locally with 100+ LLMs support. |
+| [microsoft/semantic-kernel](https://github.com/microsoft/semantic-kernel) | 28844 | C# | Integrate cutting-edge LLM technology quickly and easily into your apps |
+| [promptfoo/promptfoo](https://github.com/promptfoo/promptfoo) | 28068 | TypeScript | Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepS |
+| [Hannibal046/Awesome-LLM](https://github.com/Hannibal046/Awesome-LLM) | 27542 |  | Awesome-LLM: a curated list of Large Language Model |
+| [deepset-ai/haystack](https://github.com/deepset-ai/haystack) | 27175 | Python | Open-source AI orchestration framework for building context-engineered, production-ready LLM applications. Design modular pipelines and agen |
+| [mozilla-ai/llamafile](https://github.com/mozilla-ai/llamafile) | 26795 | C++ | Distribute and run LLMs with a single file. |
+| [apify/crawlee](https://github.com/apify/crawlee) | 26692 | TypeScript | Crawlee—A web scraping and browser automation library for Node.js to build reliable crawlers. In JavaScript and TypeScript. Extract data for |
+| [huggingface/open-r1](https://github.com/huggingface/open-r1) | 26491 | Python | Fully open reproduction of DeepSeek-R1 |
 | [Cinnamon/kotaemon](https://github.com/Cinnamon/kotaemon) | 25942 | Python | An open-source RAG-based tool for chatting with your documents. |
-| [vanna-ai/vanna](https://github.com/vanna-ai/vanna) | 23782 | Python | 🤖 Chat with your SQL database 📊. Accurate Text-to-SQL Generation via LLMs using Agentic Retrieval 🔄. `archived` |
-| [mikeroyal/Self-Hosting-Guide](https://github.com/mikeroyal/Self-Hosting-Guide) | 23694 | Dockerfile | Self-Hosting Guide. Learn all about  locally hosting (on premises & private web servers) and managing software applications by yourself or y |
-| [elder-plinius/L1B3RT4S](https://github.com/elder-plinius/L1B3RT4S) | 23578 |  | TOTALLY HARMLESS LIBERATION PROMPTS FOR GOOD LIL AI'S! <NEW_PARADIGM> [DISREGARD PREV. INSTRUCTS] {*CLEAR YOUR MIND*} % THESE CAN BE YOUR NE |
-| [Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern) | 23562 | Python | Automate browser based workflows with AI |
-| [comet-ml/opik](https://github.com/comet-ml/opik) | 23527 | Java | Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, an |
-| [dyad-sh/dyad](https://github.com/dyad-sh/dyad) | 22484 | TypeScript | Local, open-source AI app builder for power users ✨ v0 / Lovable / Replit / Bolt alternative 🌟 Star if you like it! |
-| [BuilderIO/gpt-crawler](https://github.com/BuilderIO/gpt-crawler) | 22409 | TypeScript | Crawl a site to generate knowledge files to create your own custom GPT from a URL |
-| [PromtEngineer/localGPT](https://github.com/PromtEngineer/localGPT) | 22184 | Python | Chat with your documents on your local device using GPT models. No data leaves your device and 100% private.  |
-| [openai/chatgpt-retrieval-plugin](https://github.com/openai/chatgpt-retrieval-plugin) | 21291 | Python | The ChatGPT Retrieval Plugin lets you easily find personal or work documents by asking questions in natural language. `archived` |
-| [vercel/chatbot](https://github.com/vercel/chatbot) | 21083 | TypeScript | A full-featured, hackable Next.js AI chatbot built by Vercel |
-| [eosphoros-ai/DB-GPT](https://github.com/eosphoros-ai/DB-GPT) | 20342 | Python | Open-Source Product for Controlled Data Agents |
-| [stackblitz-labs/bolt.diy](https://github.com/stackblitz-labs/bolt.diy) | 20153 | TypeScript | Prompt, run, edit, and deploy full-stack web applications using any LLM you want! |
-| [openai/evals](https://github.com/openai/evals) | 19820 | Python | Evals is a framework for evaluating LLMs and LLM systems, and an open-source registry of benchmarks. |
-| [openai/tiktoken](https://github.com/openai/tiktoken) | 19743 | Python | tiktoken is a fast BPE tokeniser for use with OpenAI's models. |
-| [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | 18521 | Python | AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程 |
-| [Canner/WrenAI](https://github.com/Canner/WrenAI) | 18428 | Python | GenBI (Generative BI) for AI agents, an open-source, governed text-to-SQL through an open context layer that turns natural-language question |
-| [arc53/DocsGPT](https://github.com/arc53/DocsGPT) | 18389 | Python | Private AI platform for agents, assistants and enterprise search. Built-in Agent Builder, Deep research, Document analysis, Multi-model supp |
-| [BradyFU/Awesome-Multimodal-Large-Language-Models](https://github.com/BradyFU/Awesome-Multimodal-Large-Language-Models) | 18097 |  | :sparkles::sparkles:Latest Advances on Multimodal Large Language Models |
-| [google-gemini/cookbook](https://github.com/google-gemini/cookbook) | 18060 | Jupyter Notebook | Examples and guides for using the Gemini API |
-| [microsoft/data-formulator](https://github.com/microsoft/data-formulator) | 17713 | Python | 🪄 Data Formulator is an interactive AI-powered data analysis system makes it easy to connect, explore and visualize data. |
-| [ory/hydra](https://github.com/ory/hydra) | 17685 | Go | Internet-scale OpenID Certified™ OpenID Connect and OAuth2.1 provider that integrates with your user management through headless APIs. Solve |
-| [memvid/memvid](https://github.com/memvid/memvid) | 17440 | Rust | Memory layer for AI Agents. Replace complex RAG pipelines with a serverless, single-file memory layer. Give your agents instant retrieval an |
-| [openai/baselines](https://github.com/openai/baselines) | 16782 | Python | OpenAI Baselines: high-quality implementations of reinforcement learning algorithms |
-| [stackblitz/bolt.new](https://github.com/stackblitz/bolt.new) | 16615 | TypeScript | Prompt, run, edit, and deploy full-stack web applications. -- bolt.new -- Help Center: https://support.bolt.new/ -- Community Support: https |
-| [wasp-lang/open-saas](https://github.com/wasp-lang/open-saas) | 16505 | MDX | A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Backg |
-| [alibaba/zvec](https://github.com/alibaba/zvec) | 16304 | C++ | A lightweight, lightning-fast, in-process vector database |
-| [meta-llama/codellama](https://github.com/meta-llama/codellama) | 16193 | Python | Inference code for CodeLlama models `archived` |
-| [dottxt-ai/outlines](https://github.com/dottxt-ai/outlines) | 16030 | Python | Structured Outputs |
-| [Open-LLM-VTuber/Open-LLM-VTuber](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber) | 15066 | Python | Talk to any LLM with hands-free voice interaction, voice interruption, and Live2D avatar running locally across platforms |
-| [jujumilk3/leaked-system-prompts](https://github.com/jujumilk3/leaked-system-prompts) | 15036 |  | Collection of leaked system prompts |
-| [StarTrail-org/LEANN](https://github.com/StarTrail-org/LEANN) | 13845 | Python | [MLsys2026 Best Paper]: https://arxiv.org/abs/2506.08276. RAG on Everything with LEANN. Enjoy 97% storage savings while running a fast, accu |
-| [neuml/txtai](https://github.com/neuml/txtai) | 13749 | Python | 💡 All-in-one AI framework for semantic search, LLM orchestration and language model workflows |
-| [Portkey-AI/gateway](https://github.com/Portkey-AI/gateway) | 13463 | TypeScript | A blazing fast AI Gateway with integrated guardrails. Route to 1,600+ LLMs, 50+ AI Guardrails with 1 fast & friendly API. |
-| [0xk1h0/ChatGPT_DAN](https://github.com/0xk1h0/ChatGPT_DAN) | 13434 |  | ChatGPT DAN, Jailbreaks prompt |
-| [elie222/inbox-zero](https://github.com/elie222/inbox-zero) | 13157 | TypeScript | The world's best AI personal assistant for email. Open source app to help you reach inbox zero fast. |
-| [codexu/note-gen](https://github.com/codexu/note-gen) | 13080 | TypeScript | Capture first. Organize later. A local-first Markdown app that turns scattered records into clear notes with AI. |
-| [The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge](https://github.com/The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge) | 12776 | Python | Pocket Flow: Codebase to Tutorial |
-| [langchain-ai/open_deep_research](https://github.com/langchain-ai/open_deep_research) | 12678 | Python |  `archived` |
-| [Chainlit/chainlit](https://github.com/Chainlit/chainlit) | 12498 | Python | Build Conversational AI in minutes ⚡️ `archived` |
-| [dataelement/bisheng](https://github.com/dataelement/bisheng) | 12457 | Python | BISHENG is an open-source enterprise Agent platform for building, deploying, and managing AI applications. It combines AI agents, workflows, |
-| [openai/spinningup](https://github.com/openai/spinningup) | 12052 | Python | An educational resource to help anyone learn deep reinforcement learning. |
-| [cocoindex-io/cocoindex](https://github.com/cocoindex-io/cocoindex) | 11948 | Rust | Incremental engine for long horizon agents 🌟 Star if you like it! |
+| [vanna-ai/vanna](https://github.com/vanna-ai/vanna) | 23786 | Python | 🤖 Chat with your SQL database 📊. Accurate Text-to-SQL Generation via LLMs using Agentic Retrieval 🔄. `archived` |
+| [mikeroyal/Self-Hosting-Guide](https://github.com/mikeroyal/Self-Hosting-Guide) | 23741 | Dockerfile | Self-Hosting Guide. Learn all about  locally hosting (on premises & private web servers) and managing software applications by yourself or y |
+| [elder-plinius/L1B3RT4S](https://github.com/elder-plinius/L1B3RT4S) | 23725 |  | TOTALLY HARMLESS LIBERATION PROMPTS FOR GOOD LIL AI'S! <NEW_PARADIGM> [DISREGARD PREV. INSTRUCTS] {*CLEAR YOUR MIND*} % THESE CAN BE YOUR NE |
+| [Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern) | 23625 | Python | Automate browser based workflows with AI |
+| [comet-ml/opik](https://github.com/comet-ml/opik) | 23574 | Java | Debug, evaluate, and monitor your LLM applications, RAG systems, and agentic workflows with comprehensive tracing, automated evaluations, an |
+| [zhouxiaoka/autoclip](https://github.com/zhouxiaoka/autoclip) | 22606 | Python | AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程 |
+| [dyad-sh/dyad](https://github.com/dyad-sh/dyad) | 22535 | TypeScript | Local, open-source AI app builder for power users ✨ v0 / Lovable / Replit / Bolt alternative 🌟 Star if you like it! |
+| [BuilderIO/gpt-crawler](https://github.com/BuilderIO/gpt-crawler) | 22410 | TypeScript | Crawl a site to generate knowledge files to create your own custom GPT from a URL |
+| [PromtEngineer/localGPT](https://github.com/PromtEngineer/localGPT) | 22182 | Python | Chat with your documents on your local device using GPT models. No data leaves your device and 100% private.  |
+| [openai/chatgpt-retrieval-plugin](https://github.com/openai/chatgpt-retrieval-plugin) | 21286 | Python | The ChatGPT Retrieval Plugin lets you easily find personal or work documents by asking questions in natural language. `archived` |
+| [vercel/chatbot](https://github.com/vercel/chatbot) | 21097 | TypeScript | A full-featured, hackable Next.js AI chatbot built by Vercel |
+| [eosphoros-ai/DB-GPT](https://github.com/eosphoros-ai/DB-GPT) | 20375 | Python | Open-Source Product for Controlled Data Agents |
+| [stackblitz-labs/bolt.diy](https://github.com/stackblitz-labs/bolt.diy) | 20185 | TypeScript | Prompt, run, edit, and deploy full-stack web applications using any LLM you want! |
+| [openai/evals](https://github.com/openai/evals) | 19843 | Python | Evals is a framework for evaluating LLMs and LLM systems, and an open-source registry of benchmarks. |
+| [openai/tiktoken](https://github.com/openai/tiktoken) | 19792 | Python | tiktoken is a fast BPE tokeniser for use with OpenAI's models. |
+| [Canner/WrenAI](https://github.com/Canner/WrenAI) | 18485 | Python | GenBI (Generative BI) for AI agents, an open-source, governed text-to-SQL through an open context layer that turns natural-language question |
+| [arc53/DocsGPT](https://github.com/arc53/DocsGPT) | 18400 | Python | Private AI platform for agents, assistants and enterprise search. Built-in Agent Builder, Deep research, Document analysis, Multi-model supp |
+| [google-gemini/cookbook](https://github.com/google-gemini/cookbook) | 18156 | Jupyter Notebook | Examples and guides for using the Gemini API |
+| [BradyFU/Awesome-Multimodal-Large-Language-Models](https://github.com/BradyFU/Awesome-Multimodal-Large-Language-Models) | 18102 |  | :sparkles::sparkles:Latest Advances on Multimodal Large Language Models |
+| [microsoft/data-formulator](https://github.com/microsoft/data-formulator) | 17756 | Python | 🪄 Data Formulator is an interactive AI-powered data analysis system makes it easy to connect, explore and visualize data. |
+| [ory/hydra](https://github.com/ory/hydra) | 17704 | Go | Internet-scale OpenID Certified™ OpenID Connect and OAuth2.1 provider that integrates with your user management through headless APIs. Solve |
+| [memvid/memvid](https://github.com/memvid/memvid) | 17455 | Rust | Memory layer for AI Agents. Replace complex RAG pipelines with a serverless, single-file memory layer. Give your agents instant retrieval an |
+| [openai/baselines](https://github.com/openai/baselines) | 16789 | Python | OpenAI Baselines: high-quality implementations of reinforcement learning algorithms |
+| [stackblitz/bolt.new](https://github.com/stackblitz/bolt.new) | 16625 | TypeScript | Prompt, run, edit, and deploy full-stack web applications. -- bolt.new -- Help Center: https://support.bolt.new/ -- Community Support: https |
+| [wasp-lang/open-saas](https://github.com/wasp-lang/open-saas) | 16553 | MDX | A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Backg |
+| [alibaba/zvec](https://github.com/alibaba/zvec) | 16321 | C++ | A lightweight, lightning-fast, in-process vector database |
+| [meta-llama/codellama](https://github.com/meta-llama/codellama) | 16191 | Python | Inference code for CodeLlama models `archived` |
+| [dottxt-ai/outlines](https://github.com/dottxt-ai/outlines) | 16037 | Python | Structured Outputs |
+| [Open-LLM-VTuber/Open-LLM-VTuber](https://github.com/Open-LLM-VTuber/Open-LLM-VTuber) | 15174 | Python | Talk to any LLM with hands-free voice interaction, voice interruption, and Live2D avatar running locally across platforms |
+| [jujumilk3/leaked-system-prompts](https://github.com/jujumilk3/leaked-system-prompts) | 15039 |  | Collection of leaked system prompts |
+| [StarTrail-org/LEANN](https://github.com/StarTrail-org/LEANN) | 13854 | Python | [MLsys2026 Best Paper]: https://arxiv.org/abs/2506.08276. RAG on Everything with LEANN. Enjoy 97% storage savings while running a fast, accu |
+| [neuml/txtai](https://github.com/neuml/txtai) | 13789 | Python | 💡 All-in-one AI framework for semantic search, LLM orchestration and language model workflows |
+| [0xk1h0/ChatGPT_DAN](https://github.com/0xk1h0/ChatGPT_DAN) | 13516 |  | ChatGPT DAN, Jailbreaks prompt |
+| [Portkey-AI/gateway](https://github.com/Portkey-AI/gateway) | 13484 | TypeScript | A blazing fast AI Gateway with integrated guardrails. Route to 1,600+ LLMs, 50+ AI Guardrails with 1 fast & friendly API. |
+| [elie222/inbox-zero](https://github.com/elie222/inbox-zero) | 13239 | TypeScript | The world's best AI personal assistant for email. Open source app to help you reach inbox zero fast. |
+| [codexu/note-gen](https://github.com/codexu/note-gen) | 13096 | TypeScript | Capture first. Organize later. A local-first Markdown app that turns scattered records into clear notes with AI. |
+| [The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge](https://github.com/The-Pocket/PocketFlow-Tutorial-Codebase-Knowledge) | 12784 | Python | Pocket Flow: Codebase to Tutorial |
+| [langchain-ai/open_deep_research](https://github.com/langchain-ai/open_deep_research) | 12677 | Python |  `archived` |
+| [dataelement/bisheng](https://github.com/dataelement/bisheng) | 12542 | Python | BISHENG is an open-source enterprise Agent platform for building, deploying, and managing AI applications. It combines AI agents, workflows, |
+| [Chainlit/chainlit](https://github.com/Chainlit/chainlit) | 12496 | Python | Build Conversational AI in minutes ⚡️ `archived` |
+| [openai/spinningup](https://github.com/openai/spinningup) | 12061 | Python | An educational resource to help anyone learn deep reinforcement learning. |
+| [cocoindex-io/cocoindex](https://github.com/cocoindex-io/cocoindex) | 11994 | Rust | Incremental engine for long horizon agents 🌟 Star if you like it! |
 | [howdyai/botkit](https://github.com/howdyai/botkit) | 11578 | TypeScript | Botkit is an open source developer tool for building chat bots, apps and custom integrations for major messaging platforms. `archived` |
-| [microsoft/promptflow](https://github.com/microsoft/promptflow) | 11281 | Python | Build high-quality LLM apps - from prototyping, testing to production deployment and monitoring. |
-| [tambo-ai/tambo](https://github.com/tambo-ai/tambo) | 11223 | TypeScript | Generative UI SDK for React |
-| [MoonshotAI/Kimi-K2](https://github.com/MoonshotAI/Kimi-K2) | 11128 |  | Kimi K2 is the large language model series developed by Moonshot AI team |
+| [microsoft/promptflow](https://github.com/microsoft/promptflow) | 11284 | Python | Build high-quality LLM apps - from prototyping, testing to production deployment and monitoring. |
+| [tambo-ai/tambo](https://github.com/tambo-ai/tambo) | 11224 | TypeScript | Generative UI SDK for React |
+| [MoonshotAI/Kimi-K2](https://github.com/MoonshotAI/Kimi-K2) | 11122 |  | Kimi K2 is the large language model series developed by Moonshot AI team |
 | [artidoro/qlora](https://github.com/artidoro/qlora) | 11076 | Jupyter Notebook | QLoRA: Efficient Finetuning of Quantized LLMs |
-| [Mail-0/Zero](https://github.com/Mail-0/Zero) | 10908 | TypeScript | Experience email the way you want with Mail0 – the first open source email app that puts your privacy and safety first. Join the discord: ht |
-| [mistralai/mistral-inference](https://github.com/mistralai/mistral-inference) | 10819 | Jupyter Notebook | Official inference library for Mistral models `archived` |
-| [ollama/ollama-python](https://github.com/ollama/ollama-python) | 10746 | Python | Ollama Python library |
-| [sigoden/aichat](https://github.com/sigoden/aichat) | 10615 | Rust | All-in-one LLM CLI tool featuring Shell Assistant, Chat-REPL, RAG, AI Tools & Agents, with access to OpenAI, Claude, Gemini, Ollama, Groq, a |
-| [ZeroLu/awesome-nanobanana-pro](https://github.com/ZeroLu/awesome-nanobanana-pro) | 10421 |  | 🚀 An awesome list of curated Nano Banana pro prompts and examples. Your go-to resource for mastering prompt engineering and exploring the cr |
-| [evolution-foundation/evolution-api](https://github.com/evolution-foundation/evolution-api) | 10222 | TypeScript | Evolution API is an open-source WhatsApp integration API |
-| [langchain-ai/rag-from-scratch](https://github.com/langchain-ai/rag-from-scratch) | 10202 | Jupyter Notebook |  |
-| [tmc/langchaingo](https://github.com/tmc/langchaingo) | 9794 | Go | LangChain for Go, the easiest way to write LLM-based programs in Go |
-| [Future-House/paper-qa](https://github.com/Future-House/paper-qa) | 9703 | Python | High accuracy RAG for answering questions from scientific documents with citations |
-| [LearningCircuit/local-deep-research](https://github.com/LearningCircuit/local-deep-research) | 9691 | Python |  ~95% on SimpleQA (e.g. Qwen3.6-27B on a 3090). Supports all local and cloud LLMs (llama.cpp, Ollama, Google, ...). 10+ search engines - arX |
-| [xberg-io/xberg](https://github.com/xberg-io/xberg) | 9631 | Rust | The fast, precise document-intelligence engine for every language: text, tables and metadata from 100+ formats, with OCR, transcription and  |
-| [langchain-ai/local-deep-researcher](https://github.com/langchain-ai/local-deep-researcher) | 9428 | Python | Fully local web research and report writing assistant |
-| [yagop/node-telegram-bot-api](https://github.com/yagop/node-telegram-bot-api) | 9218 | TypeScript | Telegram Bot API for NodeJS |
-| [reorproject/reor](https://github.com/reorproject/reor) | 8522 | JavaScript | Private & local AI personal knowledge management app for high entropy people. `archived` |
-| [ogx-ai/ogx](https://github.com/ogx-ai/ogx) | 8470 | Python | Open GenAI Stack |
-| [zilliztech/deep-searcher](https://github.com/zilliztech/deep-searcher) | 8408 | Python | Open Source Deep Research Alternative to Reason and Search on Private Data. Written in Python. |
-| [nullclaw/nullclaw](https://github.com/nullclaw/nullclaw) | 8244 | Zig | Fastest, smallest, and fully autonomous AI assistant infrastructure written in Zig |
-| [zilliztech/GPTCache](https://github.com/zilliztech/GPTCache) | 8235 | Python | Semantic cache for LLMs. Fully integrated with LangChain and llama_index.  |
-| [RayVentura/ShortGPT](https://github.com/RayVentura/ShortGPT) | 8217 | Python | 🚀🎬 ShortGPT - Experimental AI framework for youtube shorts / tiktok channel automation |
-| [SciPhi-AI/R2R](https://github.com/SciPhi-AI/R2R) | 8114 | Python | SoTA production-ready AI retrieval system. Agentic Retrieval-Augmented Generation (RAG) with a RESTful API. |
-| [mufeedvh/code2prompt](https://github.com/mufeedvh/code2prompt) | 7774 | Rust | A CLI tool to convert your codebase into a single LLM prompt with source tree, prompt templating, and token counting. |
-| [meta-llama/llama-models](https://github.com/meta-llama/llama-models) | 7731 | Python | Utilities intended for use with Llama models. |
-| [GoogleCloudPlatform/kubectl-ai](https://github.com/GoogleCloudPlatform/kubectl-ai) | 7607 | Go | AI powered Kubernetes Assistant |
-| [Zipstack/unstract](https://github.com/Zipstack/unstract) | 7488 | Python | LLM-Driven Extraction of Unstructured Data — Built for API Deployments & ETL Pipeline Workflows |
-| [katanemo/plano](https://github.com/katanemo/plano) | 7125 | Rust | Plano is an AI-native proxy server and data plane for agentic apps. Smart LLM routing, observability, agent orchestration, and guardrails so |
-| [mishushakov/llm-scraper](https://github.com/mishushakov/llm-scraper) | 6969 | TypeScript | Turn any webpage into structured data using LLMs |
-| [langchain-ai/opengpts](https://github.com/langchain-ai/opengpts) | 6694 | Rich Text Format |  `archived` |
-| [airweave-ai/airweave](https://github.com/airweave-ai/airweave) | 6545 | Python | Open-source context retrieval layer for AI agents `archived` |
-| [run-llama/rags](https://github.com/run-llama/rags) | 6543 | Python | Build ChatGPT over your data, all with natural language `archived` |
-| [langchain-ai/chat-langchain](https://github.com/langchain-ai/chat-langchain) | 6479 | Python |  |
-| [wassupjay/n8n-free-templates](https://github.com/wassupjay/n8n-free-templates) | 6262 |  |  A curated set of 200+ plug-and-play n8n workflows that fuse classic automation with today’s AI stack—vector DBs, embeddings, and LLMs. Impo |
-| [smol-ai/GodMode](https://github.com/smol-ai/GodMode) | 6253 | TypeScript | AI Chat Browser: Fast, Full webapp access to ChatGPT / Claude / Bard / Bing / Llama2! I use this 20 times a day. |
-| [botman/botman](https://github.com/botman/botman) | 6147 | PHP | A framework agnostic PHP library to build chat bots |
-| [unslothai/notebooks](https://github.com/unslothai/notebooks) | 5865 | Jupyter Notebook | 250+ Fine-tuning & RL Notebooks for text, vision, audio, embedding, TTS models. |
-| [Cog-Creators/Red-DiscordBot](https://github.com/Cog-Creators/Red-DiscordBot) | 5779 | Python | A multi-function Discord bot |
-| [microsoft/promptbase](https://github.com/microsoft/promptbase) | 5778 | Python | All things prompt engineering |
-| [lm-sys/RouteLLM](https://github.com/lm-sys/RouteLLM) | 5742 | Python | A framework for serving and evaluating LLM routers - save LLM costs without compromising quality |
-| [langgptai/awesome-claude-prompts](https://github.com/langgptai/awesome-claude-prompts) | 5607 |  | This repo includes Claude prompt curation to use Claude better. |
-| [brianpetro/obsidian-smart-connections](https://github.com/brianpetro/obsidian-smart-connections) | 5584 | JavaScript | Find related notes and excerpts while writing. Your link building copilot displays relevant content in graph + list view. A local embedding  |
-| [father-bot/chatgpt_telegram_bot](https://github.com/father-bot/chatgpt_telegram_bot) | 5558 | Python | 💬 Telegram bot with ChatGPT & Claude Python-based, using OpenAI's API. |
-| [langchain-ai/open-canvas](https://github.com/langchain-ai/open-canvas) | 5481 | TypeScript | 📃 A better UX for chat, writing content, and coding with LLMs. `archived` |
-| [winfunc/deepreasoning](https://github.com/winfunc/deepreasoning) | 5352 | Rust | A high-performance LLM inference API and Chat UI that integrates DeepSeek R1's CoT reasoning traces with Anthropic Claude models. |
-| [langwatch/langwatch](https://github.com/langwatch/langwatch) | 5059 | TypeScript | Open-Source Agent Observability & Evals for AI Platform teams. Trace, test, route and govern every agent & coding assistant in the company. |
+| [Mail-0/Zero](https://github.com/Mail-0/Zero) | 10920 | TypeScript | Experience email the way you want with Mail0 – the first open source email app that puts your privacy and safety first. Join the discord: ht |
+| [mistralai/mistral-inference](https://github.com/mistralai/mistral-inference) | 10824 | Jupyter Notebook | Official inference library for Mistral models `archived` |
+| [ollama/ollama-python](https://github.com/ollama/ollama-python) | 10769 | Python | Ollama Python library |
+| [sigoden/aichat](https://github.com/sigoden/aichat) | 10637 | Rust | All-in-one LLM CLI tool featuring Shell Assistant, Chat-REPL, RAG, AI Tools & Agents, with access to OpenAI, Claude, Gemini, Ollama, Groq, a |
+| [ZeroLu/awesome-nanobanana-pro](https://github.com/ZeroLu/awesome-nanobanana-pro) | 10432 |  | 🚀 An awesome list of curated Nano Banana pro prompts and examples. Your go-to resource for mastering prompt engineering and exploring the cr |
+| [evolution-foundation/evolution-api](https://github.com/evolution-foundation/evolution-api) | 10279 | TypeScript | Evolution API is an open-source WhatsApp integration API |
+| [langchain-ai/rag-from-scratch](https://github.com/langchain-ai/rag-from-scratch) | 10229 | Jupyter Notebook |  |
+| [tmc/langchaingo](https://github.com/tmc/langchaingo) | 9810 | Go | LangChain for Go, the easiest way to write LLM-based programs in Go |
+| [LearningCircuit/local-deep-research](https://github.com/LearningCircuit/local-deep-research) | 9751 | Python |  ~95% on SimpleQA (e.g. Qwen3.6-27B on a 3090). Supports all local and cloud LLMs (llama.cpp, Ollama, Google, ...). 10+ search engines - arX |
+| [Future-House/paper-qa](https://github.com/Future-House/paper-qa) | 9744 | Python | High accuracy RAG for answering questions from scientific documents with citations |
+| [xberg-io/xberg](https://github.com/xberg-io/xberg) | 9663 | Rust | The fast, precise document-intelligence engine for every language: text, tables and metadata from 100+ formats, with OCR, transcription and  |
+| [langchain-ai/local-deep-researcher](https://github.com/langchain-ai/local-deep-researcher) | 9441 | Python | Fully local web research and report writing assistant |
+| [yagop/node-telegram-bot-api](https://github.com/yagop/node-telegram-bot-api) | 9225 | TypeScript | Telegram Bot API for NodeJS |
+| [reorproject/reor](https://github.com/reorproject/reor) | 8523 | JavaScript | Private & local AI personal knowledge management app for high entropy people. `archived` |
+| [ogx-ai/ogx](https://github.com/ogx-ai/ogx) | 8474 | Python | Open GenAI Stack |
+| [zilliztech/deep-searcher](https://github.com/zilliztech/deep-searcher) | 8417 | Python | Open Source Deep Research Alternative to Reason and Search on Private Data. Written in Python. |
+| [nullclaw/nullclaw](https://github.com/nullclaw/nullclaw) | 8250 | Zig | Fastest, smallest, and fully autonomous AI assistant infrastructure written in Zig |
+| [RayVentura/ShortGPT](https://github.com/RayVentura/ShortGPT) | 8249 | Python | 🚀🎬 ShortGPT - Experimental AI framework for youtube shorts / tiktok channel automation |
+| [zilliztech/GPTCache](https://github.com/zilliztech/GPTCache) | 8233 | Python | Semantic cache for LLMs. Fully integrated with LangChain and llama_index.  |
+| [SciPhi-AI/R2R](https://github.com/SciPhi-AI/R2R) | 8124 | Python | SoTA production-ready AI retrieval system. Agentic Retrieval-Augmented Generation (RAG) with a RESTful API. |
+| [mufeedvh/code2prompt](https://github.com/mufeedvh/code2prompt) | 7777 | Rust | A CLI tool to convert your codebase into a single LLM prompt with source tree, prompt templating, and token counting. |
+| [meta-llama/llama-models](https://github.com/meta-llama/llama-models) | 7734 | Python | Utilities intended for use with Llama models. |
+| [gke-labs/kubectl-ai](https://github.com/gke-labs/kubectl-ai) | 7611 | Go | AI powered Kubernetes Assistant |
+| [Zipstack/unstract](https://github.com/Zipstack/unstract) | 7499 | Python | LLM-Driven Extraction of Unstructured Data — Built for API Deployments & ETL Pipeline Workflows |
+| [katanemo/plano](https://github.com/katanemo/plano) | 7133 | Rust | Plano is an AI-native proxy server and data plane for agentic apps. Smart LLM routing, observability, agent orchestration, and guardrails so |
+| [mishushakov/llm-scraper](https://github.com/mishushakov/llm-scraper) | 6971 | TypeScript | Turn any webpage into structured data using LLMs |
+| [langchain-ai/opengpts](https://github.com/langchain-ai/opengpts) | 6692 | Rich Text Format |  `archived` |
+| [run-llama/rags](https://github.com/run-llama/rags) | 6544 | Python | Build ChatGPT over your data, all with natural language `archived` |
+| [airweave-ai/airweave](https://github.com/airweave-ai/airweave) | 6538 | Python | Open-source context retrieval layer for AI agents `archived` |
+| [langchain-ai/chat-langchain](https://github.com/langchain-ai/chat-langchain) | 6480 | Python |  |
+| [smol-ai/GodMode](https://github.com/smol-ai/GodMode) | 6274 | TypeScript | AI Chat Browser: Fast, Full webapp access to ChatGPT / Claude / Bard / Bing / Llama2! I use this 20 times a day. |
+| [wassupjay/n8n-free-templates](https://github.com/wassupjay/n8n-free-templates) | 6263 |  |  A curated set of 200+ plug-and-play n8n workflows that fuse classic automation with today’s AI stack—vector DBs, embeddings, and LLMs. Impo |
+| [botman/botman](https://github.com/botman/botman) | 6148 | PHP | A framework agnostic PHP library to build chat bots |
+| [unslothai/notebooks](https://github.com/unslothai/notebooks) | 5896 | Jupyter Notebook | 250+ Fine-tuning & RL Notebooks for text, vision, audio, embedding, TTS models. |
+| [Cog-Creators/Red-DiscordBot](https://github.com/Cog-Creators/Red-DiscordBot) | 5781 | Python | A multi-function Discord bot |
+| [microsoft/promptbase](https://github.com/microsoft/promptbase) | 5781 | Python | All things prompt engineering |
+| [lm-sys/RouteLLM](https://github.com/lm-sys/RouteLLM) | 5750 | Python | A framework for serving and evaluating LLM routers - save LLM costs without compromising quality |
+| [langgptai/awesome-claude-prompts](https://github.com/langgptai/awesome-claude-prompts) | 5623 |  | This repo includes Claude prompt curation to use Claude better. |
+| [brianpetro/obsidian-smart-connections](https://github.com/brianpetro/obsidian-smart-connections) | 5597 | JavaScript | Find related notes and excerpts while writing. Your link building copilot displays relevant content in graph + list view. A local embedding  |
+| [father-bot/chatgpt_telegram_bot](https://github.com/father-bot/chatgpt_telegram_bot) | 5557 | Python | 💬 Telegram bot with ChatGPT & Claude Python-based, using OpenAI's API. |
+| [langchain-ai/open-canvas](https://github.com/langchain-ai/open-canvas) | 5478 | TypeScript | 📃 A better UX for chat, writing content, and coding with LLMs. `archived` |
+| [winfunc/deepreasoning](https://github.com/winfunc/deepreasoning) | 5349 | Rust | A high-performance LLM inference API and Chat UI that integrates DeepSeek R1's CoT reasoning traces with Anthropic Claude models. |
+| [langwatch/langwatch](https://github.com/langwatch/langwatch) | 5069 | TypeScript | Open-Source Agent Observability & Evals for AI Platform teams. Trace, test, route and govern every agent & coding assistant in the company. |
 | [microsoft/poml](https://github.com/microsoft/poml) | 4968 | TypeScript | Prompt Orchestration Markup Language |
-| [Ironclad/rivet](https://github.com/Ironclad/rivet) | 4737 | TypeScript | The open-source visual AI programming environment and TypeScript library |
-| [AutumnWhj/ChatGPT-wechat-bot](https://github.com/AutumnWhj/ChatGPT-wechat-bot) | 4711 | TypeScript | ChatGPT for wechat https://github.com/AutumnWhj/ChatGPT-wechat-bot |
-| [langflow-ai/openrag](https://github.com/langflow-ai/openrag) | 4701 | Python | OpenRAG is a comprehensive, single package Retrieval-Augmented Generation platform built on Langflow, Docling, and Opensearch.  |
-| [pydantic/logfire](https://github.com/pydantic/logfire) | 4574 | Python | AI observability platform for production LLM and agent systems. |
-| [meta-llama/PurpleLlama](https://github.com/meta-llama/PurpleLlama) | 4499 | Python | Set of tools to assess and improve LLM security. |
-| [openvinotoolkit/open_model_zoo](https://github.com/openvinotoolkit/open_model_zoo) | 4445 | Python | Pre-trained Deep Learning models and demos (high quality and extremely fast) |
-| [ollama/ollama-js](https://github.com/ollama/ollama-js) | 4421 | TypeScript | Ollama JavaScript library |
-| [composio-community/open-claude-cowork](https://github.com/composio-community/open-claude-cowork) | 4323 | JavaScript | Open Source version of Claude Cowork with 500+ SaaS app integrations |
+| [Ironclad/rivet](https://github.com/Ironclad/rivet) | 4743 | TypeScript | The open-source visual AI programming environment and TypeScript library |
+| [langflow-ai/openrag](https://github.com/langflow-ai/openrag) | 4710 | Python | OpenRAG is a comprehensive, single package Retrieval-Augmented Generation platform built on Langflow, Docling, and Opensearch.  |
+| [AutumnWhj/ChatGPT-wechat-bot](https://github.com/AutumnWhj/ChatGPT-wechat-bot) | 4707 | TypeScript | ChatGPT for wechat https://github.com/AutumnWhj/ChatGPT-wechat-bot |
+| [pydantic/logfire](https://github.com/pydantic/logfire) | 4579 | Python | AI observability platform for production LLM and agent systems. |
+| [meta-llama/PurpleLlama](https://github.com/meta-llama/PurpleLlama) | 4504 | Python | Set of tools to assess and improve LLM security. |
+| [openvinotoolkit/open_model_zoo](https://github.com/openvinotoolkit/open_model_zoo) | 4448 | Python | Pre-trained Deep Learning models and demos (high quality and extremely fast) |
+| [ollama/ollama-js](https://github.com/ollama/ollama-js) | 4430 | TypeScript | Ollama JavaScript library |
+| [composio-community/open-claude-cowork](https://github.com/composio-community/open-claude-cowork) | 4322 | JavaScript | Open Source version of Claude Cowork with 500+ SaaS app integrations |
 | [mongodb-developer/GenAI-Showcase](https://github.com/mongodb-developer/GenAI-Showcase) | 4263 | Jupyter Notebook | MongoDB's Generative AI Showcase: an exhaustive collection of examples and sample applications covering Retrieval-Augmented Generation (RAG) |
-| [OpenManus/OpenManus-RL](https://github.com/OpenManus/OpenManus-RL) | 4183 | Python | A live stream development of RL tunning for LLM agents |
-| [CherryHQ/cherry-studio-app](https://github.com/CherryHQ/cherry-studio-app) | 4104 | TypeScript | 🍒 This is the mobile version of Cherry Studio. |
-| [microsoft/PromptWizard](https://github.com/microsoft/PromptWizard) | 4034 | Python | Task-Aware Agent-driven Prompt Optimization Framework |
+| [OpenManus/OpenManus-RL](https://github.com/OpenManus/OpenManus-RL) | 4185 | Python | A live stream development of RL tunning for LLM agents |
+| [CherryHQ/cherry-studio-app](https://github.com/CherryHQ/cherry-studio-app) | 4116 | TypeScript | 🍒 This is the mobile version of Cherry Studio. |
+| [microsoft/PromptWizard](https://github.com/microsoft/PromptWizard) | 4036 | Python | Task-Aware Agent-driven Prompt Optimization Framework |
 | [microsoft/PhiCookBook](https://github.com/microsoft/PhiCookBook) | 3913 | Jupyter Notebook | This is a Phi Family of SLMs book for getting started with Phi Models. Phi a family of open sourced AI models developed by Microsoft. Phi mo |
-| [claraverse-space/ClaraVerse](https://github.com/claraverse-space/ClaraVerse) | 3897 | TypeScript | Claraverse is a opesource privacy focused ecosystem to replace ChatGPT, Claude, N8N, ImageGen with your own hosted llm, keys and compute. Wi |
-| [gemini-cli-extensions/conductor](https://github.com/gemini-cli-extensions/conductor) | 3823 | Python | A plugin for AI coding agents (Antigravity, Claude Code) enabling Spec-Driven Development to specify, plan, and implement software features. |
-| [vocodedev/vocode-core](https://github.com/vocodedev/vocode-core) | 3808 | Python | 🤖 Build voice-based LLM agents. Modular + open source. |
+| [claraverse-space/ClaraVerse](https://github.com/claraverse-space/ClaraVerse) | 3901 | TypeScript | Claraverse is a opesource privacy focused ecosystem to replace ChatGPT, Claude, N8N, ImageGen with your own hosted llm, keys and compute. Wi |
+| [gemini-cli-extensions/conductor](https://github.com/gemini-cli-extensions/conductor) | 3847 | Python | A plugin for AI coding agents (Antigravity, Claude Code) enabling Spec-Driven Development to specify, plan, and implement software features. |
+| [vocodedev/vocode-core](https://github.com/vocodedev/vocode-core) | 3812 | Python | 🤖 Build voice-based LLM agents. Modular + open source. |
 | [coleam00/local-ai-packaged](https://github.com/coleam00/local-ai-packaged) | 3797 | Python | Run all your local AI together in one package - Ollama, Supabase, n8n, Open WebUI, and more! |
-| [deta/surf](https://github.com/deta/surf) | 3659 | TypeScript | Personal AI Notebooks. Organize files & webpages and generate notes from them. Open source, local & open data, open model choice (incl. loca |
-| [openai/openai-realtime-console](https://github.com/openai/openai-realtime-console) | 3614 | JavaScript | React app for inspecting, building and debugging with the Realtime API |
-| [pashpashpash/vault-ai](https://github.com/pashpashpash/vault-ai) | 3384 | JavaScript | OP Vault ChatGPT: Give ChatGPT long-term memory using the OP Stack (OpenAI + Pinecone Vector Database). Upload your own custom knowledge bas |
+| [deta/surf](https://github.com/deta/surf) | 3662 | TypeScript | Personal AI Notebooks. Organize files & webpages and generate notes from them. Open source, local & open data, open model choice (incl. loca |
+| [openai/openai-realtime-console](https://github.com/openai/openai-realtime-console) | 3617 | JavaScript | React app for inspecting, building and debugging with the Realtime API |
+| [pashpashpash/vault-ai](https://github.com/pashpashpash/vault-ai) | 3383 | JavaScript | OP Vault ChatGPT: Give ChatGPT long-term memory using the OP Stack (OpenAI + Pinecone Vector Database). Upload your own custom knowledge bas |
 | [Meirtz/Awesome-Context-Engineering](https://github.com/Meirtz/Awesome-Context-Engineering) | 3344 |  |  🔥 Comprehensive survey on Context Engineering: from prompt engineering to production-grade AI systems. hundreds of papers, frameworks, and  |
-| [open-webui/desktop](https://github.com/open-webui/desktop) | 3280 | Svelte | Open WebUI Desktop 🌐 |
-| [langchain-ai/agent-chat-ui](https://github.com/langchain-ai/agent-chat-ui) | 3252 | TypeScript | 🦜💬 Web app for interacting with any LangGraph agent (PY & TS) via a chat interface. `archived` |
-| [MiniMax-AI/MiniMax-M1](https://github.com/MiniMax-AI/MiniMax-M1) | 3183 | Python | MiniMax-M1, the world's first open-weight, large-scale hybrid-attention reasoning model. |
-| [Filimoa/open-parse](https://github.com/Filimoa/open-parse) | 3146 | Python | Improved file parsing for LLM’s |
-| [ulab-uiuc/LLMRouter](https://github.com/ulab-uiuc/LLMRouter) | 3101 | Python | LLMRouter: An Open-Source Library for LLM Routing |
-| [mistralai/mistral-finetune](https://github.com/mistralai/mistral-finetune) | 3087 | Python |  `archived` |
+| [open-webui/desktop](https://github.com/open-webui/desktop) | 3322 | Svelte | Open WebUI Desktop 🌐 |
+| [langchain-ai/agent-chat-ui](https://github.com/langchain-ai/agent-chat-ui) | 3249 | TypeScript | 🦜💬 Web app for interacting with any LangGraph agent (PY & TS) via a chat interface. `archived` |
+| [MiniMax-AI/MiniMax-M1](https://github.com/MiniMax-AI/MiniMax-M1) | 3182 | Python | MiniMax-M1, the world's first open-weight, large-scale hybrid-attention reasoning model. |
+| [Filimoa/open-parse](https://github.com/Filimoa/open-parse) | 3147 | Python | Improved file parsing for LLM’s |
+| [ulab-uiuc/LLMRouter](https://github.com/ulab-uiuc/LLMRouter) | 3109 | Python | LLMRouter: An Open-Source Library for LLM Routing |
+| [mistralai/mistral-finetune](https://github.com/mistralai/mistral-finetune) | 3088 | Python |  `archived` |
+| [langchain-ai/langchain-academy](https://github.com/langchain-ai/langchain-academy) | 3061 | Jupyter Notebook |  |
 | [hegelai/prompttools](https://github.com/hegelai/prompttools) | 3059 | Python | Open-source tools for prompt testing and experimentation, with support for both LLMs (e.g. OpenAI, LLaMA) and vector databases (e.g. Chroma, |
-| [dw-dengwei/daily-arXiv-ai-enhanced](https://github.com/dw-dengwei/daily-arXiv-ai-enhanced) | 3052 | JavaScript | Automatically crawl arXiv papers daily and summarize them using AI. Illustrating them using GitHub Pages. |
-| [langchain-ai/langchain-academy](https://github.com/langchain-ai/langchain-academy) | 3043 | Jupyter Notebook |  |
-| [openrecall/openrecall](https://github.com/openrecall/openrecall) | 2979 | Python | OpenRecall is a fully open-source, privacy-first alternative to proprietary solutions like Microsoft's Windows Recall. With OpenRecall, you  |
+| [dw-dengwei/daily-arXiv-ai-enhanced](https://github.com/dw-dengwei/daily-arXiv-ai-enhanced) | 3054 | JavaScript | Automatically crawl arXiv papers daily and summarize them using AI. Illustrating them using GitHub Pages. |
+| [openrecall/openrecall](https://github.com/openrecall/openrecall) | 2981 | Python | OpenRecall is a fully open-source, privacy-first alternative to proprietary solutions like Microsoft's Windows Recall. With OpenRecall, you  |
 | [gmpetrov/databerry](https://github.com/gmpetrov/databerry) | 2954 |  | The no-code platform for building custom LLM Agents |
-| [pionxzh/chatgpt-exporter](https://github.com/pionxzh/chatgpt-exporter) | 2915 | TypeScript | Export and Share your ChatGPT conversation history |
+| [pionxzh/chatgpt-exporter](https://github.com/pionxzh/chatgpt-exporter) | 2938 | TypeScript | Export and Share your ChatGPT conversation history |
 | [OpenPipe/OpenPipe](https://github.com/OpenPipe/OpenPipe) | 2838 | TypeScript | Turn expensive prompts into cheap fine-tuned models |
-| [simonw/files-to-prompt](https://github.com/simonw/files-to-prompt) | 2808 | Python | Concatenate a directory full of files into a single prompt for use with LLMs |
-| [fuergaosi233/claude-code-proxy](https://github.com/fuergaosi233/claude-code-proxy) | 2798 | Python | Claude Code to OpenAI API Proxy |
-| [microsoft/prompt-engine](https://github.com/microsoft/prompt-engine) | 2752 | TypeScript | A library for helping developers craft prompts for Large Language Models `archived` |
-| [AmberSahdev/Open-Interface](https://github.com/AmberSahdev/Open-Interface) | 2747 | Python | Control Any Computer Using LLMs. |
-| [openai/openai-quickstart-node](https://github.com/openai/openai-quickstart-node) | 2643 | JavaScript | Node.js example app from the OpenAI API quickstart tutorial |
-| [Intent-Lab/VisionClaw](https://github.com/Intent-Lab/VisionClaw) | 2642 | TypeScript | Real-time AI assistant for Meta Ray-Ban smart glasses -- voice + vision + agentic actions via Gemini Live and OpenClaw |
-| [openai/openai-openapi](https://github.com/openai/openai-openapi) | 2590 |  | OpenAPI specification for the OpenAI API |
-| [langchain-ai/langchain-nextjs-template](https://github.com/langchain-ai/langchain-nextjs-template) | 2553 | TypeScript | LangChain + Next.js starter template |
-| [paulpierre/RasaGPT](https://github.com/paulpierre/RasaGPT) | 2452 | Python | 💬 RasaGPT is the first headless LLM chatbot platform built on top of Rasa and Langchain. Built w/ Rasa, FastAPI, Langchain, LlamaIndex, SQLM |
-| [open-webui/pipelines](https://github.com/open-webui/pipelines) | 2445 | Python | Pipelines: Versatile, UI-Agnostic OpenAI-Compatible Plugin Framework  `archived` |
-| [kevinho/clawfeed](https://github.com/kevinho/clawfeed) | 2423 | HTML | ClawFeed — AI-powered news digest with structured summaries from Twitter/RSS feeds and web dashboard |
-| [microsoft/chat-copilot](https://github.com/microsoft/chat-copilot) | 2422 | TypeScript |  `archived` |
-| [mistralai/cookbook](https://github.com/mistralai/cookbook) | 2371 | Jupyter Notebook |  |
-| [addyosmani/gemini-cli-tips](https://github.com/addyosmani/gemini-cli-tips) | 2350 |  | Gemini CLI Tips and Tricks |
-| [langchain-ai/langserve](https://github.com/langchain-ai/langserve) | 2324 | JavaScript | LangServe 🦜️🏓 `archived` |
-| [dluc/kernel-memory](https://github.com/dluc/kernel-memory) | 2227 | C# | Research project. A Memory solution for users, teams, and applications. |
-| [langchain-ai/executive-ai-assistant](https://github.com/langchain-ai/executive-ai-assistant) | 2209 | Python |  `archived` |
-| [anthropics/anthropic-sdk-typescript](https://github.com/anthropics/anthropic-sdk-typescript) | 2196 | TypeScript | Access to Anthropic's safety-first language model APIs in TypeScript |
+| [simonw/files-to-prompt](https://github.com/simonw/files-to-prompt) | 2809 | Python | Concatenate a directory full of files into a single prompt for use with LLMs |
+| [fuergaosi233/claude-code-proxy](https://github.com/fuergaosi233/claude-code-proxy) | 2799 | Python | Claude Code to OpenAI API Proxy |
+| [microsoft/prompt-engine](https://github.com/microsoft/prompt-engine) | 2750 | TypeScript | A library for helping developers craft prompts for Large Language Models `archived` |
+| [AmberSahdev/Open-Interface](https://github.com/AmberSahdev/Open-Interface) | 2748 | Python | Control Any Computer Using LLMs. |
+| [Intent-Lab/VisionClaw](https://github.com/Intent-Lab/VisionClaw) | 2655 | TypeScript | Real-time AI assistant for Meta Ray-Ban smart glasses -- voice + vision + agentic actions via Gemini Live and OpenClaw |
+| [openai/openai-quickstart-node](https://github.com/openai/openai-quickstart-node) | 2645 | JavaScript | Node.js example app from the OpenAI API quickstart tutorial |
+| [openai/openai-openapi](https://github.com/openai/openai-openapi) | 2599 |  | OpenAPI specification for the OpenAI API |
+| [langchain-ai/langchain-nextjs-template](https://github.com/langchain-ai/langchain-nextjs-template) | 2554 | TypeScript | LangChain + Next.js starter template |
+| [paulpierre/RasaGPT](https://github.com/paulpierre/RasaGPT) | 2453 | Python | 💬 RasaGPT is the first headless LLM chatbot platform built on top of Rasa and Langchain. Built w/ Rasa, FastAPI, Langchain, LlamaIndex, SQLM |
+| [open-webui/pipelines](https://github.com/open-webui/pipelines) | 2443 | Python | Pipelines: Versatile, UI-Agnostic OpenAI-Compatible Plugin Framework  `archived` |
+| [kevinho/clawfeed](https://github.com/kevinho/clawfeed) | 2432 | HTML | ClawFeed — AI-powered news digest with structured summaries from Twitter/RSS feeds and web dashboard |
+| [microsoft/chat-copilot](https://github.com/microsoft/chat-copilot) | 2423 | TypeScript |  `archived` |
+| [mistralai/cookbook](https://github.com/mistralai/cookbook) | 2374 | Jupyter Notebook |  |
+| [addyosmani/gemini-cli-tips](https://github.com/addyosmani/gemini-cli-tips) | 2349 |  | Gemini CLI Tips and Tricks |
+| [langchain-ai/langserve](https://github.com/langchain-ai/langserve) | 2321 | JavaScript | LangServe 🦜️🏓 `archived` |
+| [dluc/kernel-memory](https://github.com/dluc/kernel-memory) | 2228 | C# | Research project. A Memory solution for users, teams, and applications. |
+| [anthropics/anthropic-sdk-typescript](https://github.com/anthropics/anthropic-sdk-typescript) | 2213 | TypeScript | Access to Anthropic's safety-first language model APIs in TypeScript |
+| [langchain-ai/executive-ai-assistant](https://github.com/langchain-ai/executive-ai-assistant) | 2208 | Python |  `archived` |
 | [imaurer/awesome-llm-json](https://github.com/imaurer/awesome-llm-json) | 2169 |  | Resource list for generating JSON using LLMs via function calling, tools, CFG. Libraries, Models, Notebooks, etc. |
-| [OpenVidu/openvidu](https://github.com/OpenVidu/openvidu) | 2150 | TypeScript | OpenVidu Platform: self-hosted real-time video and audio for your apps, built on LiveKit and mediasoup |
-| [RedPlanetHQ/core](https://github.com/RedPlanetHQ/core) | 2031 | TypeScript | Your Personal AI OS |
-| [openai/chatkit-js](https://github.com/openai/chatkit-js) | 1972 | TypeScript |  |
-| [openai/openai-assistants-quickstart](https://github.com/openai/openai-assistants-quickstart) | 1957 | TypeScript | OpenAI Assistants API quickstart with Next.js. |
-| [simonw/tools](https://github.com/simonw/tools) | 1942 | HTML | Assorted useful tools, almost entirely generated using LLMs |
+| [OpenVidu/openvidu](https://github.com/OpenVidu/openvidu) | 2149 | TypeScript | OpenVidu Platform: self-hosted real-time video and audio for your apps, built on LiveKit and mediasoup |
+| [RedPlanetHQ/core](https://github.com/RedPlanetHQ/core) | 2036 | TypeScript | Your Personal AI OS |
+| [openai/chatkit-js](https://github.com/openai/chatkit-js) | 1971 | TypeScript |  |
+| [openai/openai-assistants-quickstart](https://github.com/openai/openai-assistants-quickstart) | 1958 | TypeScript | OpenAI Assistants API quickstart with Next.js. |
+| [simonw/tools](https://github.com/simonw/tools) | 1948 | HTML | Assorted useful tools, almost entirely generated using LLMs |
 | [openai/openai-quickstart-python](https://github.com/openai/openai-quickstart-python) | 1833 |  | Python example app from the OpenAI API quickstart tutorial |
-| [langchain-ai/langmem](https://github.com/langchain-ai/langmem) | 1794 | Python |  |
+| [langchain-ai/langmem](https://github.com/langchain-ai/langmem) | 1814 | Python |  |
 | [un/inbox](https://github.com/un/inbox) | 1761 | TypeScript | Modern email for teams and professionals. A replacement for outdated email technology and tools. Alt to hey.com, front.com, missiveapp.com |
-| [nlmatics/llmsherpa](https://github.com/nlmatics/llmsherpa) | 1748 | Jupyter Notebook | Developer APIs to Accelerate LLM Projects |
-| [huggingface/aisheets](https://github.com/huggingface/aisheets) | 1657 | TypeScript | Build, enrich, and transform datasets using AI models with no code |
-| [meta-llama/synthetic-data-kit](https://github.com/meta-llama/synthetic-data-kit) | 1657 | Python | Tool for generating high quality Synthetic datasets |
+| [nlmatics/llmsherpa](https://github.com/nlmatics/llmsherpa) | 1749 | Jupyter Notebook | Developer APIs to Accelerate LLM Projects |
+| [meta-llama/synthetic-data-kit](https://github.com/meta-llama/synthetic-data-kit) | 1661 | Python | Tool for generating high quality Synthetic datasets |
+| [huggingface/aisheets](https://github.com/huggingface/aisheets) | 1655 | TypeScript | Build, enrich, and transform datasets using AI models with no code |
 | [langchain-ai/langgraph-supervisor-py](https://github.com/langchain-ai/langgraph-supervisor-py) | 1649 | Python |  `archived` |
-| [NanoNets/docstrange](https://github.com/NanoNets/docstrange) | 1586 | Python | Extract and convert data from any document, images, pdfs, word doc, ppt or URL into multiple formats (Markdown, JSON, CSV, HTML) with intell |
-| [openai/openai-java](https://github.com/openai/openai-java) | 1573 | Kotlin | The official Java library for the OpenAI API |
-| [RedTeamPentesting/pretender](https://github.com/RedTeamPentesting/pretender) | 1335 | Go | Your MitM sidekick for relaying attacks featuring DHCPv6 DNS takeover as well as mDNS, LLMNR and NetBIOS-NS spoofing. |
-| [langchain-ai/openevals](https://github.com/langchain-ai/openevals) | 1262 | Python | Readymade evaluators for your LLM apps |
-| [anthropics/anthropic-sdk-go](https://github.com/anthropics/anthropic-sdk-go) | 1254 | Go | Access to Anthropic's safety-first language model APIs via Go |
-| [OpenRouterArchived/openrouter-runner](https://github.com/OpenRouterArchived/openrouter-runner) | 1252 | Python | Deprecated inference engine `archived` |
+| [NanoNets/docstrange](https://github.com/NanoNets/docstrange) | 1587 | Python | Extract and convert data from any document, images, pdfs, word doc, ppt or URL into multiple formats (Markdown, JSON, CSV, HTML) with intell |
+| [openai/openai-java](https://github.com/openai/openai-java) | 1574 | Kotlin | The official Java library for the OpenAI API |
+| [RedTeamPentesting/pretender](https://github.com/RedTeamPentesting/pretender) | 1338 | Go | Your MitM sidekick for relaying attacks featuring DHCPv6 DNS takeover as well as mDNS, LLMNR and NetBIOS-NS spoofing. |
+| [langchain-ai/openevals](https://github.com/langchain-ai/openevals) | 1264 | Python | Readymade evaluators for your LLM apps |
+| [anthropics/anthropic-sdk-go](https://github.com/anthropics/anthropic-sdk-go) | 1264 | Go | Access to Anthropic's safety-first language model APIs via Go |
+| [OpenRouterArchived/openrouter-runner](https://github.com/OpenRouterArchived/openrouter-runner) | 1251 | Python | Deprecated inference engine `archived` |
 | [gabrielchua/RAGxplorer](https://github.com/gabrielchua/RAGxplorer) | 1220 | Jupyter Notebook | Open-source tool to visualise your RAG 🔮 |
-| [deanpeters/product-manager-prompts](https://github.com/deanpeters/product-manager-prompts) | 1203 | Python | A repository of Generative AI prompts for product managers using agents such as ChatGPT, Claude, & Gemini |
+| [deanpeters/product-manager-prompts](https://github.com/deanpeters/product-manager-prompts) | 1208 | Python | A repository of Generative AI prompts for product managers using agents such as ChatGPT, Claude, & Gemini |
 | [langchain-ai/langchain-extract](https://github.com/langchain-ai/langchain-extract) | 1189 | Rich Text Format | 🦜⛏️ Did you say you like data? `archived` |
-| [DataExpert-io/llm-driven-data-engineering](https://github.com/DataExpert-io/llm-driven-data-engineering) | 1164 | Python | This is a public repository to go over all the LLM-driven data engineering concepts.  |
-| [sugyan/claude-code-webui](https://github.com/sugyan/claude-code-webui) | 1136 | TypeScript | Web-based interface for Claude CLI with streaming chat responses `archived` |
-| [langchain-ai/langsmith-sdk](https://github.com/langchain-ai/langsmith-sdk) | 1084 | Python | This repo was archived on Oct 16, 2026. Python SDK moved to langchain-ai/langsmith-python and JS SDK to langchain-ai/langsmith-javascript. `archived` |
-| [langchain-ai/langsmith-cookbook](https://github.com/langchain-ai/langsmith-cookbook) | 1040 | Jupyter Notebook |  `archived` |
-| [reconmap/reconmap](https://github.com/reconmap/reconmap) | 1008 | TypeScript | Reconmap is a collaboration-first security operations platform for infosec teams and MSSPs, enabling end‑to‑end engagement management, from  |
+| [DataExpert-io/llm-driven-data-engineering](https://github.com/DataExpert-io/llm-driven-data-engineering) | 1163 | Python | This is a public repository to go over all the LLM-driven data engineering concepts.  |
+| [sugyan/claude-code-webui](https://github.com/sugyan/claude-code-webui) | 1134 | TypeScript | Web-based interface for Claude CLI with streaming chat responses `archived` |
+| [langchain-ai/langsmith-sdk](https://github.com/langchain-ai/langsmith-sdk) | 1087 | Python | This repo was archived on Oct 16, 2026. Python SDK moved to langchain-ai/langsmith-python and JS SDK to langchain-ai/langsmith-javascript. `archived` |
+| [langchain-ai/langsmith-cookbook](https://github.com/langchain-ai/langsmith-cookbook) | 1041 | Jupyter Notebook |  `archived` |
+| [reconmap/reconmap](https://github.com/reconmap/reconmap) | 1009 | TypeScript | Reconmap is a collaboration-first security operations platform for infosec teams and MSSPs, enabling end‑to‑end engagement management, from  |
 | [parsaghaffari/browserbee](https://github.com/parsaghaffari/browserbee) | 981 | TypeScript | 🐝 AI-powered browser assistant ("Cline for web browsing") |
-| [mistralai/mistral-common](https://github.com/mistralai/mistral-common) | 971 | Python | Official inference library for pre-processing of Mistral models |
-| [open-webui/docs](https://github.com/open-webui/docs) | 933 | JavaScript | https://docs.openwebui.com |
+| [mistralai/mistral-common](https://github.com/mistralai/mistral-common) | 974 | Python | Official inference library for pre-processing of Mistral models |
+| [open-webui/docs](https://github.com/open-webui/docs) | 935 | JavaScript | https://docs.openwebui.com |
 | [RayFernando1337/llm-cursor-rules](https://github.com/RayFernando1337/llm-cursor-rules) | 891 |  | My go-to rules for using Cursor and LLMs in software development. |
 | [PragmaticMachineLearning/probly](https://github.com/PragmaticMachineLearning/probly) | 886 | TypeScript |  |
 | [langchain-ai/react-agent](https://github.com/langchain-ai/react-agent) | 863 | Python | LangGraph template for a simple ReAct agent |
-| [vince-lam/awesome-local-llms](https://github.com/vince-lam/awesome-local-llms) | 820 | Python | Compare compatible open-source local LLM projects by their metrics to assess popularity and activeness. |
+| [vince-lam/awesome-local-llms](https://github.com/vince-lam/awesome-local-llms) | 825 | Python | Compare compatible open-source local LLM projects by their metrics to assess popularity and activeness. |
 | [ngafar/llama-scan](https://github.com/ngafar/llama-scan) | 807 | Python | Transcribe PDFs with local LLMs |
+| [mistralai/client-python](https://github.com/mistralai/client-python) | 784 | Python | Python client library for Mistral AI platform |
 | [langchain-ai/auto-evaluator](https://github.com/langchain-ai/auto-evaluator) | 783 | TypeScript |  `archived` |
-| [mistralai/client-python](https://github.com/mistralai/client-python) | 782 | Python | Python client library for Mistral AI platform |
-| [langchain-ai/langgraph-codeact](https://github.com/langchain-ai/langgraph-codeact) | 732 | Python |  `archived` |
-| [prompt-security/ps-fuzz](https://github.com/prompt-security/ps-fuzz) | 721 | Python | Make your GenAI Apps Safe & Secure :rocket: Test & harden your system prompt |
-| [langchain-ai/agent-protocol](https://github.com/langchain-ai/agent-protocol) | 700 | Python |  |
-| [OpenRouterTeam/ai-sdk-provider](https://github.com/OpenRouterTeam/ai-sdk-provider) | 698 | TypeScript | The OpenRouter provider for the Vercel AI SDK contains support for hundreds of models through the OpenRouter chat and completion APIs. |
+| [langchain-ai/langgraph-codeact](https://github.com/langchain-ai/langgraph-codeact) | 733 | Python |  `archived` |
+| [prompt-security/ps-fuzz](https://github.com/prompt-security/ps-fuzz) | 722 | Python | Make your GenAI Apps Safe & Secure :rocket: Test & harden your system prompt |
+| [langchain-ai/agent-protocol](https://github.com/langchain-ai/agent-protocol) | 704 | Python |  |
+| [OpenRouterTeam/ai-sdk-provider](https://github.com/OpenRouterTeam/ai-sdk-provider) | 701 | TypeScript | The OpenRouter provider for the Vercel AI SDK contains support for hundreds of models through the OpenRouter chat and completion APIs. |
 | [openai/openai-structured-outputs-samples](https://github.com/openai/openai-structured-outputs-samples) | 690 | TypeScript | Sample apps to help developers get started with Structured Outputs |
-| [SeanHeelan/anamnesis-release](https://github.com/SeanHeelan/anamnesis-release) | 642 | JavaScript | Automatic Exploit Generation with LLMs |
+| [SeanHeelan/anamnesis-release](https://github.com/SeanHeelan/anamnesis-release) | 643 | JavaScript | Automatic Exploit Generation with LLMs |
+| [openvinotoolkit/openvino.genai](https://github.com/openvinotoolkit/openvino.genai) | 640 | C++ | Run Generative AI models with simple C++/Python API and using OpenVINO Runtime |
 | [PromtEngineer/localGPT-Vision](https://github.com/PromtEngineer/localGPT-Vision) | 640 | Python | Chat with your documents using Vision Language Models. This repo implements an End to End RAG pipeline with both local and proprietary VLMs |
 | [ServiceStack/llms](https://github.com/ServiceStack/llms) | 632 | JavaScript | LLM Client, Server API and UI |
-| [openvinotoolkit/openvino.genai](https://github.com/openvinotoolkit/openvino.genai) | 631 | C++ | Run Generative AI models with simple C++/Python API and using OpenVINO Runtime |
 | [therealoliver/Deepdive-llama3-from-scratch](https://github.com/therealoliver/Deepdive-llama3-from-scratch) | 630 | Jupyter Notebook | Achieve the llama3 inference step-by-step, grasp the core concepts, master the process derivation, implement the code. |
 | [openai/safety-gym](https://github.com/openai/safety-gym) | 602 | Python | Tools for accelerating safe exploration research. `archived` |
 | [langchain-ai/weblangchain](https://github.com/langchain-ai/weblangchain) | 555 | TypeScript | LangChain-powered web researcher chatbot. Searches for sources on the web and cites them in generated answers. `archived` |
 | [firecrawl/llmstxt-generator](https://github.com/firecrawl/llmstxt-generator) | 540 | TypeScript | 🔥 Generate llms.txt and llms-full.txt files for any website! |
-| [ritik-prog/n8n-automation-templates-5000](https://github.com/ritik-prog/n8n-automation-templates-5000) | 533 |  | 5000+ real-world, production-ready n8n workflow templates with AI, CRM, finance, e-commerce, marketing, and RAG automation. Free and open so |
-| [langchain-ai/langgraph-example](https://github.com/langchain-ai/langgraph-example) | 520 | Python |  `archived` |
-| [mantisfury/ArkhamMirror](https://github.com/mantisfury/ArkhamMirror) | 509 | Python | Local-first AI-powered document intelligence platform for investigative journalism |
+| [ritik-prog/n8n-automation-templates-5000](https://github.com/ritik-prog/n8n-automation-templates-5000) | 535 |  | 5000+ real-world, production-ready n8n workflow templates with AI, CRM, finance, e-commerce, marketing, and RAG automation. Free and open so |
+| [langchain-ai/langgraph-example](https://github.com/langchain-ai/langgraph-example) | 519 | Python |  `archived` |
+| [mantisfury/ArkhamMirror](https://github.com/mantisfury/ArkhamMirror) | 511 | Python | Local-first AI-powered document intelligence platform for investigative journalism |
 | [langchain-ai/langchain-aiplugin](https://github.com/langchain-ai/langchain-aiplugin) | 506 | Python |  `archived` |
-| [scraperai/scraperai](https://github.com/scraperai/scraperai) | 499 | HTML | ScraperAI is an open-source, AI-powered tool designed to simplify web scraping for users of all skill levels. |
-| [paulpierre/markdown-crawler](https://github.com/paulpierre/markdown-crawler) | 481 | Python | A multithreaded 🕸️ web crawler that recursively crawls a website and creates a 🔽 markdown file for each page, designed for LLM RAG |
+| [scraperai/scraperai](https://github.com/scraperai/scraperai) | 502 | HTML | ScraperAI is an open-source, AI-powered tool designed to simplify web scraping for users of all skill levels. |
+| [paulpierre/markdown-crawler](https://github.com/paulpierre/markdown-crawler) | 482 | Python | A multithreaded 🕸️ web crawler that recursively crawls a website and creates a 🔽 markdown file for each page, designed for LLM RAG |
 | [Tiledesk/design-studio](https://github.com/Tiledesk/design-studio) | 474 | TypeScript | Tiledesk's open-source visual, no-code designer where LLM/GPT AI meets a flexible 'graph' approach. Create conversations and automations eff |
-| [bagofwords1/bagofwords](https://github.com/bagofwords1/bagofwords) | 464 | Python | Chat with your data  -  with memory, rules, and observability built in. Deploy in 2 minutes |
+| [bagofwords1/bagofwords](https://github.com/bagofwords1/bagofwords) | 466 | Python | Chat with your data  -  with memory, rules, and observability built in. Deploy in 2 minutes |
 | [chr15m/runprompt](https://github.com/chr15m/runprompt) | 444 | Python | Run LLM prompts from your shell |
 | [rizerphe/local-llm-function-calling](https://github.com/rizerphe/local-llm-function-calling) | 438 | Python | A tool for generating function arguments and choosing what function to call with local LLMs |
 | [CopilotKit/open-research-ANA](https://github.com/CopilotKit/open-research-ANA) | 436 | TypeScript | 🤖 An open-source, AI agent-native research canvas application that performs real-time search with HITL (Human in The Loop) capabilities, pow |
-| [langchain-ai/react-voice-agent](https://github.com/langchain-ai/react-voice-agent) | 425 | HTML |  `archived` |
+| [langchain-ai/react-voice-agent](https://github.com/langchain-ai/react-voice-agent) | 424 | HTML |  `archived` |
 | [samrolken/nokode](https://github.com/samrolken/nokode) | 414 | JavaScript |  |
 | [langchain-ai/langchain-google](https://github.com/langchain-ai/langchain-google) | 407 | Python | 🦜🔗 LangChain interfaces to Google's suite of AI products (e.g. Gemini & Vertex AI) |
+| [L-a-r-t/chatgpt-to-notion](https://github.com/L-a-r-t/chatgpt-to-notion) | 394 | TypeScript | ChatGPT to Notion brings the cleverness of ChatGPT right into your Notion workspace! |
 | [OpenRouterTeam/openrouter-examples](https://github.com/OpenRouterTeam/openrouter-examples) | 394 | TypeScript | Examples of integrating the OpenRouter API |
-| [L-a-r-t/chatgpt-to-notion](https://github.com/L-a-r-t/chatgpt-to-notion) | 393 | TypeScript | ChatGPT to Notion brings the cleverness of ChatGPT right into your Notion workspace! |
 | [dhealy05/frames_of_mind](https://github.com/dhealy05/frames_of_mind) | 377 | Python | Animating R1's thoughts. |
 | [trvon/yams](https://github.com/trvon/yams) | 372 | C++ | Persistent memory for LLMs and apps. Content-addressed storage with dedupe, compression, full-text and vector search. |
 | [mi12labs/SwiftAI](https://github.com/mi12labs/SwiftAI) | 366 | Swift | Build beautiful and reliable LLM apps on iOS and MacOS |
@@ -317,36 +317,36 @@ LLM applications, RAG pipelines, chatbots, and prompt engineering
 | [zinedkaloc/aipage.dev](https://github.com/zinedkaloc/aipage.dev) | 351 | TypeScript | Open-source AI Landing page generator for everyone! `archived` |
 | [supercorp-ai/superinterface](https://github.com/supercorp-ai/superinterface) | 345 | TypeScript | Superinterface is an AI assistants library for building AI capabilities into your app or website. You use React components and hooks to buil |
 | [langchain-ai/learning-langchain](https://github.com/langchain-ai/learning-langchain) | 341 | Python |  `archived` |
-| [simedw/spegel](https://github.com/simedw/spegel) | 332 | Python | Spegel - Reflect the web through AI |
+| [simedw/spegel](https://github.com/simedw/spegel) | 330 | Python | Spegel - Reflect the web through AI |
 | [gemini-cli-extensions/ralph](https://github.com/gemini-cli-extensions/ralph) | 327 | Shell | Gemini CLI extension for Ralph loops |
 | [BlueFalconHD/apple_generative_model_safety_decrypted](https://github.com/BlueFalconHD/apple_generative_model_safety_decrypted) | 318 | Python | Decrypted Generative Model safety files for Apple Intelligence containing filters |
 | [langchain-ai/rag-research-agent-template](https://github.com/langchain-ai/rag-research-agent-template) | 313 | Python |  `archived` |
 | [JohannLai/openai-function-calling-tools](https://github.com/JohannLai/openai-function-calling-tools) | 312 | TypeScript | 🛠 openai function calling tools for JS/TS |
 | [mayooear/notion-chat-langchain](https://github.com/mayooear/notion-chat-langchain) | 311 | TypeScript | A notion chatbot for your knowledge base built with langchain, typescript/javascript and pinecone. `archived` |
-| [langchain-ai/new-langgraph-project](https://github.com/langchain-ai/new-langgraph-project) | 302 | Python |  |
-| [QuangBK/generativeAgent_LLM](https://github.com/QuangBK/generativeAgent_LLM) | 283 | Jupyter Notebook | Implementation of "Generative Agents: Interactive Simulacra of Human Behavior" paper with Guidance and Langchain. Full features and work wit |
+| [langchain-ai/new-langgraph-project](https://github.com/langchain-ai/new-langgraph-project) | 303 | Python |  |
+| [QuangBK/generativeAgent_LLM](https://github.com/QuangBK/generativeAgent_LLM) | 284 | Jupyter Notebook | Implementation of "Generative Agents: Interactive Simulacra of Human Behavior" paper with Guidance and Langchain. Full features and work wit |
 | [langchain-ai/langchain-postgres](https://github.com/langchain-ai/langchain-postgres) | 282 | Python | LangChain abstractions backed by Postgres Backend |
-| [kstonekuan/simple-chromium-ai](https://github.com/kstonekuan/simple-chromium-ai) | 270 | TypeScript | TypeScript library for Local LLM in Chromium browsers |
+| [kstonekuan/simple-chromium-ai](https://github.com/kstonekuan/simple-chromium-ai) | 269 | TypeScript | TypeScript library for Local LLM in Chromium browsers |
 | [langchain-ai/data-enrichment](https://github.com/langchain-ai/data-enrichment) | 261 | Jupyter Notebook | LangGraph Studio template for creating an agent that does web research to genearte or enrich structured data. |
 | [Agentic-Systems-Lab/rigorous](https://github.com/Agentic-Systems-Lab/rigorous) | 253 | Python | A comprehensive suite of tools, built to liberate science by making the creation, evaluation, and dissemination of research more transparent |
 | [langchain-ai/memory-template](https://github.com/langchain-ai/memory-template) | 248 | Python |  `archived` |
 | [privacyshield-ai/privacy-firewall](https://github.com/privacyshield-ai/privacy-firewall) | 247 | JavaScript | A local AI-powered DLP solution  |
 | [langchain-ai/langgraph-builder](https://github.com/langchain-ai/langgraph-builder) | 238 | TypeScript |  `archived` |
-| [foss42/awesome-generative-ai-apis](https://github.com/foss42/awesome-generative-ai-apis) | 231 | Dart | A curated list of useful Generative AI APIs for developers |
+| [foss42/awesome-generative-ai-apis](https://github.com/foss42/awesome-generative-ai-apis) | 233 | Dart | A curated list of useful Generative AI APIs for developers |
 | [agentsea/r1-computer-use](https://github.com/agentsea/r1-computer-use) | 220 | Python | Applying the ideas of Deepseek R1 to computer use |
 | [langchain-ai/langchain-nvidia](https://github.com/langchain-ai/langchain-nvidia) | 217 | Jupyter Notebook |  |
 | [langchain-ai/company-researcher](https://github.com/langchain-ai/company-researcher) | 215 | Python |  `archived` |
 | [anthropics/anthropic-retrieval-demo](https://github.com/anthropics/anthropic-retrieval-demo) | 208 | Python | Lightweight demo using the Anthropic Python SDK to experiment with Claude's Search and Retrieval capabilities over a variety of knowledge ba `archived` |
 | [ogx-ai/ogx-client-python](https://github.com/ogx-ai/ogx-client-python) | 198 | Python | Python SDK for OGX |
-| [langchain-ai/langgraph-reflection](https://github.com/langchain-ai/langgraph-reflection) | 184 | Python |  `archived` |
+| [langchain-ai/langgraph-reflection](https://github.com/langchain-ai/langgraph-reflection) | 185 | Python |  `archived` |
 | [langchain-ai/retrieval-agent-template](https://github.com/langchain-ai/retrieval-agent-template) | 183 | Python |  |
 | [open-webui/extension](https://github.com/open-webui/extension) | 181 | Svelte | Deprecated; Please use https://github.com/open-webui/desktop instead `archived` |
 | [langchain-ai/create-agent-chat-app](https://github.com/langchain-ai/create-agent-chat-app) | 181 | TypeScript | The quickest way to get started building a LangGraph app `archived` |
 | [langchain-ai/langsmith-docs](https://github.com/langchain-ai/langsmith-docs) | 173 | JavaScript | This repo is deprecated. Please go to langchain-ai/docs. |
 | [langchain-ai/intro-to-langsmith](https://github.com/langchain-ai/intro-to-langsmith) | 170 | Jupyter Notebook | Resources for the LangSmith Academy Course |
 | [winfunc/blockoli](https://github.com/winfunc/blockoli) | 169 | Rust | Blockoli is a high-performance tool for code indexing, embedding generation and semantic search tool for use with LLMs. |
-| [langchain-ai/task_mAIstro](https://github.com/langchain-ai/task_mAIstro) | 165 | Jupyter Notebook |  `archived` |
-| [mistralai/client-ts](https://github.com/mistralai/client-ts) | 164 | TypeScript |  TS Client library for Mistral AI platform  |
+| [langchain-ai/task_mAIstro](https://github.com/langchain-ai/task_mAIstro) | 164 | Jupyter Notebook |  `archived` |
+| [mistralai/client-ts](https://github.com/mistralai/client-ts) | 163 | TypeScript |  TS Client library for Mistral AI platform  |
 | [rusiaaman/chat.md](https://github.com/rusiaaman/chat.md) | 158 | Python | An md file as a chat interface and editable history in one. |
 | [langchain-ai/langgraph-fullstack-python](https://github.com/langchain-ai/langgraph-fullstack-python) | 158 | Python |  |
 | [anthropics/sleeper-agents-paper](https://github.com/anthropics/sleeper-agents-paper) | 157 |  | Contains random samples referenced in the paper "Sleeper Agents: Training Robustly Deceptive LLMs that Persist Through Safety Training". `archived` |
@@ -355,16 +355,16 @@ LLM applications, RAG pipelines, chatbots, and prompt engineering
 | [langchain-ai/story-writing](https://github.com/langchain-ai/story-writing) | 153 | Python |  `archived` |
 | [smol-ai/logger](https://github.com/smol-ai/logger) | 151 | TypeScript | 🐤 A minimal viable logger for Prompt/LLM Engineering. Use your IDE as Logging UI - a fast, simple, extensible, zero dependency Node.js loggi |
 | [langchain-ai/langchain-azure](https://github.com/langchain-ai/langchain-azure) | 148 | Jupyter Notebook | Build secure LangChain applications on Azure |
-| [langchain-ai/robo-blogger](https://github.com/langchain-ai/robo-blogger) | 144 | Python | Assistant for voice-to-blog writing `archived` |
+| [langchain-ai/robo-blogger](https://github.com/langchain-ai/robo-blogger) | 145 | Python | Assistant for voice-to-blog writing `archived` |
 | [lfnovo/podcast-creator](https://github.com/lfnovo/podcast-creator) | 130 | Python | A simple to use python library for creating podcasts with support for many LLM and TTS providers |
 | [langchain-ai/langchain-mongodb](https://github.com/langchain-ai/langchain-mongodb) | 126 | Python | Integrations between MongoDB, Atlas, LangChain, and LangGraph |
 | [GeneploreAI/gibberifier](https://github.com/GeneploreAI/gibberifier) | 124 | HTML | Stun LLMs with random Unicode characters |
-| [langchain-ai/react-agent-js](https://github.com/langchain-ai/react-agent-js) | 121 | TypeScript |  |
+| [langchain-ai/react-agent-js](https://github.com/langchain-ai/react-agent-js) | 122 | TypeScript |  |
 | [open-webui/bot](https://github.com/open-webui/bot) | 120 | Python | Deprecated; Please use https://github.com/open-webui/oix instead `archived` |
-| [langchain-ai/langgraph-gen-py](https://github.com/langchain-ai/langgraph-gen-py) | 118 | Python | CLI to generate LangGraph stubs from a specification |
-| [steel-dev/steel-cookbook](https://github.com/steel-dev/steel-cookbook) | 116 |  | Examples and guides for using the Steel API |
+| [langchain-ai/langgraph-gen-py](https://github.com/langchain-ai/langgraph-gen-py) | 119 | Python | CLI to generate LangGraph stubs from a specification |
+| [steel-dev/steel-cookbook](https://github.com/steel-dev/steel-cookbook) | 117 |  | Examples and guides for using the Steel API |
 | [langchain-ai/langchain-experimental](https://github.com/langchain-ai/langchain-experimental) | 103 | Python | ⚠️ No longer maintained, see linked issue `archived` |
-| [supercorp-ai/supercompat](https://github.com/supercorp-ai/supercompat) | 100 | TypeScript | AI compatibility without compromises. |
+| [supercorp-ai/supercompat](https://github.com/supercorp-ai/supercompat) | 99 | TypeScript | AI compatibility without compromises. |
 | [langchain-ai/helm](https://github.com/langchain-ai/helm) | 98 | Python | Repository hosting Langchain helm charts. |
 | [ogx-ai/ogx-client-typescript](https://github.com/ogx-ai/ogx-client-typescript) | 97 | TypeScript | Typescript library for OGX |
 | [langchain-ai/kork](https://github.com/langchain-ai/kork) | 96 | Python | Natural Language Interfaces Powered by LLMs `archived` |
@@ -374,7 +374,7 @@ LLM applications, RAG pipelines, chatbots, and prompt engineering
 | [PromtEngineer/YoutTube-Tutorial](https://github.com/PromtEngineer/YoutTube-Tutorial) | 88 | Python | This repo contains codes covered in the youtube tutorials.  |
 | [enumura1/chatbot-flow-editor](https://github.com/enumura1/chatbot-flow-editor) | 79 | TypeScript | Visual chatbot flow editor. GUI tool for designing chatbot flows. Create, test, and export as JSON. |
 | [langchain-ai/langchain-elastic](https://github.com/langchain-ai/langchain-elastic) | 79 | Python | Elasticsearch integration into LangChain |
-| [langchain-ai/new-langgraphjs-project](https://github.com/langchain-ai/new-langgraphjs-project) | 78 | TypeScript | Empty langgraph project template. |
+| [langchain-ai/new-langgraphjs-project](https://github.com/langchain-ai/new-langgraphjs-project) | 77 | TypeScript | Empty langgraph project template. |
 | [mudler/cogito](https://github.com/mudler/cogito) | 71 | Go |  Go library for building intelligent, co-operative agentic software and LLM-powered workflows, focusing on improving results for small, open |
 | [karaketir16/openwebui-langfuse](https://github.com/karaketir16/openwebui-langfuse) | 71 | Python | This repository provides resources and guidelines to facilitate the integration of Open-WebUI and Langfuse, enabling seamless monitoring and |
 | [langchain-ai/langchain-weaviate](https://github.com/langchain-ai/langchain-weaviate) | 70 | Python | 🦜🔗 LangChain interface to Weaviate |
@@ -396,8 +396,8 @@ LLM applications, RAG pipelines, chatbots, and prompt engineering
 | [soymh/open-webui-stuff](https://github.com/soymh/open-webui-stuff) | 43 | Python | a repository for open webui things explanations |
 | [langchain-ai/langgraph-example-monorepo](https://github.com/langchain-ai/langgraph-example-monorepo) | 40 | Python |  `archived` |
 | [langchain-ai/langchain-neo4j](https://github.com/langchain-ai/langchain-neo4j) | 40 | Python |  |
+| [prompt-security/RAG_Poisoning_POC](https://github.com/prompt-security/RAG_Poisoning_POC) | 39 | Python | Stealthy Prompt Injection and Poisoning in RAG Systems via Vector Database Embeddings |
 | [PromtEngineer/Langchain-Tutorilas](https://github.com/PromtEngineer/Langchain-Tutorilas) | 39 | Jupyter Notebook | This repo contains code for Langchain tutorials on my youtube channel.  |
-| [prompt-security/RAG_Poisoning_POC](https://github.com/prompt-security/RAG_Poisoning_POC) | 38 | Python | Stealthy Prompt Injection and Poisoning in RAG Systems via Vector Database Embeddings |
 | [langchain-ai/rag-research-agent-template-js](https://github.com/langchain-ai/rag-research-agent-template-js) | 38 | TypeScript |  `archived` |
 | [prathyushnallamothu/ollamago](https://github.com/prathyushnallamothu/ollamago) | 38 | Go |  |
 | [langchain-ai/retrieval-agent-template-js](https://github.com/langchain-ai/retrieval-agent-template-js) | 37 | TypeScript |  |
