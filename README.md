@@ -15,7 +15,7 @@ This is a working research library, not a recommendation engine or ranking.
 - **Overlap is expected.** A repository can belong to more than one list, so membership count and unique-repository count are reported separately.
 - **Inclusion is not endorsement.** Lists include tools I am evaluating, comparing, monitoring, or may want to revisit.
 
-Maintained by [Rich Berman](https://github.com/granolacowboy) / [MHSB Solutions](https://github.com/MHSBai) · [granolacowboy.dev](https://granolacowboy.dev)
+Maintained by [Richard Berman](https://github.com/granolacowboy) / [MHSB Solutions](https://github.com/MHSBai) · [granolacowboy.dev](https://granolacowboy.dev)
 
 ## Research views
 

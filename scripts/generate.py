@@ -365,7 +365,7 @@ def main() -> None:
         "- **Overlap is expected.** A repository can belong to more than one list, so membership count and unique-repository count are reported separately.",
         "- **Inclusion is not endorsement.** Lists include tools I am evaluating, comparing, monitoring, or may want to revisit.",
         "",
-        f"Maintained by [Rich Berman](https://github.com/{login}) / "
+        f"Maintained by [Richard Berman](https://github.com/{login}) / "
         "[MHSB Solutions](https://github.com/MHSBai) · "
         "[granolacowboy.dev](https://granolacowboy.dev)",
         "",
