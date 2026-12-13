@@ -2,260 +2,260 @@
 
 Backend frameworks, REST/GraphQL APIs, and server development
 
-[← back to index](../README.md) · 279 list memberships · snapshot 2026-12-06 UTC
+[← back to index](../README.md) · 279 list memberships · snapshot 2026-12-13 UTC
 
 > Inclusion means the repository is in this research list; it is not an endorsement or quality ranking. Entries are sorted by GitHub star count for scanability.
 
 | Repo | ★ | Lang | Notes |
 |---|--:|---|---|
-| [public-apis/public-apis](https://github.com/public-apis/public-apis) | 503301 | Python | A collective list of free APIs |
-| [open-webui/open-webui](https://github.com/open-webui/open-webui) | 160376 | Svelte | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) |
-| [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | 130076 | TypeScript | Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make y |
-| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 121994 | TypeScript | Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and inject |
-| [immich-app/immich](https://github.com/immich-app/immich) | 120991 | TypeScript | High performance self-hosted photo and video management solution. |
-| [supabase/supabase](https://github.com/supabase/supabase) | 115931 | TypeScript | The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications. |
-| [denoland/deno](https://github.com/denoland/deno) | 109129 | Rust | A modern runtime for JavaScript and TypeScript. |
-| [goldbergyoni/nodebestpractices](https://github.com/goldbergyoni/nodebestpractices) | 105804 | Dockerfile | ✅ The Node.js best practices list (July 2026) |
-| [fastapi/fastapi](https://github.com/fastapi/fastapi) | 105295 | Python | FastAPI framework, high performance, easy to learn, fast to code, ready for production |
-| [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) | 95263 | JavaScript | A fancy self-hosted monitoring tool |
-| [django/django](https://github.com/django/django) | 91301 | Python | The Web framework for perfectionists with deadlines. |
-| [gin-gonic/gin](https://github.com/gin-gonic/gin) | 89733 | Go | Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 4 |
-| [bregman-arie/devops-exercises](https://github.com/bregman-arie/devops-exercises) | 87087 | Python | Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP, DNS, Elastic,  |
-| [netdata/netdata](https://github.com/netdata/netdata) | 81800 | Go | Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE |
-| [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) | 81054 | TypeScript | Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to P |
-| [caddyserver/caddy](https://github.com/caddyserver/caddy) | 80039 | Go | Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS |
-| [grafana/grafana](https://github.com/grafana/grafana) | 78480 | Go | The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Promet |
-| [ocornut/imgui](https://github.com/ocornut/imgui) | 77390 | C++ | Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies |
-| [binhnguyennus/awesome-scalability](https://github.com/binhnguyennus/awesome-scalability) | 76263 |  | The Patterns of Scalable, Reliable, and Performant Large-Scale Systems |
-| [typicode/json-server](https://github.com/typicode/json-server) | 75745 | JavaScript | Get a full fake REST API with zero coding in less than 30 seconds (seriously) |
-| [pallets/flask](https://github.com/pallets/flask) | 74761 | Python | The Python micro framework for building web applications. |
-| [strapi/strapi](https://github.com/strapi/strapi) | 73671 | TypeScript | 🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first. |
-| [expressjs/express](https://github.com/expressjs/express) | 69861 | JavaScript | Fast, unopinionated, minimalist web framework for node. |
-| [coollabsio/coolify](https://github.com/coollabsio/coolify) | 67931 | PHP | An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack a |
-| [traefik/traefik](https://github.com/traefik/traefik) | 66008 | Go | The Cloud Native Application Proxy |
-| [nocodb/nocodb](https://github.com/nocodb/nocodb) | 65696 | TypeScript | 🔥 🔥 🔥 A Free & Self-hostable Airtable Alternative |
-| [usememos/memos](https://github.com/usememos/memos) | 64919 | TypeScript | Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays you |
-| [makeplane/plane](https://github.com/makeplane/plane) | 63813 | TypeScript | 🔥🔥🔥 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, |
-| [socketio/socket.io](https://github.com/socketio/socket.io) | 63277 | TypeScript | Bidirectional and low-latency communication for every platform |
-| [twentyhq/twenty](https://github.com/twentyhq/twenty) | 61943 | TypeScript | The open alternative to Salesforce, designed for AI. |
-| [pocketbase/pocketbase](https://github.com/pocketbase/pocketbase) | 61632 | Go | Open Source realtime backend in 1 file `archived` |
-| [adam-p/markdown-here](https://github.com/adam-p/markdown-here) | 60240 | JavaScript | Google Chrome, Firefox, and Thunderbird extension that lets you write email in Markdown and render it before sending. |
-| [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) | 60139 | Rust | A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications. |
-| [rails/rails](https://github.com/rails/rails) | 59229 | Ruby | Ruby on Rails |
-| [appwrite/appwrite](https://github.com/appwrite/appwrite) | 58921 | TypeScript | The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more |
-| [gatsbyjs/gatsby](https://github.com/gatsbyjs/gatsby) | 55914 | JavaScript | React-based framework with performance, scalability, and security built in. |
-| [maybe-finance/maybe](https://github.com/maybe-finance/maybe) | 54168 | Ruby | The personal finance app for everyone `archived` |
-| [etcd-io/etcd](https://github.com/etcd-io/etcd) | 52702 | Go | Distributed reliable key-value store for the most critical data of a distributed system |
-| [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | 52636 | Java | Free universal database tool and SQL client |
-| [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse) | 51406 | C++ | ClickHouse® is a real-time analytics database management system |
-| [TanStack/query](https://github.com/TanStack/query) | 50853 | TypeScript | 🤖 Powerful asynchronous state management, server-state utilities and data fetching for the web. TS/JS, React Query, Solid Query, Svelte Quer |
-| [metabase/metabase](https://github.com/metabase/metabase) | 50814 | Clojure | The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart: |
-| [mudler/LocalAI](https://github.com/mudler/LocalAI) | 50729 | Go | LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required. |
-| [calcom/cal.diy](https://github.com/calcom/cal.diy) | 50630 | TypeScript | Scheduling infrastructure for absolutely everyone. |
-| [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | 49020 | Python | A community-supported supercharged document management system: scan, index and archive all your documents |
-| [usebruno/bruno](https://github.com/usebruno/bruno) | 48757 | JavaScript | Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia) |
-| [ReactiveX/RxJava](https://github.com/ReactiveX/RxJava) | 48143 | Java | RxJava – Reactive Extensions for the JVM – a library for composing asynchronous and event-based programs using observable sequences for the  |
-| [mitmproxy/mitmproxy](https://github.com/mitmproxy/mitmproxy) | 47362 | Python | An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers. |
-| [LeCoupa/awesome-cheatsheets](https://github.com/LeCoupa/awesome-cheatsheets) | 46746 | JavaScript | 👩‍💻👨‍💻 Awesome cheatsheets for popular programming languages, frameworks and development tools. They include everything you should know in o |
-| [fastapi/full-stack-fastapi-template](https://github.com/fastapi/full-stack-fastapi-template) | 46430 | TypeScript | Full-stack web application template with FastAPI, React, SQLModel, PostgreSQL, Vite, Tailwind CSS, shadcn/ui, FastAPI Cloud, and Docker Comp |
-| [juspay/hyperswitch](https://github.com/juspay/hyperswitch) | 45978 | Rust | Open source, composable payments platform \| PCI compliant \| SaaS and Self-host options \| Enables connectivity to multiple payment, payout |
-| [getsentry/sentry](https://github.com/getsentry/sentry) | 45947 | Python | Developer-first error tracking and performance monitoring |
-| [DataExpert-io/data-engineer-handbook](https://github.com/DataExpert-io/data-engineer-handbook) | 45398 | Jupyter Notebook | This is a repo with links to everything you'd ever want to learn about data engineering |
-| [meteor/meteor](https://github.com/meteor/meteor) | 44781 | JavaScript | Meteor, the JavaScript App Platform |
-| [Kong/kong](https://github.com/Kong/kong) | 44455 | Lua | 🦍 The API and AI Gateway |
-| [curl/curl](https://github.com/curl/curl) | 43840 | C | A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, |
-| [ashishps1/awesome-system-design-resources](https://github.com/ashishps1/awesome-system-design-resources) | 43773 | Java | Learn System Design concepts and prepare for interviews using free resources. |
-| [aria2/aria2](https://github.com/aria2/aria2) | 43736 | C++ | aria2 is a lightweight multi-protocol & multi-source, cross platform download utility operated in command-line. It supports HTTP/HTTPS, FTP, |
-| [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) | 43187 | TypeScript | 📨 The ultimate agentic social media scheduling tool 🤖 |
-| [tailscale/tailscale](https://github.com/tailscale/tailscale) | 40411 | Go | The easiest, most secure way to use WireGuard and 2FA. |
-| [Kong/insomnia](https://github.com/Kong/insomnia) | 40203 | TypeScript | The open-source, cross-platform API client for GraphQL, REST, WebSockets, SSE and gRPC. With Cloud, Local and Git storage. |
-| [mindsdb/mindshub](https://github.com/mindsdb/mindshub) | 39914 | Makefile | The unified workspace where open-source models get things done for you. |
-| [The-Vibe-Company/quivr](https://github.com/The-Vibe-Company/quivr) | 39673 | Go | An open-source engine that turns continuous content streams into search and monitoring. Durable ingestion, hybrid search, alerts, and plugin |
-| [sqlmapproject/sqlmap](https://github.com/sqlmapproject/sqlmap) | 39153 | Python | Automatic SQL injection and database takeover tool |
-| [httpie/cli](https://github.com/httpie/cli) | 38830 | Python | 🥧 HTTPie CLI  — modern, user-friendly command-line HTTP client for the API era. JSON support, colors, sessions, downloads, plugins & more. |
-| [typeorm/typeorm](https://github.com/typeorm/typeorm) | 36687 | TypeScript | TypeScript & JavaScript ORM for Node.js — supports PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, Oracle, and more. |
-| [SheetJS/sheetjs](https://github.com/SheetJS/sheetjs) | 36331 |  | 📗 SheetJS Spreadsheet Data Toolkit -- New home https://git.sheetjs.com/SheetJS/sheetjs |
-| [refinedev/refine](https://github.com/refinedev/refine) | 36114 | TypeScript | A React Framework for building  internal tools, admin panels, dashboards & B2B apps with unmatched flexibility. |
-| [slatedocs/slate](https://github.com/slatedocs/slate) | 35973 |  | Beautiful static documentation for your API `archived` |
-| [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) | 35783 | Go | Fully autonomous AI Agents system capable of performing complex penetration testing tasks |
-| [surrealdb/surrealdb](https://github.com/surrealdb/surrealdb) | 33410 | Rust | A scalable, distributed, collaborative, document-graph database, for the realtime web |
-| [googleworkspace/cli](https://github.com/googleworkspace/cli) | 32645 | Rust |  Community CLI for Google Workspace APIs. |
-| [jumpserver/jumpserver](https://github.com/jumpserver/jumpserver) | 32091 | Python | JumpServer is an Open-source Privileged Access Management (PAM) platform with AI-powered capabilities, providing DevOps and IT teams a unifi |
-| [OAI/OpenAPI-Specification](https://github.com/OAI/OpenAPI-Specification) | 31349 | Markdown | The OpenAPI Specification Repository |
-| [better-auth/better-auth](https://github.com/better-auth/better-auth) | 31006 | TypeScript | The most comprehensive authentication framework |
-| [sequelize/sequelize](https://github.com/sequelize/sequelize) | 30355 | TypeScript | Feature-rich ORM for modern Node.js and TypeScript, it supports PostgreSQL (with JSON and JSONB support), MySQL, MariaDB, SQLite, MS SQL Ser |
-| [plausible/analytics](https://github.com/plausible/analytics) | 30034 | Elixir | Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud. |
-| [pydantic/pydantic](https://github.com/pydantic/pydantic) | 29881 | Python | Data validation using Python type hints |
-| [chroma-core/chroma](https://github.com/chroma-core/chroma) | 29836 | Rust | Search infrastructure for AI |
-| [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed) | 29015 | Go |   A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter. |
-| [getredash/redash](https://github.com/getredash/redash) | 28914 | TypeScript | Make Your Company Data Driven. Connect to any data source, easily visualize, dashboard and share your data. |
-| [meta/zstd](https://github.com/meta/zstd) | 28498 | C | Zstandard - Fast real-time compression algorithm |
-| [tokio-rs/axum](https://github.com/tokio-rs/axum) | 28203 | Rust | HTTP routing and request-handling library for Rust that focuses on ergonomics and modularity |
-| [onlook-dev/onlook](https://github.com/onlook-dev/onlook) | 28201 | TypeScript | The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, t |
-| [caolan/async](https://github.com/caolan/async) | 28114 | JavaScript | Async utilities for node and the browser |
-| [kdeldycke/awesome-falsehood](https://github.com/kdeldycke/awesome-falsehood) | 27919 |  | 😱 Falsehoods Programmers Believe in |
-| [goauthentik/authentik](https://github.com/goauthentik/authentik) | 26580 | Python | The authentication glue you need. |
+| [public-apis/public-apis](https://github.com/public-apis/public-apis) | 504640 | Python | A collective list of free APIs |
+| [open-webui/open-webui](https://github.com/open-webui/open-webui) | 160965 | Svelte | User-friendly AI Interface (Supports Ollama, OpenAI API, ...) |
+| [shadcn-ui/ui](https://github.com/shadcn-ui/ui) | 130534 | TypeScript | Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make y |
+| [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 122773 | TypeScript | Persistent Context Across Sessions for Every Agent –  Captures everything your agent does during sessions, compresses it with AI, and inject |
+| [immich-app/immich](https://github.com/immich-app/immich) | 121346 | TypeScript | High performance self-hosted photo and video management solution. |
+| [supabase/supabase](https://github.com/supabase/supabase) | 115937 | TypeScript | The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications. |
+| [denoland/deno](https://github.com/denoland/deno) | 109124 | Rust | A modern runtime for JavaScript and TypeScript. |
+| [goldbergyoni/nodebestpractices](https://github.com/goldbergyoni/nodebestpractices) | 105811 | Dockerfile | ✅ The Node.js best practices list (July 2026) |
+| [fastapi/fastapi](https://github.com/fastapi/fastapi) | 105363 | Python | FastAPI framework, high performance, easy to learn, fast to code, ready for production |
+| [louislam/uptime-kuma](https://github.com/louislam/uptime-kuma) | 95506 | JavaScript | A fancy self-hosted monitoring tool |
+| [django/django](https://github.com/django/django) | 91312 | Python | The Web framework for perfectionists with deadlines. |
+| [gin-gonic/gin](https://github.com/gin-gonic/gin) | 89772 | Go | Gin is a high-performance HTTP web framework written in Go. It provides a Martini-like API but with significantly better performance—up to 4 |
+| [bregman-arie/devops-exercises](https://github.com/bregman-arie/devops-exercises) | 87159 | Python | Linux, Jenkins, AWS, SRE, Prometheus, Docker, Python, Ansible, Git, Kubernetes, Terraform, OpenStack, SQL, NoSQL, Azure, GCP, DNS, Elastic,  |
+| [netdata/netdata](https://github.com/netdata/netdata) | 81888 | Go | Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE |
+| [hoppscotch/hoppscotch](https://github.com/hoppscotch/hoppscotch) | 81104 | TypeScript | Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to P |
+| [caddyserver/caddy](https://github.com/caddyserver/caddy) | 80152 | Go | Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS |
+| [grafana/grafana](https://github.com/grafana/grafana) | 78522 | Go | The open and composable observability and data visualization platform. Visualize metrics, logs, and traces from multiple sources like Promet |
+| [ocornut/imgui](https://github.com/ocornut/imgui) | 77468 | C++ | Dear ImGui: Bloat-free Graphical User interface for C++ with minimal dependencies |
+| [binhnguyennus/awesome-scalability](https://github.com/binhnguyennus/awesome-scalability) | 76431 |  | The Patterns of Scalable, Reliable, and Performant Large-Scale Systems |
+| [typicode/json-server](https://github.com/typicode/json-server) | 75750 | JavaScript | Get a full fake REST API with zero coding in less than 30 seconds (seriously) |
+| [pallets/flask](https://github.com/pallets/flask) | 74619 | Python | The Python micro framework for building web applications. |
+| [strapi/strapi](https://github.com/strapi/strapi) | 73627 | TypeScript | 🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first. |
+| [expressjs/express](https://github.com/expressjs/express) | 69708 | JavaScript | Fast, unopinionated, minimalist web framework for node. |
+| [coollabsio/coolify](https://github.com/coollabsio/coolify) | 68262 | PHP | An open-source, self-hostable PaaS alternative to Vercel, Heroku & Netlify that lets you easily deploy static sites, databases, full-stack a |
+| [traefik/traefik](https://github.com/traefik/traefik) | 66037 | Go | The Cloud Native Application Proxy |
+| [nocodb/nocodb](https://github.com/nocodb/nocodb) | 65735 | TypeScript | 🔥 🔥 🔥 A Free & Self-hostable Airtable Alternative |
+| [usememos/memos](https://github.com/usememos/memos) | 65072 | Go | Memos is an open-source, self-hosted note-taking app that brings your everyday thoughts together in a personal timeline. Your data stays you |
+| [makeplane/plane](https://github.com/makeplane/plane) | 64191 | TypeScript | 🔥🔥🔥 Open-source Jira, Linear, Monday, and ClickUp alternative. Plane is a modern project management platform to manage tasks, sprints, docs, |
+| [socketio/socket.io](https://github.com/socketio/socket.io) | 63293 | TypeScript | Bidirectional and low-latency communication for every platform |
+| [twentyhq/twenty](https://github.com/twentyhq/twenty) | 62217 | TypeScript | The open alternative to Salesforce, designed for AI. |
+| [pocketbase/pocketbase](https://github.com/pocketbase/pocketbase) | 61534 | Go | Open Source realtime backend in 1 file `archived` |
+| [adam-p/markdown-here](https://github.com/adam-p/markdown-here) | 60237 | JavaScript | Google Chrome, Firefox, and Thunderbird extension that lets you write email in Markdown and render it before sending. |
+| [meilisearch/meilisearch](https://github.com/meilisearch/meilisearch) | 60205 | Rust | A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications. |
+| [rails/rails](https://github.com/rails/rails) | 59068 | Ruby | Ruby on Rails |
+| [appwrite/appwrite](https://github.com/appwrite/appwrite) | 58889 | TypeScript | The open-source cloud for agents & devs. Including Auth, Databases, Storage, Functions, Messaging, Hosting, Realtime, WAF and more |
+| [gatsbyjs/gatsby](https://github.com/gatsbyjs/gatsby) | 55910 | JavaScript | React-based framework with performance, scalability, and security built in. |
+| [maybe-finance/maybe](https://github.com/maybe-finance/maybe) | 54158 | Ruby | The personal finance app for everyone `archived` |
+| [etcd-io/etcd](https://github.com/etcd-io/etcd) | 52721 | Go | Distributed reliable key-value store for the most critical data of a distributed system |
+| [dbeaver/dbeaver](https://github.com/dbeaver/dbeaver) | 52689 | Java | Free universal database tool and SQL client |
+| [ClickHouse/ClickHouse](https://github.com/ClickHouse/ClickHouse) | 51549 | C++ | ClickHouse® is a real-time analytics database management system |
+| [metabase/metabase](https://github.com/metabase/metabase) | 50922 | Clojure | The easy-to-use open source Business Intelligence and Embedded Analytics tool that lets everyone work with data :bar_chart: |
+| [mudler/LocalAI](https://github.com/mudler/LocalAI) | 50851 | Go | LocalAI is the open-source AI engine. Run any model - LLMs, vision, voice, image, video - on any hardware. No GPU required. |
+| [TanStack/query](https://github.com/TanStack/query) | 50809 | TypeScript | 🤖 Powerful asynchronous state management, server-state utilities and data fetching for the web. TS/JS, React Query, Solid Query, Svelte Quer |
+| [calcom/cal.diy](https://github.com/calcom/cal.diy) | 50795 | TypeScript | Scheduling infrastructure for absolutely everyone. |
+| [paperless-ngx/paperless-ngx](https://github.com/paperless-ngx/paperless-ngx) | 49256 | Python | A community-supported supercharged document management system: scan, index and archive all your documents |
+| [usebruno/bruno](https://github.com/usebruno/bruno) | 48864 | JavaScript | Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia) |
+| [ReactiveX/RxJava](https://github.com/ReactiveX/RxJava) | 48138 | Java | RxJava – Reactive Extensions for the JVM – a library for composing asynchronous and event-based programs using observable sequences for the  |
+| [mitmproxy/mitmproxy](https://github.com/mitmproxy/mitmproxy) | 47601 | Python | An interactive TLS-capable intercepting HTTP proxy for penetration testers and software developers. |
+| [juspay/hyperswitch](https://github.com/juspay/hyperswitch) | 46805 | Rust | Open source, composable payments platform \| PCI compliant \| SaaS and Self-host options \| Enables connectivity to multiple payment, payout |
+| [LeCoupa/awesome-cheatsheets](https://github.com/LeCoupa/awesome-cheatsheets) | 46770 | JavaScript | 👩‍💻👨‍💻 Awesome cheatsheets for popular programming languages, frameworks and development tools. They include everything you should know in o |
+| [fastapi/full-stack-fastapi-template](https://github.com/fastapi/full-stack-fastapi-template) | 46469 | TypeScript | Full-stack web application template with FastAPI, React, SQLModel, PostgreSQL, Vite, Tailwind CSS, shadcn/ui, FastAPI Cloud, and Docker Comp |
+| [getsentry/sentry](https://github.com/getsentry/sentry) | 45990 | Python | Developer-first error tracking and performance monitoring |
+| [DataExpert-io/data-engineer-handbook](https://github.com/DataExpert-io/data-engineer-handbook) | 45468 | Jupyter Notebook | This is a repo with links to everything you'd ever want to learn about data engineering |
+| [meteor/meteor](https://github.com/meteor/meteor) | 44780 | JavaScript | Meteor, the JavaScript App Platform |
+| [Kong/kong](https://github.com/Kong/kong) | 44478 | Lua | 🦍 The API and AI Gateway |
+| [ashishps1/awesome-system-design-resources](https://github.com/ashishps1/awesome-system-design-resources) | 43905 | Java | Learn System Design concepts and prepare for interviews using free resources. |
+| [curl/curl](https://github.com/curl/curl) | 43812 | C | A command line tool and library for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, GOPHERS, HTTP, HTTPS, IMAP, |
+| [aria2/aria2](https://github.com/aria2/aria2) | 43805 | C++ | aria2 is a lightweight multi-protocol & multi-source, cross platform download utility operated in command-line. It supports HTTP/HTTPS, FTP, |
+| [gitroomhq/postiz-app](https://github.com/gitroomhq/postiz-app) | 43702 | TypeScript | 📨 The ultimate agentic social media scheduling tool 🤖 |
+| [tailscale/tailscale](https://github.com/tailscale/tailscale) | 40770 | Go | The easiest, most secure way to use WireGuard and 2FA. |
+| [Kong/insomnia](https://github.com/Kong/insomnia) | 40224 | TypeScript | The open-source, cross-platform API client for GraphQL, REST, WebSockets, SSE and gRPC. With Cloud, Local and Git storage. |
+| [mindsdb/mindshub](https://github.com/mindsdb/mindshub) | 39915 | Makefile | The unified workspace where open-source models get things done for you. |
+| [The-Vibe-Company/quivr](https://github.com/The-Vibe-Company/quivr) | 39694 | Go | An open-source engine that turns continuous content streams into search and monitoring. Durable ingestion, hybrid search, alerts, and plugin |
+| [sqlmapproject/sqlmap](https://github.com/sqlmapproject/sqlmap) | 39223 | Python | Automatic SQL injection and database takeover tool |
+| [httpie/cli](https://github.com/httpie/cli) | 38761 | Python | 🥧 HTTPie CLI  — modern, user-friendly command-line HTTP client for the API era. JSON support, colors, sessions, downloads, plugins & more. |
+| [typeorm/typeorm](https://github.com/typeorm/typeorm) | 36700 | TypeScript | TypeScript & JavaScript ORM for Node.js — supports PostgreSQL, MySQL, MariaDB, SQLite, SQL Server, Oracle, and more. |
+| [SheetJS/sheetjs](https://github.com/SheetJS/sheetjs) | 36339 |  | 📗 SheetJS Spreadsheet Data Toolkit -- New home https://git.sheetjs.com/SheetJS/sheetjs |
+| [vxcontrol/pentagi](https://github.com/vxcontrol/pentagi) | 36144 | Go | Fully autonomous AI Agents system capable of performing complex penetration testing tasks |
+| [refinedev/refine](https://github.com/refinedev/refine) | 36139 | TypeScript | A React Framework for building  internal tools, admin panels, dashboards & B2B apps with unmatched flexibility. |
+| [slatedocs/slate](https://github.com/slatedocs/slate) | 35967 |  | Beautiful static documentation for your API `archived` |
+| [surrealdb/surrealdb](https://github.com/surrealdb/surrealdb) | 33419 | Rust | A scalable, distributed, collaborative, document-graph database, for the realtime web |
+| [googleworkspace/cli](https://github.com/googleworkspace/cli) | 32750 | Rust |  Community CLI for Google Workspace APIs. |
+| [jumpserver/jumpserver](https://github.com/jumpserver/jumpserver) | 32130 | Python | JumpServer is an Open-source Privileged Access Management (PAM) platform with AI-powered capabilities, providing DevOps and IT teams a unifi |
+| [OAI/OpenAPI-Specification](https://github.com/OAI/OpenAPI-Specification) | 31355 | Markdown | The OpenAPI Specification Repository |
+| [better-auth/better-auth](https://github.com/better-auth/better-auth) | 31086 | TypeScript | The most comprehensive authentication framework |
+| [sequelize/sequelize](https://github.com/sequelize/sequelize) | 30359 | TypeScript | Feature-rich ORM for modern Node.js and TypeScript, it supports PostgreSQL (with JSON and JSONB support), MySQL, MariaDB, SQLite, MS SQL Ser |
+| [plausible/analytics](https://github.com/plausible/analytics) | 30092 | Elixir | Open source, privacy-first web analytics. Lightweight, cookie-free Google Analytics alternative. Self-hosted or cloud. |
+| [pydantic/pydantic](https://github.com/pydantic/pydantic) | 29978 | Python | Data validation using Python type hints |
+| [chroma-core/chroma](https://github.com/chroma-core/chroma) | 29873 | Rust | Search infrastructure for AI |
+| [GopeedLab/gopeed](https://github.com/GopeedLab/gopeed) | 29836 | Go |   A fast, modern download manager for HTTP, BitTorrent, Magnet, HlS(m3u8), FTP and ed2k. Cross-platform, built with Golang and Flutter. |
+| [getredash/redash](https://github.com/getredash/redash) | 28926 | TypeScript | Make Your Company Data Driven. Connect to any data source, easily visualize, dashboard and share your data. |
+| [meta/zstd](https://github.com/meta/zstd) | 28564 | C | Zstandard - Fast real-time compression algorithm |
+| [onlook-dev/onlook](https://github.com/onlook-dev/onlook) | 28305 | TypeScript | The Developer Tool for Designers • An Open-Source AI-First Design tool • Visually build, style, and edit your code with AI • World's best, t |
+| [tokio-rs/axum](https://github.com/tokio-rs/axum) | 28302 | Rust | HTTP routing and request-handling library for Rust that focuses on ergonomics and modularity |
+| [caolan/async](https://github.com/caolan/async) | 28110 | JavaScript | Async utilities for node and the browser |
+| [kdeldycke/awesome-falsehood](https://github.com/kdeldycke/awesome-falsehood) | 27943 |  | 😱 Falsehoods Programmers Believe in |
+| [goauthentik/authentik](https://github.com/goauthentik/authentik) | 26662 | Python | The authentication glue you need. |
 | [vapor/vapor](https://github.com/vapor/vapor) | 26227 | Swift | 💧 A server-side Swift HTTP web framework. |
-| [monicahq/monica](https://github.com/monicahq/monica) | 25937 | PHP | Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships. |
-| [request/request](https://github.com/request/request) | 25470 | JavaScript | 🏊🏾 Simplified HTTP request client. |
-| [tsenart/vegeta](https://github.com/tsenart/vegeta) | 25261 | Go | HTTP load testing tool and library. It's over 9000! |
-| [plotly/dash](https://github.com/plotly/dash) | 24525 | Python | Data Apps & Dashboards for Python. No JavaScript Required. |
-| [winstonjs/winston](https://github.com/winstonjs/winston) | 24520 | JavaScript | A logger for just about everything. |
-| [Netflix/Hystrix](https://github.com/Netflix/Hystrix) | 24472 | Java | Hystrix is a latency and fault tolerance library designed to isolate points of access to remote systems, services and 3rd party libraries, s |
-| [redisson/redisson](https://github.com/redisson/redisson) | 24435 | Java | Redisson: Valkey & Redis Java Client and Real-Time Data Platform. Sync/Async/RxJava/Reactive API. Extends Valkey and Redis with over 60 obje |
-| [krayin/laravel-crm](https://github.com/krayin/laravel-crm) | 24271 | PHP | Krayin CRM is Free & Open Source CRM Built with Laravel for Customer, Lead, and Sales Management. |
-| [jhao104/proxy_pool](https://github.com/jhao104/proxy_pool) | 23810 | Python | Python ProxyPool for web spider |
-| [vanna-ai/vanna](https://github.com/vanna-ai/vanna) | 23786 | Python | 🤖 Chat with your SQL database 📊. Accurate Text-to-SQL Generation via LLMs using Agentic Retrieval 🔄. `archived` |
-| [mikeroyal/Self-Hosting-Guide](https://github.com/mikeroyal/Self-Hosting-Guide) | 23741 | Dockerfile | Self-Hosting Guide. Learn all about  locally hosting (on premises & private web servers) and managing software applications by yourself or y |
-| [Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern) | 23625 | Python | Automate browser based workflows with AI |
-| [jaredhanson/passport](https://github.com/jaredhanson/passport) | 23516 | JavaScript | Simple, unobtrusive authentication for Node.js. |
-| [microsoft/api-guidelines](https://github.com/microsoft/api-guidelines) | 23363 |  | Microsoft REST API Guidelines |
-| [wwebjs/whatsapp-web.js](https://github.com/wwebjs/whatsapp-web.js) | 23025 | JavaScript | A WhatsApp client library for NodeJS that connects through the WhatsApp Web browser app |
-| [websockets/ws](https://github.com/websockets/ws) | 22844 | JavaScript | Simple to use, blazing fast and thoroughly tested WebSocket client and server for Node.js |
-| [MobSF/Mobile-Security-Framework-MobSF](https://github.com/MobSF/Mobile-Security-Framework-MobSF) | 22450 | Python | Mobile Security Framework (MobSF) is an automated, all-in-one mobile application (Android/iOS/Windows) pen-testing, malware analysis and sec |
-| [jsdom/jsdom](https://github.com/jsdom/jsdom) | 21772 | JavaScript | A JavaScript implementation of various web standards, for use with Node.js |
-| [vitessio/vitess](https://github.com/vitessio/vitess) | 21446 | Go | Vitess is a database clustering system for horizontal scaling of MySQL. |
-| [vercel/chatbot](https://github.com/vercel/chatbot) | 21097 | TypeScript | A full-featured, hackable Next.js AI chatbot built by Vercel |
-| [teng-lin/notebooklm-py](https://github.com/teng-lin/notebooklm-py) | 20506 | Python | Unofficial Python API and agentic skill for Google Gemini Notebook. Full programmatic access to Gemini Notebook's features—including capabil |
-| [eosphoros-ai/DB-GPT](https://github.com/eosphoros-ai/DB-GPT) | 20375 | Python | Open-Source Product for Controlled Data Agents |
-| [windmill-labs/windmill](https://github.com/windmill-labs/windmill) | 19006 | Rust | Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and T |
-| [iii-hq/iii](https://github.com/iii-hq/iii) | 18982 | Rust | Effortlessly compose, extend, observe, discover, and react to every service in real-time for the first time ever. |
-| [getmaxun/maxun](https://github.com/getmaxun/maxun) | 18635 | TypeScript | Turn any website into a structured API. Extract, automate, search and monitor the web. |
-| [mysqljs/mysql](https://github.com/mysqljs/mysql) | 18610 | JavaScript | A pure node.js JavaScript Client implementing the MySQL protocol. |
-| [Canner/WrenAI](https://github.com/Canner/WrenAI) | 18485 | Python | GenBI (Generative BI) for AI agents, an open-source, governed text-to-SQL through an open context layer that turns natural-language question |
-| [statsd/statsd](https://github.com/statsd/statsd) | 18080 | JavaScript | Daemon for easy but powerful stats aggregation |
-| [transact-rs/sqlx](https://github.com/transact-rs/sqlx) | 17889 | Rust | 🧰 The Rust SQL Toolkit. An async, pure Rust SQL crate featuring compile-time checked queries without a DSL. Supports PostgreSQL, MySQL, and  |
-| [nodemailer/nodemailer](https://github.com/nodemailer/nodemailer) | 17720 | TypeScript | ✉️ Send e-mails with Node.JS – easy as cake! |
-| [ory/hydra](https://github.com/ory/hydra) | 17704 | Go | Internet-scale OpenID Certified™ OpenID Connect and OAuth2.1 provider that integrates with your user management through headless APIs. Solve |
-| [MODSetter/SurfSense](https://github.com/MODSetter/SurfSense) | 17409 | Python | Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join our Discord: https:// |
-| [Netflix/chaosmonkey](https://github.com/Netflix/chaosmonkey) | 17300 | Go | Chaos Monkey is a resiliency tool that helps applications tolerate random instance failures. |
-| [suitenumerique/docs](https://github.com/suitenumerique/docs) | 17023 | TypeScript | Docs is an open-source text editor: web-native, made for real-time collaboration, cleanly structured documents and sub-documents with full o |
-| [forwardemail/superagent](https://github.com/forwardemail/superagent) | 16643 | JavaScript | Ajax for Node.js and browsers (JS HTTP client). Maintained for @forwardemail, @ladjs, @spamscanner, @breejs, @cabinjs, and @lassjs. |
-| [wasp-lang/open-saas](https://github.com/wasp-lang/open-saas) | 16553 | MDX | A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Backg |
-| [scalar/scalar](https://github.com/scalar/scalar) | 16497 | TypeScript | Scalar is an open-source API platform:　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　🌐 Modern REST API Client　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 |
-| [gotify/server](https://github.com/gotify/server) | 16263 | Go | A simple server for sending and receiving messages in real-time per WebSocket. (Includes a sleek web-ui) |
-| [documenso/documenso](https://github.com/documenso/documenso) | 16021 | TypeScript | The Open Source DocuSign Alternative. |
-| [jsdoc/jsdoc](https://github.com/jsdoc/jsdoc) | 15477 | JavaScript | An API documentation generator for JavaScript. |
-| [chentsulin/awesome-graphql](https://github.com/chentsulin/awesome-graphql) | 15185 |  | Awesome list of GraphQL |
-| [midday-ai/midday](https://github.com/midday-ai/midday) | 15155 | TypeScript | Invoicing, Time tracking, File reconciliation, Storage, Financial Overview & your own Assistant made for Freelancers |
-| [josdejong/mathjs](https://github.com/josdejong/mathjs) | 15114 | JavaScript | An extensive math library for JavaScript and Node.js |
-| [casdoor/casdoor](https://github.com/casdoor/casdoor) | 15036 | Go | An open-source Agent-first Identity and Access Management (IAM) /LLM MCP & agent gateway and auth server with web UI supporting OpenClaw, MC |
-| [logto-io/logto](https://github.com/logto-io/logto) | 15025 | TypeScript | 🧑‍🚀 Authentication and authorization infrastructure for SaaS and AI apps, built on OIDC and OAuth 2.1 with multi-tenancy, SSO, and RBAC. |
-| [oxnr/awesome-bigdata](https://github.com/oxnr/awesome-bigdata) | 14761 |  | A curated list of awesome big data frameworks, ressources and other awesomeness. |
-| [trimstray/nginx-admins-handbook](https://github.com/trimstray/nginx-admins-handbook) | 14347 | Shell | How to improve NGINX performance, security, and other important things. |
-| [ory/kratos](https://github.com/ory/kratos) | 14030 | Go | Headless cloud-native authentication and identity management written in Go. Scales to a billion+ users. Replace Homegrown, Auth0, Okta, Fire |
-| [foreversd/forever](https://github.com/foreversd/forever) | 13813 | JavaScript | A simple CLI tool for ensuring that a given script runs continuously (i.e. forever) |
-| [HackerNews/API](https://github.com/HackerNews/API) | 13483 |  | Documentation and Samples for the Official HN API |
-| [mishoo/UglifyJS](https://github.com/mishoo/UglifyJS) | 13368 | JavaScript |  JavaScript parser / mangler / compressor / beautifier toolkit |
-| [brianc/node-postgres](https://github.com/brianc/node-postgres) | 13250 | JavaScript | PostgreSQL client for node.js. |
-| [elie222/inbox-zero](https://github.com/elie222/inbox-zero) | 13239 | TypeScript | The world's best AI personal assistant for email. Open source app to help you reach inbox zero fast. |
-| [TonnyL/Awesome_APIs](https://github.com/TonnyL/Awesome_APIs) | 13232 |  | :octocat: A collection of APIs `archived` |
-| [nestjs/awesome-nestjs](https://github.com/nestjs/awesome-nestjs) | 13217 |  | A curated list of awesome things related to NestJS 😎 |
-| [nock/nock](https://github.com/nock/nock) | 13147 | JavaScript | HTTP server mocking and expectations library for Node.js |
+| [monicahq/monica](https://github.com/monicahq/monica) | 26021 | PHP | Personal CRM and backend for your agents. Remember everything about your friends, family and business relationships. |
+| [request/request](https://github.com/request/request) | 25467 | JavaScript | 🏊🏾 Simplified HTTP request client. |
+| [tsenart/vegeta](https://github.com/tsenart/vegeta) | 25265 | Go | HTTP load testing tool and library. It's over 9000! |
+| [plotly/dash](https://github.com/plotly/dash) | 24539 | Python | Data Apps & Dashboards for Python. No JavaScript Required. |
+| [winstonjs/winston](https://github.com/winstonjs/winston) | 24519 | JavaScript | A logger for just about everything. |
+| [Netflix/Hystrix](https://github.com/Netflix/Hystrix) | 24475 | Java | Hystrix is a latency and fault tolerance library designed to isolate points of access to remote systems, services and 3rd party libraries, s |
+| [redisson/redisson](https://github.com/redisson/redisson) | 24444 | Java | Redisson: Valkey & Redis Java Client and Real-Time Data Platform. Sync/Async/RxJava/Reactive API. Extends Valkey and Redis with over 60 obje |
+| [krayin/laravel-crm](https://github.com/krayin/laravel-crm) | 24341 | PHP | Krayin CRM is Free & Open Source CRM Built with Laravel for Customer, Lead, and Sales Management. |
+| [jhao104/proxy_pool](https://github.com/jhao104/proxy_pool) | 23827 | Python | Python ProxyPool for web spider |
+| [mikeroyal/Self-Hosting-Guide](https://github.com/mikeroyal/Self-Hosting-Guide) | 23803 | Dockerfile | Self-Hosting Guide. Learn all about  locally hosting (on premises & private web servers) and managing software applications by yourself or y |
+| [vanna-ai/vanna](https://github.com/vanna-ai/vanna) | 23781 | Python | 🤖 Chat with your SQL database 📊. Accurate Text-to-SQL Generation via LLMs using Agentic Retrieval 🔄. `archived` |
+| [Skyvern-AI/skyvern](https://github.com/Skyvern-AI/skyvern) | 23666 | Python | Automate browser based workflows with AI |
+| [jaredhanson/passport](https://github.com/jaredhanson/passport) | 23512 | JavaScript | Simple, unobtrusive authentication for Node.js. |
+| [microsoft/api-guidelines](https://github.com/microsoft/api-guidelines) | 23367 |  | Microsoft REST API Guidelines |
+| [wwebjs/whatsapp-web.js](https://github.com/wwebjs/whatsapp-web.js) | 23054 | JavaScript | A WhatsApp client library for NodeJS that connects through the WhatsApp Web browser app |
+| [websockets/ws](https://github.com/websockets/ws) | 22854 | JavaScript | Simple to use, fast and thoroughly tested WebSocket client and server for Node.js |
+| [MobSF/Mobile-Security-Framework-MobSF](https://github.com/MobSF/Mobile-Security-Framework-MobSF) | 22516 | Python | Mobile Security Framework (MobSF) is an automated, all-in-one mobile application (Android/iOS/Windows) pen-testing, malware analysis and sec |
+| [jsdom/jsdom](https://github.com/jsdom/jsdom) | 21775 | JavaScript | A JavaScript implementation of various web standards, for use with Node.js |
+| [vitessio/vitess](https://github.com/vitessio/vitess) | 21450 | Go | Vitess is a database clustering system for horizontal scaling of MySQL. |
+| [vercel/chatbot](https://github.com/vercel/chatbot) | 21119 | TypeScript | A full-featured, hackable Next.js AI chatbot built by Vercel |
+| [teng-lin/notebooklm-py](https://github.com/teng-lin/notebooklm-py) | 20580 | Python | Unofficial Python API and agentic skill for Google Gemini Notebook. Full programmatic access to Gemini Notebook's features—including capabil |
+| [eosphoros-ai/DB-GPT](https://github.com/eosphoros-ai/DB-GPT) | 20408 | Python | Open-Source Product for Controlled Data Agents |
+| [windmill-labs/windmill](https://github.com/windmill-labs/windmill) | 19085 | Rust | Code-first platform for workflows, apps and AI agents, on the fastest self-hostable orchestrator (benchmarked against Airflow, Prefect and T |
+| [iii-hq/iii](https://github.com/iii-hq/iii) | 18998 | Rust | Effortlessly compose, extend, observe, discover, and react to every service in real-time for the first time ever. |
+| [getmaxun/maxun](https://github.com/getmaxun/maxun) | 18648 | TypeScript | Turn any website into a structured API. Extract, automate, search and monitor the web. |
+| [mysqljs/mysql](https://github.com/mysqljs/mysql) | 18609 | JavaScript | A pure node.js JavaScript Client implementing the MySQL protocol. |
+| [Canner/WrenAI](https://github.com/Canner/WrenAI) | 18542 | Python | GenBI (Generative BI) for AI agents, an open-source, governed text-to-SQL through an open context layer that turns natural-language question |
+| [statsd/statsd](https://github.com/statsd/statsd) | 18081 | JavaScript | Daemon for easy but powerful stats aggregation |
+| [transact-rs/sqlx](https://github.com/transact-rs/sqlx) | 17929 | Rust | 🧰 The Rust SQL Toolkit. An async, pure Rust SQL crate featuring compile-time checked queries without a DSL. Supports PostgreSQL, MySQL, and  |
+| [nodemailer/nodemailer](https://github.com/nodemailer/nodemailer) | 17723 | TypeScript | ✉️ Send e-mails with Node.JS – easy as cake! |
+| [ory/hydra](https://github.com/ory/hydra) | 17720 | Go | Internet-scale OpenID Certified™ OpenID Connect and OAuth2.1 provider that integrates with your user management through headless APIs. Solve |
+| [MODSetter/SurfSense](https://github.com/MODSetter/SurfSense) | 17492 | Python | Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join our Discord: https:// |
+| [Netflix/chaosmonkey](https://github.com/Netflix/chaosmonkey) | 17315 | Go | Chaos Monkey is a resiliency tool that helps applications tolerate random instance failures. |
+| [suitenumerique/docs](https://github.com/suitenumerique/docs) | 17030 | TypeScript | Docs is an open-source text editor: web-native, made for real-time collaboration, cleanly structured documents and sub-documents with full o |
+| [forwardemail/superagent](https://github.com/forwardemail/superagent) | 16640 | JavaScript | Ajax for Node.js and browsers (JS HTTP client). Maintained for @forwardemail, @ladjs, @spamscanner, @breejs, @cabinjs, and @lassjs. |
+| [wasp-lang/open-saas](https://github.com/wasp-lang/open-saas) | 16584 | MDX | A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Backg |
+| [scalar/scalar](https://github.com/scalar/scalar) | 16550 | TypeScript | Scalar is an open-source API platform:　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　🌐 Modern REST API Client　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　 |
+| [gotify/server](https://github.com/gotify/server) | 16289 | Go | A simple server for sending and receiving messages in real-time per WebSocket. (Includes a sleek web-ui) |
+| [documenso/documenso](https://github.com/documenso/documenso) | 16091 | TypeScript | The Open Source DocuSign Alternative. |
+| [jsdoc/jsdoc](https://github.com/jsdoc/jsdoc) | 15476 | JavaScript | An API documentation generator for JavaScript. |
+| [chentsulin/awesome-graphql](https://github.com/chentsulin/awesome-graphql) | 15192 |  | Awesome list of GraphQL |
+| [midday-ai/midday](https://github.com/midday-ai/midday) | 15160 | TypeScript | Invoicing, Time tracking, File reconciliation, Storage, Financial Overview & your own Assistant made for Freelancers |
+| [josdejong/mathjs](https://github.com/josdejong/mathjs) | 15116 | JavaScript | An extensive math library for JavaScript and Node.js |
+| [casdoor/casdoor](https://github.com/casdoor/casdoor) | 15082 | Go | An open-source Agent-first Identity and Access Management (IAM) /LLM MCP & agent gateway and auth server with web UI supporting OpenClaw, MC |
+| [logto-io/logto](https://github.com/logto-io/logto) | 15059 | TypeScript | 🧑‍🚀 Authentication and authorization infrastructure for SaaS and AI apps, built on OIDC and OAuth 2.1 with multi-tenancy, SSO, and RBAC. |
+| [oxnr/awesome-bigdata](https://github.com/oxnr/awesome-bigdata) | 14777 |  | A curated list of awesome big data frameworks, ressources and other awesomeness. |
+| [trimstray/nginx-admins-handbook](https://github.com/trimstray/nginx-admins-handbook) | 14353 | Shell | How to improve NGINX performance, security, and other important things. |
+| [ory/kratos](https://github.com/ory/kratos) | 14043 | Go | Headless cloud-native authentication and identity management written in Go. Scales to a billion+ users. Replace Homegrown, Auth0, Okta, Fire |
+| [foreversd/forever](https://github.com/foreversd/forever) | 13812 | JavaScript | A simple CLI tool for ensuring that a given script runs continuously (i.e. forever) |
+| [HackerNews/API](https://github.com/HackerNews/API) | 13494 |  | Documentation and Samples for the Official HN API |
+| [elie222/inbox-zero](https://github.com/elie222/inbox-zero) | 13375 | TypeScript | The world's best AI personal assistant for email. Open source app to help you reach inbox zero fast. |
+| [mishoo/UglifyJS](https://github.com/mishoo/UglifyJS) | 13366 | JavaScript |  JavaScript parser / mangler / compressor / beautifier toolkit |
+| [brianc/node-postgres](https://github.com/brianc/node-postgres) | 13252 | JavaScript | PostgreSQL client for node.js. |
+| [TonnyL/Awesome_APIs](https://github.com/TonnyL/Awesome_APIs) | 13243 |  | :octocat: A collection of APIs `archived` |
+| [nestjs/awesome-nestjs](https://github.com/nestjs/awesome-nestjs) | 13227 |  | A curated list of awesome things related to NestJS 😎 |
+| [nock/nock](https://github.com/nock/nock) | 13143 | JavaScript | HTTP server mocking and expectations library for Node.js |
 | [humiaozuzu/awesome-flask](https://github.com/humiaozuzu/awesome-flask) | 12815 |  | A curated list of awesome Flask resources and plugins |
 | [Netflix/conductor](https://github.com/Netflix/conductor) | 12749 | Java | Conductor is a microservices orchestration engine. `archived` |
-| [darrenburns/posting](https://github.com/darrenburns/posting) | 12674 | Go | The modern API client that lives in your terminal. |
-| [googleapis/google-api-nodejs-client](https://github.com/googleapis/google-api-nodejs-client) | 12304 | TypeScript | Google's officially supported Node.js client library for accessing Google APIs. Support for authorization and authentication with OAuth 2.0, |
-| [josdejong/jsoneditor](https://github.com/josdejong/jsoneditor) | 12268 | JavaScript | A web-based tool to view, edit, format, and validate JSON |
-| [dhamaniasad/awesome-postgres](https://github.com/dhamaniasad/awesome-postgres) | 12205 |  | A curated list of awesome PostgreSQL software, libraries, tools and resources, inspired by awesome-mysql |
-| [Leantime/leantime](https://github.com/Leantime/leantime) | 12193 | PHP | Leantime is a goals focused project management system for non-project managers. Building with ADHD, Autism, and dyslexia in mind. |
-| [tadata-org/fastapi_mcp](https://github.com/tadata-org/fastapi_mcp) | 12035 | Python | Expose your FastAPI endpoints as Model Context Protocol (MCP) tools, with Auth! |
-| [dbcli/mycli](https://github.com/dbcli/mycli) | 12008 | Python | Rich MySQL Terminal Client with AutoCompletion, Syntax Highlighting, and Dataframes |
-| [openresty/lua-nginx-module](https://github.com/openresty/lua-nginx-module) | 11804 | C | Embed the Power of Lua into NGINX HTTP servers |
-| [h2o/h2o](https://github.com/h2o/h2o) | 11582 | C | H2O - the optimized HTTP/1, HTTP/2, HTTP/3 server |
-| [benbusby/whoogle-search](https://github.com/benbusby/whoogle-search) | 11550 | Python | A self-hosted, ad-free, privacy-respecting metasearch engine `archived` |
-| [unopim/unopim](https://github.com/unopim/unopim) | 11173 | PHP | Open source Product Information Management (PIM) and Digital Asset Management (DAM) platform built on Laravel — manage, enrich, and scale pr |
+| [darrenburns/posting](https://github.com/darrenburns/posting) | 12682 | Go | The modern API client that lives in your terminal. |
+| [googleapis/google-api-nodejs-client](https://github.com/googleapis/google-api-nodejs-client) | 12307 | TypeScript | Google's officially supported Node.js client library for accessing Google APIs. Support for authorization and authentication with OAuth 2.0, |
+| [josdejong/jsoneditor](https://github.com/josdejong/jsoneditor) | 12270 | JavaScript | A web-based tool to view, edit, format, and validate JSON |
+| [Leantime/leantime](https://github.com/Leantime/leantime) | 12220 | PHP | Leantime is a goals focused project management system for non-project managers. Building with ADHD, Autism, and dyslexia in mind. |
+| [dhamaniasad/awesome-postgres](https://github.com/dhamaniasad/awesome-postgres) | 12206 |  | A curated list of awesome PostgreSQL software, libraries, tools and resources, inspired by awesome-mysql |
+| [tadata-org/fastapi_mcp](https://github.com/tadata-org/fastapi_mcp) | 12036 | Python | Expose your FastAPI endpoints as Model Context Protocol (MCP) tools, with Auth! |
+| [dbcli/mycli](https://github.com/dbcli/mycli) | 12013 | Python | Rich MySQL Terminal Client with AutoCompletion, Syntax Highlighting, and Dataframes |
+| [openresty/lua-nginx-module](https://github.com/openresty/lua-nginx-module) | 11807 | C | Embed the Power of Lua into NGINX HTTP servers |
+| [h2o/h2o](https://github.com/h2o/h2o) | 11589 | C | H2O - the optimized HTTP/1, HTTP/2, HTTP/3 server |
+| [benbusby/whoogle-search](https://github.com/benbusby/whoogle-search) | 11545 | Python | A self-hosted, ad-free, privacy-respecting metasearch engine `archived` |
+| [unopim/unopim](https://github.com/unopim/unopim) | 11247 | PHP | Open source Product Information Management (PIM) and Digital Asset Management (DAM) platform built on Laravel — manage, enrich, and scale pr |
 | [phalcon/cphalcon](https://github.com/phalcon/cphalcon) | 10819 | PHP | High performance, full-stack PHP framework delivered as a C extension. |
-| [nodejs/node-gyp](https://github.com/nodejs/node-gyp) | 10746 | Python | Node.js native addon build tool |
-| [rofl0r/proxychains-ng](https://github.com/rofl0r/proxychains-ng) | 10721 | C | proxychains ng (new generation) - a preloader which hooks calls to sockets in dynamically linked programs and redirects it through one or mo |
-| [Automattic/node-canvas](https://github.com/Automattic/node-canvas) | 10712 | JavaScript | Node canvas is a Cairo backed Canvas implementation for NodeJS. |
-| [prompt-toolkit/python-prompt-toolkit](https://github.com/prompt-toolkit/python-prompt-toolkit) | 10631 | Python | Library for building powerful interactive command line applications in Python |
-| [Stuk/jszip](https://github.com/Stuk/jszip) | 10407 | JavaScript | Create, read and edit .zip files with Javascript |
-| [phpredis/phpredis](https://github.com/phpredis/phpredis) | 10213 | C | A PHP extension for Redis |
-| [senchalabs/connect](https://github.com/senchalabs/connect) | 9863 | JavaScript | Connect is an extensible HTTP server framework for node using "plugins" known as middleware. |
-| [ghostfolio/ghostfolio](https://github.com/ghostfolio/ghostfolio) | 9832 | TypeScript | Open Source Wealth Management Software. Angular + NestJS + Prisma + Nx + TypeScript 🤍 |
-| [microsoft/Windows-universal-samples](https://github.com/microsoft/Windows-universal-samples) | 9693 | JavaScript | API samples for the Universal Windows Platform. |
-| [papermark/papermark](https://github.com/papermark/papermark) | 9509 | TypeScript | Papermark is the open-source DocSend alternative  and secure data rooms with built-in analytics and custom domains. |
-| [resque/resque](https://github.com/resque/resque) | 9463 | Ruby | Resque is a Redis-backed Ruby library for creating background jobs, placing them on multiple queues, and processing them later. |
-| [Automattic/kue](https://github.com/Automattic/kue) | 9415 | JavaScript | Kue is a priority job queue backed by redis, built for node.js. |
-| [yagop/node-telegram-bot-api](https://github.com/yagop/node-telegram-bot-api) | 9225 | TypeScript | Telegram Bot API for NodeJS |
-| [httpie/http-prompt](https://github.com/httpie/http-prompt) | 9100 | Python | An interactive command-line HTTP and API testing client built on top of HTTPie featuring autocomplete, syntax highlighting, and more. https: |
-| [Snouzy/workout-cool](https://github.com/Snouzy/workout-cool) | 8739 | TypeScript | 🏋 Modern open-source fitness coaching platform. Create workout plans, track progress, and access a comprehensive exercise database. |
-| [mockoon/mockoon](https://github.com/mockoon/mockoon) | 8514 | TypeScript | Mockoon is the easiest and quickest way to run mock APIs locally. No remote deployment, no account required, open source. |
-| [YaoApp/yao](https://github.com/YaoApp/yao) | 8377 | Go | ✨ All your agents and workspaces in one place, on every device you own. Track tasks on a board, accessible from desktop, mobile, browser, or |
-| [zilliztech/GPTCache](https://github.com/zilliztech/GPTCache) | 8233 | Python | Semantic cache for LLMs. Fully integrated with LangChain and llama_index.  |
-| [anomalyco/openauth](https://github.com/anomalyco/openauth) | 7463 | TypeScript | ▦ Universal, standards-based auth provider. |
-| [jonasstrehle/supercookie](https://github.com/jonasstrehle/supercookie) | 7397 | HTML | ⚠️ Browser fingerprinting via favicon! `archived` |
-| [wger-project/wger](https://github.com/wger-project/wger) | 7369 | Python | Self hosted FLOSS fitness/workout, nutrition and weight tracker |
-| [proxifly/free-proxy-list](https://github.com/proxifly/free-proxy-list) | 7166 |  | 🚀 Free HTTP, SOCKS4, & SOCKS5 proxy list * Updated every 5 minutes * and rotating proxy API (100+ countries) |
-| [microsoft/Security-101](https://github.com/microsoft/Security-101) | 7109 | HTML | 8 Lessons, Kick-start Your Cybersecurity Learning. |
-| [requestly/requestly](https://github.com/requestly/requestly) | 6772 |  | Community hub for Requestly API Client — bugs, feature requests, and roadmap. The privacy-first Postman alternative. |
-| [airweave-ai/airweave](https://github.com/airweave-ai/airweave) | 6538 | Python | Open-source context retrieval layer for AI agents `archived` |
-| [go-vikunja/vikunja](https://github.com/go-vikunja/vikunja) | 6279 | Go | The task manager you actually own. |
+| [nodejs/node-gyp](https://github.com/nodejs/node-gyp) | 10753 | Python | Node.js native addon build tool |
+| [rofl0r/proxychains-ng](https://github.com/rofl0r/proxychains-ng) | 10723 | C | proxychains ng (new generation) - a preloader which hooks calls to sockets in dynamically linked programs and redirects it through one or mo |
+| [Automattic/node-canvas](https://github.com/Automattic/node-canvas) | 10710 | JavaScript | Node canvas is a Cairo backed Canvas implementation for NodeJS. |
+| [prompt-toolkit/python-prompt-toolkit](https://github.com/prompt-toolkit/python-prompt-toolkit) | 10636 | Python | Library for building powerful interactive command line applications in Python |
+| [Stuk/jszip](https://github.com/Stuk/jszip) | 10411 | JavaScript | Create, read and edit .zip files with Javascript |
+| [phpredis/phpredis](https://github.com/phpredis/phpredis) | 10212 | C | A PHP extension for Redis |
+| [ghostfolio/ghostfolio](https://github.com/ghostfolio/ghostfolio) | 9865 | TypeScript | Open Source Wealth Management Software. Angular + NestJS + Prisma + Nx + TypeScript 🤍 |
+| [senchalabs/connect](https://github.com/senchalabs/connect) | 9859 | JavaScript | Connect is an extensible HTTP server framework for node using "plugins" known as middleware. |
+| [microsoft/Windows-universal-samples](https://github.com/microsoft/Windows-universal-samples) | 9696 | JavaScript | API samples for the Universal Windows Platform. |
+| [papermark/papermark](https://github.com/papermark/papermark) | 9534 | TypeScript | Papermark is the open-source DocSend alternative  and secure data rooms with built-in analytics and custom domains. |
+| [resque/resque](https://github.com/resque/resque) | 9464 | Ruby | Resque is a Redis-backed Ruby library for creating background jobs, placing them on multiple queues, and processing them later. |
+| [Automattic/kue](https://github.com/Automattic/kue) | 9412 | JavaScript | Kue is a priority job queue backed by redis, built for node.js. |
+| [yagop/node-telegram-bot-api](https://github.com/yagop/node-telegram-bot-api) | 9224 | TypeScript | Telegram Bot API for NodeJS |
+| [httpie/http-prompt](https://github.com/httpie/http-prompt) | 9096 | Python | An interactive command-line HTTP and API testing client built on top of HTTPie featuring autocomplete, syntax highlighting, and more. https: |
+| [Snouzy/workout-cool](https://github.com/Snouzy/workout-cool) | 8751 | TypeScript | 🏋 Modern open-source fitness coaching platform. Create workout plans, track progress, and access a comprehensive exercise database. |
+| [mockoon/mockoon](https://github.com/mockoon/mockoon) | 8516 | TypeScript | Mockoon is the easiest and quickest way to run mock APIs locally. No remote deployment, no account required, open source. |
+| [YaoApp/yao](https://github.com/YaoApp/yao) | 8387 | Go | ✨ All your agents and workspaces in one place, on every device you own. Track tasks on a board, accessible from desktop, mobile, browser, or |
+| [zilliztech/GPTCache](https://github.com/zilliztech/GPTCache) | 8241 | Python | Semantic cache for LLMs. Fully integrated with LangChain and llama_index.  |
+| [anomalyco/openauth](https://github.com/anomalyco/openauth) | 7468 | TypeScript | ▦ Universal, standards-based auth provider. |
+| [jonasstrehle/supercookie](https://github.com/jonasstrehle/supercookie) | 7400 | HTML | ⚠️ Browser fingerprinting via favicon! |
+| [wger-project/wger](https://github.com/wger-project/wger) | 7396 | Python | Self hosted FLOSS fitness/workout, nutrition and weight tracker |
+| [proxifly/free-proxy-list](https://github.com/proxifly/free-proxy-list) | 7207 |  | 🚀 Free HTTP, SOCKS4, & SOCKS5 proxy list * Updated every 5 minutes * and rotating proxy API (100+ countries) |
+| [microsoft/Security-101](https://github.com/microsoft/Security-101) | 7121 | HTML | 8 Lessons, Kick-start Your Cybersecurity Learning. |
+| [requestly/requestly](https://github.com/requestly/requestly) | 6774 |  | Community hub for Requestly API Client — bugs, feature requests, and roadmap. The privacy-first Postman alternative. |
+| [airweave-ai/airweave](https://github.com/airweave-ai/airweave) | 6540 | Python | Open-source context retrieval layer for AI agents `archived` |
+| [go-vikunja/vikunja](https://github.com/go-vikunja/vikunja) | 6351 | Go | The task manager you actually own. |
 | [graphite-project/graphite-web](https://github.com/graphite-project/graphite-web) | 6144 | JavaScript | A highly scalable real-time graphing system |
-| [TheSpeedX/PROXY-List](https://github.com/TheSpeedX/PROXY-List) | 5913 |  | Get PROXY List  that gets updated everyday |
-| [makenotion/notion-sdk-js](https://github.com/makenotion/notion-sdk-js) | 5691 | TypeScript | Official Notion JavaScript Client |
+| [TheSpeedX/PROXY-List](https://github.com/TheSpeedX/PROXY-List) | 5922 |  | Get PROXY List  that gets updated everyday |
+| [makenotion/notion-sdk-js](https://github.com/makenotion/notion-sdk-js) | 5694 | TypeScript | Official Notion JavaScript Client |
 | [ory/keto](https://github.com/ory/keto) | 5427 | Go | The most scalable and customizable permission server on the market. Fix your slow or broken permission system with Google's proven "Zanzibar |
-| [firebase/quickstart-js](https://github.com/firebase/quickstart-js) | 5366 | TypeScript | Firebase Quickstart Samples for Web |
+| [DefectDojo/django-DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | 5394 | Python | Open-Source Unified Vulnerability Management, DevSecOps & ASPM |
+| [firebase/quickstart-js](https://github.com/firebase/quickstart-js) | 5363 | TypeScript | Firebase Quickstart Samples for Web |
 | [winfunc/deepreasoning](https://github.com/winfunc/deepreasoning) | 5349 | Rust | A high-performance LLM inference API and Chat UI that integrates DeepSeek R1's CoT reasoning traces with Anthropic Claude models. |
-| [DefectDojo/django-DefectDojo](https://github.com/DefectDojo/django-DefectDojo) | 5340 | Python | Open-Source Unified Vulnerability Management, DevSecOps & ASPM |
-| [JordanKnott/taskcafe](https://github.com/JordanKnott/taskcafe) | 5218 | TypeScript | An open source project management tool with Kanban boards |
-| [ArroyoSystems/arroyo](https://github.com/ArroyoSystems/arroyo) | 5093 | Rust | Distributed stream processing engine in Rust |
-| [hunvreus/devpush](https://github.com/hunvreus/devpush) | 4838 | TypeScript | Like Vercel, but for Docker Compose |
-| [Integuru-AI/Integuru](https://github.com/Integuru-AI/Integuru) | 4803 | Python | The first AI agent that builds permissionless integrations through reverse engineering platforms' internal APIs. |
-| [pydantic/logfire](https://github.com/pydantic/logfire) | 4579 | Python | AI observability platform for production LLM and agent systems. |
-| [open-webui/mcpo](https://github.com/open-webui/mcpo) | 4439 | Python | A simple, secure MCP-to-OpenAPI proxy server |
-| [octelium/octelium](https://github.com/octelium/octelium) | 4235 | Go | A next-gen FOSS self-hosted unified zero trust secure access platform that can operate as a remote access VPN, a ZTNA platform, API/AI/MCP g |
-| [yosriady/awesome-api-devtools](https://github.com/yosriady/awesome-api-devtools) | 4010 |  | :books: A collection of useful resources for building RESTful HTTP+JSON APIs. |
-| [inovector/mixpost](https://github.com/inovector/mixpost) | 3996 | Vue | 📅 Schedule, 📢 publish, and ⚡ manage your social media content on your server. No subscriptions, no limits. (Buffer alternative) |
-| [laravel/boost](https://github.com/laravel/boost) | 3702 | PHP | Laravel-focused MCP server for augmenting your AI powered local development experience. |
-| [Worklenz/worklenz](https://github.com/Worklenz/worklenz) | 3325 | TypeScript | All in one project management tool for efficient teams |
-| [ciur/papermerge](https://github.com/ciur/papermerge) | 2930 | Python | Open Source Document Management System for Digital Archives (Scanned Documents) `archived` |
-| [gamosoft/NoteDiscovery](https://github.com/gamosoft/NoteDiscovery) | 2897 | JavaScript | Your Self-Hosted Knowledge Base |
-| [metatool-ai/metamcp](https://github.com/metatool-ai/metamcp) | 2759 | TypeScript | MCP Aggregator, Orchestrator, Middleware, Gateway in one docker `archived` |
+| [JordanKnott/taskcafe](https://github.com/JordanKnott/taskcafe) | 5217 | TypeScript | An open source project management tool with Kanban boards |
+| [ArroyoSystems/arroyo](https://github.com/ArroyoSystems/arroyo) | 5102 | Rust | Distributed stream processing engine in Rust |
+| [hunvreus/devpush](https://github.com/hunvreus/devpush) | 4842 | TypeScript | Like Vercel, but for Docker Compose |
+| [Integuru-AI/Integuru](https://github.com/Integuru-AI/Integuru) | 4805 | Python | The first AI agent that builds permissionless integrations through reverse engineering platforms' internal APIs. |
+| [pydantic/logfire](https://github.com/pydantic/logfire) | 4591 | Python | AI observability platform for production LLM and agent systems. |
+| [open-webui/mcpo](https://github.com/open-webui/mcpo) | 4445 | Python | A simple, secure MCP-to-OpenAPI proxy server |
+| [octelium/octelium](https://github.com/octelium/octelium) | 4249 | Go | A next-gen FOSS self-hosted unified zero trust secure access platform that can operate as a remote access VPN, a ZTNA platform, API/AI/MCP g |
+| [inovector/mixpost](https://github.com/inovector/mixpost) | 4010 | Vue | 📅 Schedule, 📢 publish, and ⚡ manage your social media content on your server. No subscriptions, no limits. (Buffer alternative) |
+| [yosriady/awesome-api-devtools](https://github.com/yosriady/awesome-api-devtools) | 4009 |  | :books: A collection of useful resources for building RESTful HTTP+JSON APIs. |
+| [laravel/boost](https://github.com/laravel/boost) | 3706 | PHP | Laravel-focused MCP server for augmenting your AI powered local development experience. |
+| [Worklenz/worklenz](https://github.com/Worklenz/worklenz) | 3331 | TypeScript | All in one project management tool for efficient teams |
+| [ciur/papermerge](https://github.com/ciur/papermerge) | 2932 | Python | Open Source Document Management System for Digital Archives (Scanned Documents) `archived` |
+| [gamosoft/NoteDiscovery](https://github.com/gamosoft/NoteDiscovery) | 2901 | JavaScript | Your Self-Hosted Knowledge Base |
+| [metatool-ai/metamcp](https://github.com/metatool-ai/metamcp) | 2761 | TypeScript | MCP Aggregator, Orchestrator, Middleware, Gateway in one docker `archived` |
 | [laudspeaker/laudspeaker](https://github.com/laudspeaker/laudspeaker) | 2637 | TypeScript | 📢 Laudspeaker is an Open Source Customer Engagement and Product Onboarding Platform. Open Source alternative to  Braze /  One Signal / Custo |
 | [paulpierre/RasaGPT](https://github.com/paulpierre/RasaGPT) | 2453 | Python | 💬 RasaGPT is the first headless LLM chatbot platform built on top of Rasa and Langchain. Built w/ Rasa, FastAPI, Langchain, LlamaIndex, SQLM |
 | [FullAgent/fulling](https://github.com/FullAgent/fulling) | 2446 | TypeScript | Fulling is an AI-powered Full-stack Engineer Agent. Built with Next.js, Claude, shadcn/ui, and PostgreSQL. Use kubernetes as infra. |
-| [langchain-ai/langserve](https://github.com/langchain-ai/langserve) | 2321 | JavaScript | LangServe 🦜️🏓 `archived` |
-| [bizz84/flutter-tips-and-tricks](https://github.com/bizz84/flutter-tips-and-tricks) | 2307 | Dart | All my Flutter Tips & Tricks on X (Twitter) and LinkedIn. |
-| [ustayready/fireprox](https://github.com/ustayready/fireprox) | 2299 | Python | AWS API Gateway management tool for creating on the fly HTTP pass-through proxies for unique IP rotation |
+| [langchain-ai/langserve](https://github.com/langchain-ai/langserve) | 2320 | JavaScript | LangServe 🦜️🏓 `archived` |
+| [bizz84/flutter-tips-and-tricks](https://github.com/bizz84/flutter-tips-and-tricks) | 2305 | Dart | All my Flutter Tips & Tricks on X (Twitter) and LinkedIn. |
+| [ustayready/fireprox](https://github.com/ustayready/fireprox) | 2301 | Python | AWS API Gateway management tool for creating on the fly HTTP pass-through proxies for unique IP rotation |
 | [ory/polis](https://github.com/ory/polis) | 2273 | TypeScript | Streamline your web application's authentication with Polis, an SSO service supporting SAML and OpenID Connect protocols. Beyond enterprise- |
-| [superglue-ai/superglue](https://github.com/superglue-ai/superglue) | 2069 | TypeScript | superglue's AI agents connect, migrate and implement enterprise systems. Cloud-hosted or on your own infrastructure. `archived` |
-| [RedPlanetHQ/core](https://github.com/RedPlanetHQ/core) | 2036 | TypeScript | Your Personal AI OS |
-| [openai/openai-cua-sample-app](https://github.com/openai/openai-cua-sample-app) | 1938 | TypeScript | Learn how to use CUA (our Computer Using Agent) via the API on multiple computer environments. |
-| [cloudflare/workers-oauth-provider](https://github.com/cloudflare/workers-oauth-provider) | 1905 | TypeScript | OAuth provider library for Cloudflare Workers |
-| [risinglightdb/risinglight](https://github.com/risinglightdb/risinglight) | 1849 | Rust | An educational OLAP database system. |
-| [avo-hq/avo](https://github.com/avo-hq/avo) | 1812 | Ruby | The Essential Toolkit for building Internal Tools and admin panels with Ruby on Rails |
-| [classroomio/classroomio](https://github.com/classroomio/classroomio) | 1754 | TypeScript | AI-native Customer Education Platform that helps companies teach, train and certify customers and partners. |
-| [splitbee/notion-api-worker](https://github.com/splitbee/notion-api-worker) | 1668 | TypeScript | Notion as CMS with easy API access |
-| [AnswerDotAI/rerankers](https://github.com/AnswerDotAI/rerankers) | 1647 | Python | A lightweight, low-dependency, unified API to use all common reranking and cross-encoder models. |
-| [itsToggle/plex_debrid](https://github.com/itsToggle/plex_debrid) | 1646 | Python | Plex torrent streaming through Debrid Services `archived` |
+| [superglue-ai/superglue](https://github.com/superglue-ai/superglue) | 2070 | TypeScript | superglue's AI agents connect, migrate and implement enterprise systems. Cloud-hosted or on your own infrastructure. `archived` |
+| [RedPlanetHQ/core](https://github.com/RedPlanetHQ/core) | 2040 | TypeScript | Your Personal AI OS |
+| [openai/openai-cua-sample-app](https://github.com/openai/openai-cua-sample-app) | 1942 | TypeScript | Learn how to use CUA (our Computer Using Agent) via the API on multiple computer environments. |
+| [cloudflare/workers-oauth-provider](https://github.com/cloudflare/workers-oauth-provider) | 1909 | TypeScript | OAuth provider library for Cloudflare Workers |
+| [risinglightdb/risinglight](https://github.com/risinglightdb/risinglight) | 1850 | Rust | An educational OLAP database system. |
+| [avo-hq/avo](https://github.com/avo-hq/avo) | 1809 | Ruby | The Essential Toolkit for building Internal Tools and admin panels with Ruby on Rails |
+| [classroomio/classroomio](https://github.com/classroomio/classroomio) | 1758 | TypeScript | AI-native Customer Education Platform that helps companies teach, train and certify customers and partners. |
+| [splitbee/notion-api-worker](https://github.com/splitbee/notion-api-worker) | 1669 | TypeScript | Notion as CMS with easy API access |
+| [AnswerDotAI/rerankers](https://github.com/AnswerDotAI/rerankers) | 1648 | Python | A lightweight, low-dependency, unified API to use all common reranking and cross-encoder models. |
+| [itsToggle/plex_debrid](https://github.com/itsToggle/plex_debrid) | 1643 | Python | Plex torrent streaming through Debrid Services `archived` |
 | [openai/openai-realtime-embedded](https://github.com/openai/openai-realtime-embedded) | 1579 |  | Instructions on how to use the Realtime API on Microcontrollers and Embedded Platforms |
-| [agi-inc/agent-protocol](https://github.com/agi-inc/agent-protocol) | 1458 | Python | Common interface for interacting with AI agents. The protocol is tech stack agnostic - you can use it with any framework for building agents |
-| [blacklanternsecurity/TREVORspray](https://github.com/blacklanternsecurity/TREVORspray) | 1406 | Python | TREVORspray is a modular password sprayer with threading, clever proxying, loot modules, and more! |
+| [agi-inc/agent-protocol](https://github.com/agi-inc/agent-protocol) | 1459 | Python | Common interface for interacting with AI agents. The protocol is tech stack agnostic - you can use it with any framework for building agents |
+| [blacklanternsecurity/TREVORspray](https://github.com/blacklanternsecurity/TREVORspray) | 1410 | Python | TREVORspray is a modular password sprayer with threading, clever proxying, loot modules, and more! |
 | [i365dev/free4chat](https://github.com/i365dev/free4chat) | 1236 | TypeScript | Temporary rooms for Humans and AI Agents — run, supervise and steer Agent Tasks without a permanent workspace. |
 | [trimstray/multitor](https://github.com/trimstray/multitor) | 1198 | Shell | Create multiple TOR instances with a load-balancing. |
-| [langchain-ai/langchain-extract](https://github.com/langchain-ai/langchain-extract) | 1189 | Rich Text Format | 🦜⛏️ Did you say you like data? `archived` |
-| [mufeedvh/binserve](https://github.com/mufeedvh/binserve) | 1128 | Rust | A fast production-ready static web server with TLS (HTTPS), routing, hot reloading, caching, templating, and security in a single-binary you |
-| [open-webui/openapi-servers](https://github.com/open-webui/openapi-servers) | 1086 | Python | OpenAPI Tool Servers |
-| [sindresorhus/p-retry](https://github.com/sindresorhus/p-retry) | 1042 | JavaScript | Retry a promise-returning or async function |
+| [langchain-ai/langchain-extract](https://github.com/langchain-ai/langchain-extract) | 1190 | Rich Text Format | 🦜⛏️ Did you say you like data? `archived` |
+| [mufeedvh/binserve](https://github.com/mufeedvh/binserve) | 1127 | Rust | A fast production-ready static web server with TLS (HTTPS), routing, hot reloading, caching, templating, and security in a single-binary you |
+| [open-webui/openapi-servers](https://github.com/open-webui/openapi-servers) | 1087 | Python | OpenAPI Tool Servers |
+| [sindresorhus/p-retry](https://github.com/sindresorhus/p-retry) | 1043 | JavaScript | Retry a promise-returning or async function |
 | [revertinc/revert](https://github.com/revertinc/revert) | 1016 | TypeScript | Revert makes it incredibly easy to build integrations with any third party API |
 | [vysecurity/DomLink](https://github.com/vysecurity/DomLink) | 845 | Python | A tool to link a domain with registered organisation names and emails, to other domains. |
-| [zserge/pennybase](https://github.com/zserge/pennybase) | 832 | Go | Poor man's Backend-as-a-Service (BaaS), similar to Firebase/Supabase/Pocketbase |
+| [zserge/pennybase](https://github.com/zserge/pennybase) | 831 | Go | Poor man's Backend-as-a-Service (BaaS), similar to Firebase/Supabase/Pocketbase |
 | [reveng007/DarkWidow](https://github.com/reveng007/DarkWidow) | 824 | C | Indirect Dynamic Syscall, SSN + Syscall address sorting via Modified TartarusGate approach + Remote Process Injection via APC Early Bird + S |
-| [DataExpert-io/cumulative-table-design](https://github.com/DataExpert-io/cumulative-table-design) | 778 | Python | This repository helps teach people how to correctly define and create cumulative tables! |
-| [screetsec/Vegile](https://github.com/screetsec/Vegile) | 756 | Shell | This tool will setting up your backdoor/rootkits when backdoor already setup it will be hidden your spesisifc process,unlimited your session |
-| [openvinotoolkit/openvino.genai](https://github.com/openvinotoolkit/openvino.genai) | 640 | C++ | Run Generative AI models with simple C++/Python API and using OpenVINO Runtime |
-| [lunarca/SimpleEmailSpoofer](https://github.com/lunarca/SimpleEmailSpoofer) | 562 | Python | A simple Python CLI to spoof emails. `archived` |
+| [DataExpert-io/cumulative-table-design](https://github.com/DataExpert-io/cumulative-table-design) | 779 | Python | This repository helps teach people how to correctly define and create cumulative tables! |
+| [screetsec/Vegile](https://github.com/screetsec/Vegile) | 754 | Shell | This tool will setting up your backdoor/rootkits when backdoor already setup it will be hidden your spesisifc process,unlimited your session |
+| [openvinotoolkit/openvino.genai](https://github.com/openvinotoolkit/openvino.genai) | 646 | C++ | Run Generative AI models with simple C++/Python API and using OpenVINO Runtime |
+| [lunarca/SimpleEmailSpoofer](https://github.com/lunarca/SimpleEmailSpoofer) | 563 | Python | A simple Python CLI to spoof emails. `archived` |
 | [theredsix/agent-browser-protocol](https://github.com/theredsix/agent-browser-protocol) | 490 | C++ | Deterministic browser automation. Works out of the box with Claude/Codex/OpenCode |
 | [python-openapi/openapi-spec-validator](https://github.com/python-openapi/openapi-spec-validator) | 419 | Python | OpenAPI Spec Validator is a CLI, pre-commit hook and python package that validates OpenAPI Specs against the OpenAPI 2.0 (aka Swagger), Open |
-| [home-assistant/home-assistant-js-websocket](https://github.com/home-assistant/home-assistant-js-websocket) | 415 | TypeScript | :aerial_tramway: JavaScript websocket client for Home Assistant |
+| [home-assistant/home-assistant-js-websocket](https://github.com/home-assistant/home-assistant-js-websocket) | 417 | TypeScript | :aerial_tramway: JavaScript websocket client for Home Assistant |
 | [mongodb-developer/mern-stack-example](https://github.com/mongodb-developer/mern-stack-example) | 406 | JavaScript | Full-stack CRUD app with MongoDB Atlas, Express, React, and Node.js (MERN). Covers REST APIs, MongoDB driver and React Router.  |
 | [python-openapi/openapi-core](https://github.com/python-openapi/openapi-core) | 372 | Python | Openapi-core is a Python library that adds client-side and server-side support for the OpenAPI v3.0 and OpenAPI v3.1 and OpenAPI v3.2 specif |
 | [mongodb-developer/mongodb-with-fastapi](https://github.com/mongodb-developer/mongodb-with-fastapi) | 354 | Python | Example of using MongoDB with FastAPI |
 | [mongodb-developer/nodejs-quickstart](https://github.com/mongodb-developer/nodejs-quickstart) | 318 | JavaScript | This repository contains code samples for the Node.js Quick Start blog post series |
 | [langchain-ai/langchain-postgres](https://github.com/langchain-ai/langchain-postgres) | 282 | Python | LangChain abstractions backed by Postgres Backend |
-| [foss42/awesome-generative-ai-apis](https://github.com/foss42/awesome-generative-ai-apis) | 233 | Dart | A curated list of useful Generative AI APIs for developers |
+| [foss42/awesome-generative-ai-apis](https://github.com/foss42/awesome-generative-ai-apis) | 234 | Dart | A curated list of useful Generative AI APIs for developers |
 | [mongodb-developer/FARM-Intro](https://github.com/mongodb-developer/FARM-Intro) | 218 | Python | A full-stack FARM Stack to-do app built with FastAPI, React and MongoDB. Shows async CRUD, a React 18 frontend with Ant Design 5 and MongoDB |
 | [lucianmarin/subreply](https://github.com/lucianmarin/subreply) | 183 | Python | Tiny, but mighty social network. |
 | [mongodb-developer/pymongo-fastapi-crud](https://github.com/mongodb-developer/pymongo-fastapi-crud) | 158 | Python | PyMongo with FastAPI CRUD application |

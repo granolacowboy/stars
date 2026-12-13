@@ -2,7 +2,7 @@
 
 A curated snapshot of **4165 list memberships** across **28 public GitHub Lists**, representing **2626 unique repositories**.
 
-**Snapshot:** `2026-12-06` UTC · Generated from manually curated GitHub Lists by [`scripts/generate.py`](scripts/generate.py).
+**Snapshot:** `2026-12-13` UTC · Generated from manually curated GitHub Lists by [`scripts/generate.py`](scripts/generate.py).
 
 ## How to read this
 
@@ -67,4 +67,4 @@ The generator is read-only against the GitHub API. With the GitHub CLI authentic
 python scripts/generate.py
 ```
 
-<sub>Snapshot 2026-12-06 UTC · 4165 list memberships · 2626 unique repositories · 28 lists.</sub>
+<sub>Snapshot 2026-12-13 UTC · 4165 list memberships · 2626 unique repositories · 28 lists.</sub>
